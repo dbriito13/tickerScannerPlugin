@@ -8,7 +8,7 @@ const TICKER_DB = {
     "family": "Amundi Asset Management",
     "name": "Amundi MSCI USA Daily (2x) Leveraged UCITS ETF Acc",
     "return3Year": null,
-    "totalAssets": 1137895680
+    "totalAssets": 1150030464
   },
   "36B7": {
     "beta3Year": 0.97,
@@ -17,7 +17,7 @@ const TICKER_DB = {
     "expenseRatio": 0.25,
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares Global Corp Bond UCITS ETF EUR Hedged (Dist)",
-    "return3Year": 3.76,
+    "return3Year": 3.36,
     "totalAssets": null
   },
   "4GLD": {
@@ -38,7 +38,7 @@ const TICKER_DB = {
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares Edge MSCI EM Value Factor UCITS ETF USD (Acc)",
     "return3Year": null,
-    "totalAssets": 1831267200
+    "totalAssets": 1699704576
   },
   "AAVM": {
     "beta3Year": 0.95,
@@ -47,7 +47,7 @@ const TICKER_DB = {
     "expenseRatio": 0.38,
     "family": "Alpha Architect",
     "name": "Alpha Architect Global Factor Equity ETF",
-    "return3Year": 17.12,
+    "return3Year": 17.95,
     "totalAssets": 26755604
   },
   "ABRVX": {
@@ -67,7 +67,7 @@ const TICKER_DB = {
     "expenseRatio": 0.32,
     "family": "iShares",
     "name": "iShares MSCI ACWI ETF",
-    "return3Year": 19.48,
+    "return3Year": 20.25,
     "totalAssets": 32279953408
   },
   "ACWIS": {
@@ -77,7 +77,7 @@ const TICKER_DB = {
     "expenseRatio": 0.21,
     "family": "UBS Asset Management (Europe) S.A.",
     "name": "UBS MSCI ACWI SF UCITS ETF hCHF acc",
-    "return3Year": 14.76,
+    "return3Year": 15.36,
     "totalAssets": null
   },
   "ACWV": {
@@ -87,7 +87,7 @@ const TICKER_DB = {
     "expenseRatio": 0.2,
     "family": "iShares",
     "name": "iShares MSCI Global Min Vol Factor ETF",
-    "return3Year": 12.45,
+    "return3Year": 13.37,
     "totalAssets": 3441567232
   },
   "ADA": {
@@ -107,7 +107,7 @@ const TICKER_DB = {
     "expenseRatio": 0.03,
     "family": "iShares",
     "name": "iShares Core U.S. Aggregate Bond ETF",
-    "return3Year": 4.97,
+    "return3Year": 4.35,
     "totalAssets": 139937972224
   },
   "AGGG": {
@@ -137,7 +137,7 @@ const TICKER_DB = {
     "expenseRatio": 0.96,
     "family": "American Beacon",
     "name": "American Beacon AHL Trend ETF",
-    "return3Year": 7.67,
+    "return3Year": 8.95,
     "totalAssets": 184048464
   },
   "AIMOX": {
@@ -158,7 +158,7 @@ const TICKER_DB = {
     "family": "21Shares AG",
     "name": "21Shares Crypto Mid-Cap Index ETP",
     "return3Year": null,
-    "totalAssets": 11510667
+    "totalAssets": 10065912
   },
   "AMFAX": {
     "beta3Year": -0.3,
@@ -177,7 +177,7 @@ const TICKER_DB = {
     "expenseRatio": 0.15,
     "family": "iShares",
     "name": "iShares Core 80/20 Aggressive Allocation ETF",
-    "return3Year": 16.53,
+    "return3Year": 17.07,
     "totalAssets": 3323890176
   },
   "APEX": {
@@ -188,7 +188,7 @@ const TICKER_DB = {
     "family": "Amundi Luxembourg S.A.",
     "name": "Amundi MSCI AC Asia Ex Japan UCITS ETF Acc",
     "return3Year": null,
-    "totalAssets": 409134784
+    "totalAssets": 377474304
   },
   "ARCIX": {
     "beta3Year": 0.91,
@@ -218,7 +218,7 @@ const TICKER_DB = {
     "family": "Avantis Investors",
     "name": "Avantis Global Equity UCITS ETF USD Acc",
     "return3Year": null,
-    "totalAssets": 826073280
+    "totalAssets": 869981376
   },
   "AVDE": {
     "beta3Year": 0.88,
@@ -227,7 +227,7 @@ const TICKER_DB = {
     "expenseRatio": 0.23,
     "family": "Avantis Investors",
     "name": "Avantis International Equity ETF",
-    "return3Year": 20.01,
+    "return3Year": 20.93,
     "totalAssets": 19435122688
   },
   "AVDV": {
@@ -237,7 +237,7 @@ const TICKER_DB = {
     "expenseRatio": 0.36,
     "family": "Avantis Investors",
     "name": "Avantis International Small Cap Value ETF",
-    "return3Year": 25.87,
+    "return3Year": 27.2,
     "totalAssets": 19669907456
   },
   "AVEE": {
@@ -247,7 +247,7 @@ const TICKER_DB = {
     "expenseRatio": 0.42,
     "family": "Avantis Investors",
     "name": "Avantis Emerging Markets Small Cap Equity ETF",
-    "return3Year": null,
+    "return3Year": 9.8,
     "totalAssets": 136860640
   },
   "AVEG": {
@@ -258,7 +258,7 @@ const TICKER_DB = {
     "family": "Avantis Investors",
     "name": "Avantis Emerging Markets Equity UCITS ETF USD Acc",
     "return3Year": null,
-    "totalAssets": 311795584
+    "totalAssets": 306651264
   },
   "AVEM": {
     "beta3Year": 1.09,
@@ -267,7 +267,7 @@ const TICKER_DB = {
     "expenseRatio": 0.33,
     "family": "Avantis Investors",
     "name": "Avantis Emerging Markets Equity ETF",
-    "return3Year": 19.21,
+    "return3Year": 20.67,
     "totalAssets": 26691557376
   },
   "AVES": {
@@ -277,7 +277,7 @@ const TICKER_DB = {
     "expenseRatio": 0.36,
     "family": "Avantis Investors",
     "name": "Avantis Emerging Markets Value ETF",
-    "return3Year": 14.67,
+    "return3Year": 15.86,
     "totalAssets": 1454317184
   },
   "AVEU": {
@@ -288,7 +288,7 @@ const TICKER_DB = {
     "family": "Avantis Investors",
     "name": "Avantis Europe Equity UCITS ETF USD Acc",
     "return3Year": null,
-    "totalAssets": 34360240
+    "totalAssets": 39355548
   },
   "AVGC": {
     "beta3Year": 0.0,
@@ -307,7 +307,7 @@ const TICKER_DB = {
     "expenseRatio": 0.23,
     "family": "Avantis Investors",
     "name": "Avantis All Equity Markets ETF",
-    "return3Year": 19.93,
+    "return3Year": 21.04,
     "totalAssets": 1263286528
   },
   "AVGS": {
@@ -318,7 +318,7 @@ const TICKER_DB = {
     "family": "Avantis Investors",
     "name": "Avantis Global Small Cap Value UCITS ETF USD Acc",
     "return3Year": null,
-    "totalAssets": 1748064128
+    "totalAssets": 1884847232
   },
   "AVGV": {
     "beta3Year": 0.86,
@@ -327,7 +327,7 @@ const TICKER_DB = {
     "expenseRatio": 0.26,
     "family": "Avantis Investors",
     "name": "Avantis ALL Equity Markets Value ETF",
-    "return3Year": 20.64,
+    "return3Year": 21.95,
     "totalAssets": 480092576
   },
   "AVIG": {
@@ -337,7 +337,7 @@ const TICKER_DB = {
     "expenseRatio": 0.15,
     "family": "Avantis Investors",
     "name": "Avantis Core Fixed Income ETF",
-    "return3Year": 5.35,
+    "return3Year": 4.59,
     "totalAssets": 2088899200
   },
   "AVIV": {
@@ -347,7 +347,7 @@ const TICKER_DB = {
     "expenseRatio": 0.25,
     "family": "Avantis Investors",
     "name": "Avantis International Large Cap Value ETF",
-    "return3Year": 21.88,
+    "return3Year": 22.82,
     "totalAssets": 2050509952
   },
   "AVMA": {
@@ -357,7 +357,7 @@ const TICKER_DB = {
     "expenseRatio": 0.21,
     "family": "Avantis Investors",
     "name": "Avantis Moderate Allocation ETF",
-    "return3Year": 15.15,
+    "return3Year": 15.68,
     "totalAssets": 94139880
   },
   "AVNM": {
@@ -367,7 +367,7 @@ const TICKER_DB = {
     "expenseRatio": 0.31,
     "family": "Avantis Investors",
     "name": "Avantis All International Markets Equity ETF",
-    "return3Year": 20.06,
+    "return3Year": 21.15,
     "totalAssets": 786414336
   },
   "AVNV": {
@@ -377,7 +377,7 @@ const TICKER_DB = {
     "expenseRatio": 0.34,
     "family": "Avantis Investors",
     "name": "Avantis All International Markets Value ETF",
-    "return3Year": 20.69,
+    "return3Year": 21.69,
     "totalAssets": 76378816
   },
   "AVRE": {
@@ -387,7 +387,7 @@ const TICKER_DB = {
     "expenseRatio": 0.17,
     "family": "Avantis Investors",
     "name": "Avantis Real Estate ETF",
-    "return3Year": 11.09,
+    "return3Year": 11.97,
     "totalAssets": 882850048
   },
   "AVSC": {
@@ -397,7 +397,7 @@ const TICKER_DB = {
     "expenseRatio": 0.25,
     "family": "Avantis Investors",
     "name": "Avantis US Small Cap Equity ETF",
-    "return3Year": 18.35,
+    "return3Year": 19.86,
     "totalAssets": 3195003392
   },
   "AVSG": {
@@ -408,12 +408,12 @@ const TICKER_DB = {
     "family": "Avantis Investors",
     "name": "Avantis Global Small Cap Value UCITS ETF USD Acc",
     "return3Year": null,
-    "totalAssets": 1748064128
+    "totalAssets": 1884847232
   },
   "AVUQ": {
     "beta3Year": 0.0,
     "category": "Large Growth",
-    "description": "The fund invests primarily in a diverse group of U.S. companies across market sectors and industry groups. The fund focuses on growth companies, which the portfolio managers generally define as companies that have relatively higher price-to-book ratios or that are included in the MSCI USA Growth IMI Index. Under normal market conditions, the fund will invest at least 80% of its assets in securities of U.S. companies. The fund is non-diversified.",
+    "description": "The fund invests primarily in a diverse group of U.S. companies across market sectors and industry groups. It focuses on growth companies, which the portfolio managers generally define as companies that have relatively higher price-to-book ratios or that are included in an appropriate third-party growth-oriented index. Under normal market conditions, the fund will invest at least 80% of its assets in securities of U.S. companies. The fund is non-diversified.",
     "expenseRatio": 0.15,
     "family": "Avantis Investors",
     "name": "Avantis U.S. Quality ETF",
@@ -427,7 +427,7 @@ const TICKER_DB = {
     "expenseRatio": 0.15,
     "family": "Avantis Investors",
     "name": "Avantis US Equity ETF",
-    "return3Year": 20.52,
+    "return3Year": 21.47,
     "totalAssets": 14671484928
   },
   "AVUV": {
@@ -437,7 +437,7 @@ const TICKER_DB = {
     "expenseRatio": 0.25,
     "family": "Avantis Investors",
     "name": "Avantis US Small Cap Value ETF",
-    "return3Year": 17.48,
+    "return3Year": 19.09,
     "totalAssets": 32471238656
   },
   "AVWC": {
@@ -448,7 +448,7 @@ const TICKER_DB = {
     "family": "Avantis Investors",
     "name": "Avantis Global Equity UCITS ETF USD Acc",
     "return3Year": null,
-    "totalAssets": 826073280
+    "totalAssets": 869981376
   },
   "AVWS": {
     "beta3Year": null,
@@ -458,7 +458,7 @@ const TICKER_DB = {
     "family": "Avantis Investors",
     "name": "Avantis Global Small Cap Value UCITS ETF USD Acc",
     "return3Year": null,
-    "totalAssets": 1748064128
+    "totalAssets": 1884847232
   },
   "BAB": {
     "beta3Year": 0.92,
@@ -467,7 +467,7 @@ const TICKER_DB = {
     "expenseRatio": 0.28,
     "family": "Invesco",
     "name": "Invesco Taxable Municipal Bond ETF",
-    "return3Year": 5.5,
+    "return3Year": 4.57,
     "totalAssets": 874564096
   },
   "BCOM": {
@@ -497,7 +497,7 @@ const TICKER_DB = {
     "expenseRatio": 0.59,
     "family": "Cambria",
     "name": "Cambria Global Real Estate ETF",
-    "return3Year": 10.14,
+    "return3Year": 11.12,
     "totalAssets": 51455440
   },
   "BLNDX": {
@@ -517,7 +517,7 @@ const TICKER_DB = {
     "expenseRatio": 0.03,
     "family": "Vanguard",
     "name": "Vanguard Total Bond Market Index Fund ETF Shares",
-    "return3Year": 4.92,
+    "return3Year": 4.34,
     "totalAssets": 400606691328
   },
   "BOND": {
@@ -527,7 +527,7 @@ const TICKER_DB = {
     "expenseRatio": 0.51,
     "family": "PIMCO",
     "name": "PIMCO Active Bond Exchange-Traded Fund",
-    "return3Year": 5.94,
+    "return3Year": 5.19,
     "totalAssets": 9085548544
   },
   "BOXX": {
@@ -537,17 +537,17 @@ const TICKER_DB = {
     "expenseRatio": 0.19,
     "family": "Alpha Architect",
     "name": "Alpha Architect 1-3 Month Box ETF",
-    "return3Year": 4.61,
+    "return3Year": 4.59,
     "totalAssets": 14448039936
   },
   "BTAL": {
     "beta3Year": -1.01,
     "category": "Equity Market Neutral",
-    "description": "The fund will invest primarily in long positions in low beta U.S. equities and short positions in high beta U.S. equities on a dollar neutral basis, within sectors. It will construct a dollar neutral portfolio of long and short positions of U.S. equities by investing primarily in the constituent securities of the Dow Jones U.S. Thematic Market Neutral Low Beta Index in approximately the same weight as they appear in the index. The universe for the index is comprised of the top 1,000 eligible securities by market capitalization, including REITs.",
+    "description": "In seeking to achieve its investment objective, the fund will invest primarily in long positions in low beta U.S. equities and short positions in high beta U.S. equities on a dollar neutral basis, within sectors. Based on mathematical assumptions derived from the long-term historical performance of the market, the fund will construct a dollar neutral portfolio of long and short positions of U.S. equities by investing primarily in the constituent securities of the Dow Jones U.S.",
     "expenseRatio": 1.25,
     "family": "AGF Investments LLC",
     "name": "AGF U.S. Market Neutral Anti-Beta Fund",
-    "return3Year": -10.67,
+    "return3Year": -10.6,
     "totalAssets": 345499136
   },
   "BTC": {
@@ -597,7 +597,7 @@ const TICKER_DB = {
     "expenseRatio": 0.63,
     "family": "Alpha Architect",
     "name": "Alpha Architect Tail Risk ETF",
-    "return3Year": 3.59,
+    "return3Year": 3.38,
     "totalAssets": 727972288
   },
   "CAPE": {
@@ -607,7 +607,7 @@ const TICKER_DB = {
     "expenseRatio": 0.65,
     "family": "DoubleLine ETF Trust",
     "name": "DoubleLine Shiller CAPE U.S. Equities ETF",
-    "return3Year": 11.78,
+    "return3Year": 12.12,
     "totalAssets": 206260432
   },
   "CASH": {
@@ -617,8 +617,8 @@ const TICKER_DB = {
     "expenseRatio": 0.11,
     "family": "Global X Investments Canada Inc.",
     "name": "Global X High Interest Savings ETF",
-    "return3Year": 3.16,
-    "totalAssets": 6621309440
+    "return3Year": 3.15,
+    "totalAssets": 6656797184
   },
   "CBIL": {
     "beta3Year": 0.0,
@@ -647,8 +647,8 @@ const TICKER_DB = {
     "expenseRatio": 0.25,
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares Edge MSCI Europe Momentum Factor UCITS ETF EUR (Acc)",
-    "return3Year": 19.93,
-    "totalAssets": 742922176
+    "return3Year": 20.65,
+    "totalAssets": 753738560
   },
   "CEMU": {
     "beta3Year": 1.0,
@@ -667,7 +667,7 @@ const TICKER_DB = {
     "expenseRatio": 0.67,
     "family": "VanEck",
     "name": "VanEck CMCI Commodity Strategy ETF",
-    "return3Year": 10.99,
+    "return3Year": 11.26,
     "totalAssets": 3136212
   },
   "CORE": {
@@ -678,7 +678,7 @@ const TICKER_DB = {
     "family": "PIMCO Canada",
     "name": "PIMCO Canadian Core Bond Fund ETF",
     "return3Year": null,
-    "totalAssets": 545908224
+    "totalAssets": 620957632
   },
   "COSIC": {
     "beta3Year": 0.0,
@@ -687,7 +687,7 @@ const TICKER_DB = {
     "expenseRatio": 0.34,
     "family": "UBS Asset Management (Europe) S.A.",
     "name": "UBS CMCI Commodity Carry SF UCITS ETF hCHF acc",
-    "return3Year": -5.15,
+    "return3Year": -5.21,
     "totalAssets": null
   },
   "CPI": {
@@ -717,7 +717,7 @@ const TICKER_DB = {
     "expenseRatio": 0.86,
     "family": "Simplify Asset Management",
     "name": "Simplify Managed Futures Strategy ETF",
-    "return3Year": 6.83,
+    "return3Year": 6.96,
     "totalAssets": 1363676544
   },
   "DAX": {
@@ -727,7 +727,7 @@ const TICKER_DB = {
     "expenseRatio": 0.2,
     "family": "Global X Funds",
     "name": "Global X DAX Germany ETF",
-    "return3Year": 20.04,
+    "return3Year": 20.77,
     "totalAssets": 202313520
   },
   "DBMF": {
@@ -737,7 +737,7 @@ const TICKER_DB = {
     "expenseRatio": 0.85,
     "family": "iM Global Partner Fund Management",
     "name": "iMGP DBi Managed Futures Strategy ETF",
-    "return3Year": 9.47,
+    "return3Year": 10.3,
     "totalAssets": 5182067712
   },
   "DBMFE": {
@@ -757,8 +757,8 @@ const TICKER_DB = {
     "expenseRatio": 0.35,
     "family": "DWS Investment S.A. (ETF)",
     "name": "Xtrackers LevDAX Daily Swap UCITS ETF 1C",
-    "return3Year": 33.27,
-    "totalAssets": 55194192
+    "return3Year": 35.25,
+    "totalAssets": 61508636
   },
   "DBPG": {
     "beta3Year": null,
@@ -768,7 +768,7 @@ const TICKER_DB = {
     "family": "DWS Investment S.A. (ETF)",
     "name": "Xtrackers S&P 500 2x Leveraged Daily Swap UCITS ETF 1C",
     "return3Year": null,
-    "totalAssets": 613765760
+    "totalAssets": 606733312
   },
   "DCAM": {
     "beta3Year": 0.0,
@@ -778,7 +778,7 @@ const TICKER_DB = {
     "family": "Amundi Asset Management",
     "name": "Amundi PEA Monde (MSCI World) UCITS ETF",
     "return3Year": null,
-    "totalAssets": 1537209600
+    "totalAssets": 1759941248
   },
   "DCOR": {
     "beta3Year": 0.94,
@@ -787,7 +787,7 @@ const TICKER_DB = {
     "expenseRatio": 0.15,
     "family": "Dimensional Fund Advisors",
     "name": "DFA U.S. Core Equity 1 Portfolio \u2013 ETF Class Shares",
-    "return3Year": 19.01,
+    "return3Year": 19.76,
     "totalAssets": 45051215872
   },
   "DEGC": {
@@ -828,7 +828,7 @@ const TICKER_DB = {
     "family": "WisdomTree Management Limited",
     "name": "WisdomTree Emerging Markets High Dividend UCITS ETF - Acc",
     "return3Year": null,
-    "totalAssets": 301122816
+    "totalAssets": 287434336
   },
   "DFAC": {
     "beta3Year": 0.94,
@@ -837,7 +837,7 @@ const TICKER_DB = {
     "expenseRatio": 0.18,
     "family": "Dimensional Fund Advisors",
     "name": "DFA U.S. Core Equity 2 Portfolio-ETF Class Shares",
-    "return3Year": 18.49,
+    "return3Year": 19.27,
     "totalAssets": 87722975232
   },
   "DFAE": {
@@ -847,7 +847,7 @@ const TICKER_DB = {
     "expenseRatio": 0.29,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional Emerging Core Equity Market ETF",
-    "return3Year": 17.58,
+    "return3Year": 19.09,
     "totalAssets": 9260778496
   },
   "DFAI": {
@@ -857,7 +857,7 @@ const TICKER_DB = {
     "expenseRatio": 0.18,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional International Core Equity Market ETF",
-    "return3Year": 18.94,
+    "return3Year": 19.8,
     "totalAssets": 18161735680
   },
   "DFAT": {
@@ -867,7 +867,7 @@ const TICKER_DB = {
     "expenseRatio": 0.29,
     "family": "Dimensional Fund Advisors",
     "name": "DFA U.S. Targeted Value Portfolio-ETF Class Shares",
-    "return3Year": 14.9,
+    "return3Year": 16.32,
     "totalAssets": 31396542464
   },
   "DFAW": {
@@ -877,7 +877,7 @@ const TICKER_DB = {
     "expenseRatio": 0.24,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional World Equity ETF",
-    "return3Year": 19.42,
+    "return3Year": 20.25,
     "totalAssets": 1709329792
   },
   "DFAX": {
@@ -887,7 +887,7 @@ const TICKER_DB = {
     "expenseRatio": 0.28,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional World ex U.S. Core Equity 2 ETF",
-    "return3Year": 19.01,
+    "return3Year": 20.1,
     "totalAssets": 12057341952
   },
   "DFEM": {
@@ -897,7 +897,7 @@ const TICKER_DB = {
     "expenseRatio": 0.39,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional Emerging Markets Core Equity 2 ETF",
-    "return3Year": 16.93,
+    "return3Year": 18.35,
     "totalAssets": 8925057024
   },
   "DFEV": {
@@ -907,7 +907,7 @@ const TICKER_DB = {
     "expenseRatio": 0.43,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional Emerging Markets Value ETF",
-    "return3Year": 20.14,
+    "return3Year": 21.81,
     "totalAssets": 2141671040
   },
   "DFFVX": {
@@ -927,7 +927,7 @@ const TICKER_DB = {
     "expenseRatio": 0.22,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional Global Core Plus Fixed Income ETF",
-    "return3Year": null,
+    "return3Year": 5.27,
     "totalAssets": 3792751360
   },
   "DFIC": {
@@ -937,7 +937,7 @@ const TICKER_DB = {
     "expenseRatio": 0.22,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional International Core Equity 2 ETF",
-    "return3Year": 19.75,
+    "return3Year": 20.6,
     "totalAssets": 15270262784
   },
   "DFIV": {
@@ -947,7 +947,7 @@ const TICKER_DB = {
     "expenseRatio": 0.27,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional International Value ETF",
-    "return3Year": 24.31,
+    "return3Year": 25.42,
     "totalAssets": 22082947072
   },
   "DFIVX": {
@@ -967,7 +967,7 @@ const TICKER_DB = {
     "expenseRatio": 0.58,
     "family": "WisdomTree",
     "name": "WisdomTree Japan SmallCap Dividend Fund",
-    "return3Year": 17.91,
+    "return3Year": 20.7,
     "totalAssets": 434618656
   },
   "DFSV": {
@@ -977,7 +977,7 @@ const TICKER_DB = {
     "expenseRatio": 0.31,
     "family": "Dimensional Fund Advisors",
     "name": "DFA U.S. Small Cap Value Portfolio \u2013 ETF Class Shares",
-    "return3Year": 15.19,
+    "return3Year": 16.79,
     "totalAssets": 27769837568
   },
   "DFSVX": {
@@ -997,7 +997,7 @@ const TICKER_DB = {
     "expenseRatio": 0.09,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional U.S. Equity Market ETF",
-    "return3Year": 20.54,
+    "return3Year": 21.22,
     "totalAssets": 21484394496
   },
   "DGS": {
@@ -1007,18 +1007,18 @@ const TICKER_DB = {
     "expenseRatio": 0.58,
     "family": "WisdomTree",
     "name": "WisdomTree Emerging Markets SmallCap Dividend Fund",
-    "return3Year": 11.61,
+    "return3Year": 12.26,
     "totalAssets": 1591393280
   },
   "DGSD": {
-    "beta3Year": 0.8,
+    "beta3Year": 0.79,
     "category": "Small Cap",
     "description": "",
     "expenseRatio": 0.54,
     "family": "WisdomTree Management Limited",
     "name": "WisdomTree Emerging Markets SmallCap Dividend UCITS ETF",
-    "return3Year": 10.16,
-    "totalAssets": 43747268
+    "return3Year": 10.83,
+    "totalAssets": 40437312
   },
   "DIHP": {
     "beta3Year": 0.88,
@@ -1027,7 +1027,7 @@ const TICKER_DB = {
     "expenseRatio": 0.27,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional International High Profitability ETF",
-    "return3Year": 14.97,
+    "return3Year": 15.67,
     "totalAssets": 6578715136
   },
   "DISV": {
@@ -1037,17 +1037,17 @@ const TICKER_DB = {
     "expenseRatio": 0.42,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional International Small Cap Value ETF",
-    "return3Year": 24.1,
+    "return3Year": 25.22,
     "totalAssets": 5109394432
   },
   "DTLA": {
-    "beta3Year": 2.64,
+    "beta3Year": 2.61,
     "category": "Treasury Bonds",
     "description": "",
     "expenseRatio": 0.07,
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares $ Treasury Bond 20+yr UCITS ETF USD (Acc)",
-    "return3Year": 2.56,
+    "return3Year": 1.22,
     "totalAssets": null
   },
   "DUHP": {
@@ -1057,7 +1057,7 @@ const TICKER_DB = {
     "expenseRatio": 0.22,
     "family": "Dimensional Fund Advisors",
     "name": "DFA U.S. High Relative Profitability Portfolio \u2013 ETF Class Shares",
-    "return3Year": 16.47,
+    "return3Year": 17.24,
     "totalAssets": 19371448320
   },
   "DXIV": {
@@ -1097,7 +1097,7 @@ const TICKER_DB = {
     "expenseRatio": 1.09,
     "family": "Direxion Funds",
     "name": "Direxion Daily MSCI Emerging Markets Bull 3X Shares",
-    "return3Year": 28.22,
+    "return3Year": 33.03,
     "totalAssets": 118968616
   },
   "EDV": {
@@ -1107,7 +1107,7 @@ const TICKER_DB = {
     "expenseRatio": 0.05,
     "family": "Vanguard",
     "name": "Vanguard Extended Duration Treasury Index Fund ETF Shares",
-    "return3Year": 0.51,
+    "return3Year": -1.58,
     "totalAssets": 4339247616
   },
   "EIMI": {
@@ -1118,7 +1118,7 @@ const TICKER_DB = {
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares Core MSCI EM IMI UCITS ETF USD (Acc)",
     "return3Year": null,
-    "totalAssets": 46803992576
+    "totalAssets": 43355635712
   },
   "EIPCX": {
     "beta3Year": 0.75,
@@ -1137,7 +1137,7 @@ const TICKER_DB = {
     "expenseRatio": 0.26,
     "family": "iShares",
     "name": "iShares Emerging Markets Equity Factor ETF",
-    "return3Year": 19.86,
+    "return3Year": 21.21,
     "totalAssets": 1785627264
   },
   "EMXC": {
@@ -1147,7 +1147,7 @@ const TICKER_DB = {
     "expenseRatio": 0.25,
     "family": "iShares",
     "name": "iShares MSCI Emerging Markets ex China ETF",
-    "return3Year": 21.53,
+    "return3Year": 23.84,
     "totalAssets": 25444210688
   },
   "ESE": {
@@ -1167,7 +1167,7 @@ const TICKER_DB = {
     "expenseRatio": 0.32,
     "family": "Northern Trust",
     "name": "Northern Trust STOXX US ESG Select ETF",
-    "return3Year": 19.68,
+    "return3Year": 20.45,
     "totalAssets": 136832224
   },
   "EUNK": {
@@ -1178,7 +1178,7 @@ const TICKER_DB = {
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares Core MSCI Europe UCITS ETF EUR (Acc)",
     "return3Year": null,
-    "totalAssets": 15726074880
+    "totalAssets": 16099558400
   },
   "EUNL": {
     "beta3Year": null,
@@ -1198,7 +1198,7 @@ const TICKER_DB = {
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares Edge MSCI EM Minimum Volatility UCITS ETF USD (Acc)",
     "return3Year": null,
-    "totalAssets": 490196512
+    "totalAssets": 481107712
   },
   "EUR": {
     "beta3Year": 0.92,
@@ -1217,7 +1217,7 @@ const TICKER_DB = {
     "expenseRatio": 1.04,
     "family": "Direxion Funds",
     "name": "Direxion Daily FTSE Europe Bull 3X Shares",
-    "return3Year": 36.83,
+    "return3Year": 38.45,
     "totalAssets": 40525264
   },
   "EWG": {
@@ -1227,7 +1227,7 @@ const TICKER_DB = {
     "expenseRatio": 0.49,
     "family": "iShares",
     "name": "iShares MSCI Germany ETF",
-    "return3Year": 19.23,
+    "return3Year": 19.95,
     "totalAssets": 1570313472
   },
   "EWJV": {
@@ -1237,7 +1237,7 @@ const TICKER_DB = {
     "expenseRatio": 0.15,
     "family": "iShares",
     "name": "iShares MSCI Japan Value ETF",
-    "return3Year": 21.66,
+    "return3Year": 23.77,
     "totalAssets": 766420736
   },
   "EXUS": {
@@ -1257,7 +1257,7 @@ const TICKER_DB = {
     "expenseRatio": 0.63,
     "family": "Cambria",
     "name": "Cambria Emerging Shareholder Yield ETF",
-    "return3Year": 20.15,
+    "return3Year": 20.84,
     "totalAssets": 898857152
   },
   "FBTC": {
@@ -1277,7 +1277,7 @@ const TICKER_DB = {
     "expenseRatio": 0.8,
     "family": "First Trust",
     "name": "First Trust Emerging Markets AlphaDEX Fund",
-    "return3Year": 16.49,
+    "return3Year": 17.52,
     "totalAssets": 756486656
   },
   "FEMS": {
@@ -1287,7 +1287,7 @@ const TICKER_DB = {
     "expenseRatio": 0.8,
     "family": "First Trust",
     "name": "First Trust Emerging Markets Small Cap AlphaDEX Fund",
-    "return3Year": 4.68,
+    "return3Year": 6.12,
     "totalAssets": 195212528
   },
   "FLKR": {
@@ -1297,7 +1297,7 @@ const TICKER_DB = {
     "expenseRatio": 0.09,
     "family": "Franklin Templeton, Inc",
     "name": "Franklin FTSE South Korea ETF",
-    "return3Year": 33.55,
+    "return3Year": 37.64,
     "totalAssets": 1791192448
   },
   "FLTR": {
@@ -1307,7 +1307,7 @@ const TICKER_DB = {
     "expenseRatio": 0.14,
     "family": "VanEck",
     "name": "VanEck IG Floating Rate ETF",
-    "return3Year": 5.83,
+    "return3Year": 5.81,
     "totalAssets": 3656731904
   },
   "FLXE": {
@@ -1347,7 +1347,7 @@ const TICKER_DB = {
     "expenseRatio": 0.39,
     "family": "Schwab ETFs",
     "name": "Schwab Fundamental Emerging Markets Equity ETF",
-    "return3Year": 20.22,
+    "return3Year": 20.7,
     "totalAssets": 9967170560
   },
   "FOMO": {
@@ -1367,17 +1367,17 @@ const TICKER_DB = {
     "expenseRatio": 0.49,
     "family": "Life + Liberty Investments, LLC",
     "name": "Freedom 100 Emerging Markets ETF",
-    "return3Year": 28.41,
+    "return3Year": 30.8,
     "totalAssets": 3232855040
   },
   "FREM": {
-    "beta3Year": 0.66,
+    "beta3Year": 0.64,
     "category": "Emerging Markets",
     "description": "",
     "expenseRatio": 0.45,
     "family": "Franklin Templeton International Services S.\u00e0 r.l.",
     "name": "Franklin EM Multi-Factor Equity UCITS ETF",
-    "return3Year": 17.52,
+    "return3Year": 17.92,
     "totalAssets": null
   },
   "FSKAX": {
@@ -1421,14 +1421,14 @@ const TICKER_DB = {
     "totalAssets": 25981286400
   },
   "FUD": {
-    "beta3Year": 0.31,
+    "beta3Year": 0.21,
     "category": "Value",
     "description": "",
     "expenseRatio": 0.76,
     "family": "FT Portfolios Canada Co",
     "name": "First Trust Value Line Dividend ETF Common",
-    "return3Year": 10.83,
-    "totalAssets": 7287454
+    "return3Year": 10.48,
+    "totalAssets": 7854353
   },
   "FXAIX": {
     "beta3Year": 0.97,
@@ -1447,7 +1447,7 @@ const TICKER_DB = {
     "expenseRatio": 0.59,
     "family": "Cambria",
     "name": "Cambria Foreign Shareholder Yield ETF",
-    "return3Year": 22.39,
+    "return3Year": 23.65,
     "totalAssets": 755425344
   },
   "FZILX": {
@@ -1477,7 +1477,7 @@ const TICKER_DB = {
     "expenseRatio": 0.2,
     "family": "WisdomTree",
     "name": "WisdomTree Efficient Gold Plus Equity Strategy Fund",
-    "return3Year": 40.2,
+    "return3Year": 39.39,
     "totalAssets": 374952032
   },
   "GLD": {
@@ -1487,7 +1487,7 @@ const TICKER_DB = {
     "expenseRatio": 0.4,
     "family": "State Street Investment Management",
     "name": "SPDR Gold Shares",
-    "return3Year": 26.66,
+    "return3Year": 25.34,
     "totalAssets": 131009642496
   },
   "GLDM": {
@@ -1497,18 +1497,18 @@ const TICKER_DB = {
     "expenseRatio": 0.1,
     "family": "State Street Investment Management",
     "name": "SPDR Gold MiniShares",
-    "return3Year": 27.04,
+    "return3Year": 25.71,
     "totalAssets": 29630820352
   },
   "GLTL": {
-    "beta3Year": 1.73,
+    "beta3Year": 1.74,
     "category": "Government Bonds",
     "description": "",
     "expenseRatio": 0.15,
     "family": "State Street Global Advisors Europe Limited",
     "name": "State Street SPDR Bloomberg 15+ Year Gilt UCITS ETF",
-    "return3Year": 0.75,
-    "totalAssets": 256422944
+    "return3Year": -0.6,
+    "totalAssets": 276863104
   },
   "GOOG": {
     "beta3Year": null,
@@ -1527,7 +1527,7 @@ const TICKER_DB = {
     "expenseRatio": 0.1,
     "family": "iShares",
     "name": "iShares 25+ Year Treasury STRIPS Bond ETF",
-    "return3Year": -1.4,
+    "return3Year": -3.67,
     "totalAssets": 369979584
   },
   "GVAL": {
@@ -1537,7 +1537,7 @@ const TICKER_DB = {
     "expenseRatio": 0.68,
     "family": "Cambria",
     "name": "Cambria Global Value ETF",
-    "return3Year": 26.19,
+    "return3Year": 26.96,
     "totalAssets": 575476800
   },
   "HFGM": {
@@ -1557,7 +1557,7 @@ const TICKER_DB = {
     "expenseRatio": 0.29,
     "family": "Alpha Architect",
     "name": "Alpha Architect High Inflation And Deflation ETF",
-    "return3Year": 3.86,
+    "return3Year": 3.9,
     "totalAssets": 140286432
   },
   "HIGH": {
@@ -1567,7 +1567,7 @@ const TICKER_DB = {
     "expenseRatio": 0.56,
     "family": "Simplify Asset Management",
     "name": "Simplify Enhanced Income ETF",
-    "return3Year": 1.04,
+    "return3Year": 1.16,
     "totalAssets": 55644652
   },
   "HYSA": {
@@ -1576,8 +1576,8 @@ const TICKER_DB = {
     "description": "The fund is \u201cactively managed\u201d and does not seek to replicate the performance of a specified index. It operates as a \u201cfund of funds,\u201d meaning that it primarily invests its assets in securities of other ETFs. The fund is non-diversified.",
     "expenseRatio": 0.55,
     "family": "BondBloxx Investment Management",
-    "name": "BondBloxx High Yield Income ETF",
-    "return3Year": 6.91,
+    "name": "Bondbloxx USD High Yield Bond Sector Rotation ETF",
+    "return3Year": 6.82,
     "totalAssets": 111463280
   },
   "IAUM": {
@@ -1587,18 +1587,18 @@ const TICKER_DB = {
     "expenseRatio": 0.09,
     "family": "iShares",
     "name": "iShares Gold Trust Micro",
-    "return3Year": 27.06,
+    "return3Year": 25.75,
     "totalAssets": 7869192704
   },
   "IBC0": {
-    "beta3Year": 0.96,
+    "beta3Year": 0.95,
     "category": "Factors",
     "description": "",
     "expenseRatio": 0.25,
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares STOXX Europe Equity Multifactor UCITS ETF EUR (Acc)",
-    "return3Year": 20.21,
-    "totalAssets": 877818624
+    "return3Year": 20.72,
+    "totalAssets": 869737536
   },
   "IBCI": {
     "beta3Year": 1.02,
@@ -1637,7 +1637,7 @@ const TICKER_DB = {
     "expenseRatio": 0.04,
     "family": "iShares",
     "name": "iShares Core MSCI International Developed Markets ETF",
-    "return3Year": 18.3,
+    "return3Year": 19.11,
     "totalAssets": 33795774464
   },
   "IDMO": {
@@ -1647,7 +1647,7 @@ const TICKER_DB = {
     "expenseRatio": 0.25,
     "family": "Invesco",
     "name": "Invesco S&P International Developed Momentum ETF",
-    "return3Year": 21.56,
+    "return3Year": 22.68,
     "totalAssets": 4153447168
   },
   "IEF": {
@@ -1657,7 +1657,7 @@ const TICKER_DB = {
     "expenseRatio": 0.15,
     "family": "iShares",
     "name": "iShares 7-10 Year Treasury Bond ETF",
-    "return3Year": 4.1,
+    "return3Year": 3.39,
     "totalAssets": 43529359360
   },
   "IEFA": {
@@ -1667,7 +1667,7 @@ const TICKER_DB = {
     "expenseRatio": 0.07,
     "family": "iShares",
     "name": "iShares Core MSCI EAFE ETF",
-    "return3Year": 17.47,
+    "return3Year": 18.36,
     "totalAssets": 189301850112
   },
   "IEMA": {
@@ -1687,7 +1687,7 @@ const TICKER_DB = {
     "expenseRatio": 0.09,
     "family": "iShares",
     "name": "iShares Core MSCI Emerging Markets ETF",
-    "return3Year": 17.52,
+    "return3Year": 19.01,
     "totalAssets": 145913298944
   },
   "IEMO": {
@@ -1698,7 +1698,7 @@ const TICKER_DB = {
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares Edge MSCI Europe Momentum Factor UCITS ETF EUR (Acc)",
     "return3Year": null,
-    "totalAssets": 742922176
+    "totalAssets": 753738560
   },
   "IGLA": {
     "beta3Year": 0.98,
@@ -1707,7 +1707,7 @@ const TICKER_DB = {
     "expenseRatio": 0.2,
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares Global Govt Bond UCITS ETF USD (Acc)",
-    "return3Year": 2.38,
+    "return3Year": 1.88,
     "totalAssets": null
   },
   "II": {
@@ -1737,7 +1737,7 @@ const TICKER_DB = {
     "expenseRatio": 0.3,
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares US Mortgage Backed Securities UCITS ETF GBP Hedged (Dist)",
-    "return3Year": 4.9,
+    "return3Year": 4.5,
     "totalAssets": null
   },
   "IMIE": {
@@ -1748,7 +1748,7 @@ const TICKER_DB = {
     "family": "State Street Global Advisors Europe Limited",
     "name": "State Street SPDR MSCI All Country World Investable Market UCITS ETF",
     "return3Year": null,
-    "totalAssets": 9161227264
+    "totalAssets": 9649141760
   },
   "IMOM": {
     "beta3Year": 1.32,
@@ -1757,7 +1757,7 @@ const TICKER_DB = {
     "expenseRatio": 0.38,
     "family": "Alpha Architect",
     "name": "Alpha Architect International Quantitative Momentum ETF",
-    "return3Year": 16.3,
+    "return3Year": 16.69,
     "totalAssets": 144273440
   },
   "IMTM": {
@@ -1767,7 +1767,7 @@ const TICKER_DB = {
     "expenseRatio": 0.3,
     "family": "iShares",
     "name": "iShares MSCI Intl Momentum Factor ETF",
-    "return3Year": 18.79,
+    "return3Year": 19.87,
     "totalAssets": 4174400512
   },
   "INDEX": {
@@ -1787,7 +1787,7 @@ const TICKER_DB = {
     "expenseRatio": 0.79,
     "family": "Main Management ETFs",
     "name": "Main International ETF",
-    "return3Year": 15.27,
+    "return3Year": 16.05,
     "totalAssets": 238281840
   },
   "IQEA": {
@@ -1808,7 +1808,7 @@ const TICKER_DB = {
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares Gold Producers UCITS ETF USD (Acc)",
     "return3Year": null,
-    "totalAssets": 4217255168
+    "totalAssets": 3829893632
   },
   "IS3N": {
     "beta3Year": null,
@@ -1818,7 +1818,7 @@ const TICKER_DB = {
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares Core MSCI EM IMI UCITS ETF USD (Acc)",
     "return3Year": null,
-    "totalAssets": 46803992576
+    "totalAssets": 43355635712
   },
   "IS3R": {
     "beta3Year": null,
@@ -1828,7 +1828,7 @@ const TICKER_DB = {
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares Edge MSCI World Momentum Factor UCITS ETF USD (Acc)",
     "return3Year": null,
-    "totalAssets": 6381493248
+    "totalAssets": 5986308608
   },
   "IS3S": {
     "beta3Year": null,
@@ -1838,7 +1838,7 @@ const TICKER_DB = {
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares Edge MSCI World Value Factor UCITS ETF USD (Acc)",
     "return3Year": null,
-    "totalAssets": 7786748928
+    "totalAssets": 7582051328
   },
   "ISCF": {
     "beta3Year": 0.94,
@@ -1847,7 +1847,7 @@ const TICKER_DB = {
     "expenseRatio": 0.24,
     "family": "iShares",
     "name": "iShares International Small-Cap Equity Factor ETF",
-    "return3Year": 18.29,
+    "return3Year": 19.11,
     "totalAssets": 710607488
   },
   "ITOT": {
@@ -1857,7 +1857,7 @@ const TICKER_DB = {
     "expenseRatio": 0.03,
     "family": "iShares",
     "name": "iShares Core S&P Total U.S. Stock Market ETF",
-    "return3Year": 20.38,
+    "return3Year": 21.01,
     "totalAssets": 95473131520
   },
   "IUSQ": {
@@ -1877,17 +1877,17 @@ const TICKER_DB = {
     "expenseRatio": 0.38,
     "family": "Alpha Architect",
     "name": "Alpha Architect International Quantitative Value ETF",
-    "return3Year": 20.05,
+    "return3Year": 21.14,
     "totalAssets": 227869472
   },
   "IWDA": {
-    "beta3Year": 0.98,
+    "beta3Year": 0.97,
     "category": "Developed Markets",
     "description": "",
     "expenseRatio": 0.2,
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares Core MSCI World UCITS ETF USD (Acc)",
-    "return3Year": 19.85,
+    "return3Year": 20.12,
     "totalAssets": null
   },
   "IWDS": {
@@ -1908,7 +1908,7 @@ const TICKER_DB = {
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares Edge MSCI World Momentum Factor UCITS ETF USD (Acc)",
     "return3Year": null,
-    "totalAssets": 6381493248
+    "totalAssets": 5986308608
   },
   "IWHC": {
     "beta3Year": null,
@@ -1928,7 +1928,7 @@ const TICKER_DB = {
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares Edge MSCI World Momentum Factor UCITS ETF USD (Acc)",
     "return3Year": null,
-    "totalAssets": 6381493248
+    "totalAssets": 5986308608
   },
   "JEPI": {
     "beta3Year": 0.4,
@@ -1937,7 +1937,7 @@ const TICKER_DB = {
     "expenseRatio": 0.35,
     "family": "JPMorgan",
     "name": "JPMorgan Equity Premium Income ETF",
-    "return3Year": 10.01,
+    "return3Year": 10.94,
     "totalAssets": 46156169216
   },
   "JOGS": {
@@ -1948,7 +1948,7 @@ const TICKER_DB = {
     "family": "HANetf Management Limited",
     "name": "Jupiter Origin Global Smaller Companies Active UCITS ETF USD Acc",
     "return3Year": null,
-    "totalAssets": 19475764
+    "totalAssets": 18507388
   },
   "JPGL": {
     "beta3Year": null,
@@ -1958,7 +1958,7 @@ const TICKER_DB = {
     "family": "JPMorgan Asset Management (Europe) S.\u00e0 r.l.",
     "name": "JPM Global Equity Multi-Factor UCITS ETF USD Acc",
     "return3Year": null,
-    "totalAssets": 292904192
+    "totalAssets": 309305920
   },
   "JPLG": {
     "beta3Year": null,
@@ -1968,7 +1968,7 @@ const TICKER_DB = {
     "family": "JPMorgan Asset Management (Europe) S.\u00e0 r.l.",
     "name": "JPM Global Equity Multi-Factor UCITS ETF USD Acc",
     "return3Year": null,
-    "totalAssets": 292904192
+    "totalAssets": 309305920
   },
   "JPY": {
     "beta3Year": 0.0,
@@ -1987,7 +1987,7 @@ const TICKER_DB = {
     "expenseRatio": 0.9,
     "family": "KraneShares",
     "name": "KraneShares Mount Lucas Managed Futures Index Strategy ETF",
-    "return3Year": -0.67,
+    "return3Year": -0.04,
     "totalAssets": 595566848
   },
   "LCG": {
@@ -2108,7 +2108,7 @@ const TICKER_DB = {
     "family": "WisdomTree Management Limited",
     "name": "WisdomTree Global Efficient Core UCITS ETF USD Acc",
     "return3Year": null,
-    "totalAssets": 96431952
+    "totalAssets": 100991320
   },
   "NTSI": {
     "beta3Year": 1.96,
@@ -2117,7 +2117,7 @@ const TICKER_DB = {
     "expenseRatio": 0.28,
     "family": "WisdomTree",
     "name": "WisdomTree International Efficient Core Fund",
-    "return3Year": 16.12,
+    "return3Year": 16.47,
     "totalAssets": 487991040
   },
   "NTSX": {
@@ -2127,7 +2127,7 @@ const TICKER_DB = {
     "expenseRatio": 0.22,
     "family": "WisdomTree",
     "name": "WisdomTree U.S. Efficient Core Fund",
-    "return3Year": 18.83,
+    "return3Year": 19.04,
     "totalAssets": 1342864256
   },
   "NTSZ": {
@@ -2138,7 +2138,7 @@ const TICKER_DB = {
     "family": "WisdomTree Management Limited",
     "name": "WisdomTree Eurozone Efficient Core UCITS ETF - EUR Acc",
     "return3Year": null,
-    "totalAssets": 6509300
+    "totalAssets": 7621021
   },
   "PDBC": {
     "beta3Year": 1.05,
@@ -2147,7 +2147,7 @@ const TICKER_DB = {
     "expenseRatio": 0.59,
     "family": "Invesco",
     "name": "Invesco Optimum Yield Diversified Commodity Strategy No K-1 ETF",
-    "return3Year": 12.6,
+    "return3Year": 12.4,
     "totalAssets": 8063454720
   },
   "PQTIX": {
@@ -2167,17 +2167,17 @@ const TICKER_DB = {
     "expenseRatio": 0.05,
     "family": "Amundi Luxembourg S.A.",
     "name": "Amundi Index Solutions - Amundi Prime Euro Government Bond UCITS ETF Acc",
-    "return3Year": 2.26,
-    "totalAssets": 1816899072
+    "return3Year": 1.91,
+    "totalAssets": 1857884160
   },
   "PRAZ": {
-    "beta3Year": 1.01,
+    "beta3Year": 1.02,
     "category": "Developed Markets",
     "description": "",
     "expenseRatio": 0.05,
     "family": "Amundi Luxembourg S.A.",
     "name": "Amundi Index Solutions - Amundi Prime Eurozone UCITS ETF DR (C)",
-    "return3Year": 18.04,
+    "return3Year": 18.46,
     "totalAssets": null
   },
   "PSRU": {
@@ -2297,7 +2297,7 @@ const TICKER_DB = {
     "expenseRatio": 0.28,
     "family": "Alpha Architect",
     "name": "Alpha Architect U.S. Quantitative Momentum ETF",
-    "return3Year": 15.64,
+    "return3Year": 16.04,
     "totalAssets": 418049824
   },
   "QNZIX": {
@@ -2347,7 +2347,7 @@ const TICKER_DB = {
     "expenseRatio": 0.28,
     "family": "Alpha Architect",
     "name": "Alpha Architect U.S. Quantitative Value ETF",
-    "return3Year": 21.47,
+    "return3Year": 22.86,
     "totalAssets": 714842816
   },
   "RAUS": {
@@ -2388,7 +2388,7 @@ const TICKER_DB = {
     "family": "American Investments",
     "name": "American Funds EUPAC R-6",
     "return3Year": null,
-    "totalAssets": 126210924544
+    "totalAssets": 126129668096
   },
   "RESP": {
     "beta3Year": 0.97,
@@ -2407,7 +2407,7 @@ const TICKER_DB = {
     "expenseRatio": 0.35,
     "family": "Invesco",
     "name": "Invesco S&P 500 Pure Value ETF",
-    "return3Year": 21.26,
+    "return3Year": 22.86,
     "totalAssets": 1775388288
   },
   "RQP": {
@@ -2417,8 +2417,8 @@ const TICKER_DB = {
     "expenseRatio": 0.22,
     "family": "RBC Global Asset Management Inc.",
     "name": "RBC Target 2027 Canadian Corporate Bond Index ETF",
-    "return3Year": 5.52,
-    "totalAssets": 841691136
+    "return3Year": 5.5,
+    "totalAssets": 854932800
   },
   "RQR": {
     "beta3Year": 0.76,
@@ -2427,8 +2427,8 @@ const TICKER_DB = {
     "expenseRatio": 0.22,
     "family": "RBC Global Asset Management Inc.",
     "name": "RBC Target 2029 Canadian Corporate Bond ETF",
-    "return3Year": 6.1,
-    "totalAssets": 592661824
+    "return3Year": 5.99,
+    "totalAssets": 627279936
   },
   "RQS": {
     "beta3Year": 0.0,
@@ -2438,7 +2438,7 @@ const TICKER_DB = {
     "family": "RBC Global Asset Management Inc.",
     "name": "RBC Target 2030 Canadian Corporate Bond Index ETF",
     "return3Year": null,
-    "totalAssets": 463157056
+    "totalAssets": 487009472
   },
   "RQT": {
     "beta3Year": 0.0,
@@ -2448,7 +2448,7 @@ const TICKER_DB = {
     "family": "RBC Global Asset Management Inc.",
     "name": "RBC Target 2031 Canadian Corporate Bond ETF",
     "return3Year": null,
-    "totalAssets": 421245728
+    "totalAssets": 452945472
   },
   "RSBA": {
     "beta3Year": 0.0,
@@ -2467,7 +2467,7 @@ const TICKER_DB = {
     "expenseRatio": 1.01,
     "family": "Return stacked ETFs",
     "name": "Return Stacked Bonds & Managed Futures ETF",
-    "return3Year": 4.84,
+    "return3Year": 5.01,
     "totalAssets": 162133888
   },
   "RSBY": {
@@ -2497,7 +2497,7 @@ const TICKER_DB = {
     "expenseRatio": 0.99,
     "family": "Return stacked ETFs",
     "name": "Return Stacked U.S. Stocks & Managed Futures ETF",
-    "return3Year": 19.53,
+    "return3Year": 20.97,
     "totalAssets": 572880256
   },
   "RSSX": {
@@ -2527,7 +2527,7 @@ const TICKER_DB = {
     "expenseRatio": 0.03,
     "family": "Schwab ETFs",
     "name": "Schwab U.S. TIPS ETF",
-    "return3Year": 4.24,
+    "return3Year": 3.79,
     "totalAssets": 17500973056
   },
   "SGOV": {
@@ -2537,7 +2537,7 @@ const TICKER_DB = {
     "expenseRatio": 0.09,
     "family": "iShares",
     "name": "iShares 0-3 Month Treasury Bond ETF",
-    "return3Year": 4.5,
+    "return3Year": 4.49,
     "totalAssets": 116836941824
   },
   "SMB": {
@@ -2547,7 +2547,7 @@ const TICKER_DB = {
     "expenseRatio": 0.07,
     "family": "VanEck",
     "name": "VanEck Short Muni ETF",
-    "return3Year": 3.52,
+    "return3Year": 3.22,
     "totalAssets": 394299168
   },
   "SPIA": {
@@ -2558,7 +2558,7 @@ const TICKER_DB = {
     "family": "UBS Fund Management (Switzerland) AG",
     "name": "UBS Core SPI ETF CHF acc",
     "return3Year": null,
-    "totalAssets": 2286473984
+    "totalAssets": 2554352640
   },
   "SPPW": {
     "beta3Year": null,
@@ -2577,7 +2577,7 @@ const TICKER_DB = {
     "expenseRatio": 0.6,
     "family": "Direxion Funds",
     "name": "Direxion Daily S&P 500 Bull 2X Shares",
-    "return3Year": 34.17,
+    "return3Year": 35.44,
     "totalAssets": 288739776
   },
   "SPY": {
@@ -2587,7 +2587,7 @@ const TICKER_DB = {
     "expenseRatio": 0.0945,
     "family": "State Street Investment Management",
     "name": "State Street SPDR S&P 500 ETF Trust",
-    "return3Year": 20.5,
+    "return3Year": 21.12,
     "totalAssets": 796865200128
   },
   "SPYI": {
@@ -2597,7 +2597,7 @@ const TICKER_DB = {
     "expenseRatio": 0.68,
     "family": "Neos Funds",
     "name": "Neos S&P 500(R) High Income ETF",
-    "return3Year": 16.11,
+    "return3Year": 16.78,
     "totalAssets": 12465787904
   },
   "SSGLX": {
@@ -2617,7 +2617,7 @@ const TICKER_DB = {
     "expenseRatio": 0.07,
     "family": "iShares",
     "name": "iShares Short-Term National Muni Bond ETF",
-    "return3Year": 3.23,
+    "return3Year": 2.89,
     "totalAssets": 13292054528
   },
   "SVIX": {
@@ -2627,7 +2627,7 @@ const TICKER_DB = {
     "expenseRatio": 3.93,
     "family": "VS TRUST",
     "name": "-1x Short VIX Futures ETF",
-    "return3Year": -11.87,
+    "return3Year": -8.76,
     "totalAssets": 128604784
   },
   "SWRD": {
@@ -2648,7 +2648,7 @@ const TICKER_DB = {
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares VII PLC - iShares MSCI USA ETF USD Acc",
     "return3Year": null,
-    "totalAssets": 5107710464
+    "totalAssets": 5234418688
   },
   "SXRV": {
     "beta3Year": null,
@@ -2667,7 +2667,7 @@ const TICKER_DB = {
     "expenseRatio": 0.59,
     "family": "Cambria",
     "name": "Cambria Shareholder Yield ETF",
-    "return3Year": 13.97,
+    "return3Year": 15.16,
     "totalAssets": 1030489728
   },
   "TAIL": {
@@ -2677,18 +2677,18 @@ const TICKER_DB = {
     "expenseRatio": 0.6,
     "family": "Cambria",
     "name": "Cambria Tail Risk ETF",
-    "return3Year": -3.72,
+    "return3Year": -4.73,
     "totalAssets": 157208992
   },
   "TAT": {
-    "beta3Year": 0.47,
+    "beta3Year": 0.48,
     "category": "Government Bonds",
     "description": "",
     "expenseRatio": 0.15,
     "family": "VanEck Asset Management B.V.",
     "name": "VanEck iBoxx EUR Sovereign Capped AAA-AA 1-5 UCITS ETF",
-    "return3Year": 2.09,
-    "totalAssets": 51531224
+    "return3Year": 1.96,
+    "totalAssets": 51979308
   },
   "TCIEX": {
     "beta3Year": 0.85,
@@ -2707,7 +2707,7 @@ const TICKER_DB = {
     "expenseRatio": 0.18,
     "family": "Northern Trust",
     "name": "Northern Trust iBoxx 5-Year Target Duration TIPS ETF",
-    "return3Year": 4.6,
+    "return3Year": 4.27,
     "totalAssets": 1155740032
   },
   "TEQLX": {
@@ -2757,7 +2757,7 @@ const TICKER_DB = {
     "expenseRatio": 0.9,
     "family": "Direxion Funds",
     "name": "Direxion Daily 20+ Year Treasury Bull 3X Shares",
-    "return3Year": -9.07,
+    "return3Year": -12.68,
     "totalAssets": 1968739072
   },
   "TOPIX": {
@@ -2777,7 +2777,7 @@ const TICKER_DB = {
     "expenseRatio": 0.78,
     "family": "ProShares",
     "name": "ProShares UltraPro QQQ",
-    "return3Year": 41.62,
+    "return3Year": 43.42,
     "totalAssets": 32062332928
   },
   "UEQC": {
@@ -2797,7 +2797,7 @@ const TICKER_DB = {
     "expenseRatio": 0.34,
     "family": "UBS Asset Management (Europe) S.A.",
     "name": "UBS CMCI Commodity Carry SF UCITS ETF hEUR acc",
-    "return3Year": -2.76,
+    "return3Year": -2.79,
     "totalAssets": null
   },
   "UGL": {
@@ -2807,7 +2807,7 @@ const TICKER_DB = {
     "expenseRatio": 1.19,
     "family": "ProShares",
     "name": "ProShares Ultra Gold",
-    "return3Year": 42.5,
+    "return3Year": 39.51,
     "totalAssets": 619785216
   },
   "UIQN": {
@@ -2818,7 +2818,7 @@ const TICKER_DB = {
     "family": "UBS Asset Management (Europe) S.A.",
     "name": "UBS MSCI EMU Select Factor Mix UCITS ETF EUR acc",
     "return3Year": null,
-    "totalAssets": 16201420
+    "totalAssets": 16328564
   },
   "UNH": {
     "beta3Year": null,
@@ -2837,7 +2837,7 @@ const TICKER_DB = {
     "expenseRatio": 0.88,
     "family": "ProShares",
     "name": "ProShares UltraPro S&P500",
-    "return3Year": 45.9,
+    "return3Year": 48.03,
     "totalAssets": 5194822656
   },
   "URTH": {
@@ -2847,7 +2847,7 @@ const TICKER_DB = {
     "expenseRatio": 0.24,
     "family": "iShares",
     "name": "iShares MSCI World ETF",
-    "return3Year": 19.69,
+    "return3Year": 20.33,
     "totalAssets": 9019294720
   },
   "USD": {
@@ -2857,7 +2857,7 @@ const TICKER_DB = {
     "expenseRatio": 0.94,
     "family": "ProShares",
     "name": "ProShares Ultra Semiconductors",
-    "return3Year": 76.04,
+    "return3Year": 72.01,
     "totalAssets": 2193423616
   },
   "VAB": {
@@ -2867,8 +2867,8 @@ const TICKER_DB = {
     "expenseRatio": 0.09,
     "family": "Vanguard Investments Canada Inc",
     "name": "Vanguard Canadian Aggregate Bond Index ETF",
-    "return3Year": 4.63,
-    "totalAssets": 7567061504
+    "return3Year": 4.15,
+    "totalAssets": 7772672000
   },
   "VAGE": {
     "beta3Year": 1.11,
@@ -2877,7 +2877,7 @@ const TICKER_DB = {
     "expenseRatio": null,
     "family": "Vanguard Group (Ireland) Limited",
     "name": "Vanguard Global Aggregate Bond UCITS ETF EUR Hedged Income",
-    "return3Year": 2.67,
+    "return3Year": 2.29,
     "totalAssets": null
   },
   "VBIL": {
@@ -2907,8 +2907,8 @@ const TICKER_DB = {
     "expenseRatio": 0.06,
     "family": "Vanguard Investments Canada Inc",
     "name": "Vanguard FTSE Canada All Cap Index ETF",
-    "return3Year": 25.13,
-    "totalAssets": 17482969088
+    "return3Year": 25.57,
+    "totalAssets": 18028640256
   },
   "VDET": {
     "beta3Year": null,
@@ -2937,7 +2937,7 @@ const TICKER_DB = {
     "expenseRatio": 0.03,
     "family": "Vanguard",
     "name": "Vanguard FTSE Developed Markets Index Fund ETF Shares",
-    "return3Year": 19.01,
+    "return3Year": 20.04,
     "totalAssets": 309073379328
   },
   "VEMIX": {
@@ -2951,14 +2951,14 @@ const TICKER_DB = {
     "totalAssets": 153782910976
   },
   "VEQT": {
-    "beta3Year": 0.91,
+    "beta3Year": 0.89,
     "category": "Allocation",
     "description": "",
     "expenseRatio": 0.22,
     "family": "Vanguard Investments Canada Inc",
     "name": "Vanguard All-Equity ETF Portfolio",
-    "return3Year": 21.62,
-    "totalAssets": 17527736320
+    "return3Year": 22.36,
+    "totalAssets": 17636964352
   },
   "VERE": {
     "beta3Year": 1.0,
@@ -2967,8 +2967,8 @@ const TICKER_DB = {
     "expenseRatio": null,
     "family": "Vanguard Group (Ireland) Limited",
     "name": "Vanguard FTSE Developed Europe ex UK UCITS ETF Accuimulation",
-    "return3Year": 16.35,
-    "totalAssets": 4950493184
+    "return3Year": 16.91,
+    "totalAssets": 5353231872
   },
   "VFMF": {
     "beta3Year": 0.87,
@@ -2977,7 +2977,7 @@ const TICKER_DB = {
     "expenseRatio": 0.18,
     "family": "Vanguard",
     "name": "Vanguard U.S. Multifactor ETF Shares",
-    "return3Year": 22.9,
+    "return3Year": 24.04,
     "totalAssets": 1135501056
   },
   "VFMO": {
@@ -2987,7 +2987,7 @@ const TICKER_DB = {
     "expenseRatio": 0.13,
     "family": "Vanguard",
     "name": "Vanguard U.S. Momentum Factor ETF ETF Shares",
-    "return3Year": 22.71,
+    "return3Year": 23.66,
     "totalAssets": 1868142720
   },
   "VFORX": {
@@ -3017,7 +3017,7 @@ const TICKER_DB = {
     "expenseRatio": 0.03,
     "family": "Vanguard",
     "name": "Vanguard Intermediate-Term Treasury Index Fund ETF Shares",
-    "return3Year": 4.22,
+    "return3Year": 3.75,
     "totalAssets": 49345646592
   },
   "VGLT": {
@@ -3027,7 +3027,7 @@ const TICKER_DB = {
     "expenseRatio": 0.03,
     "family": "Vanguard",
     "name": "Vanguard Long-Term Treasury Index Fund ETF Shares",
-    "return3Year": 3.2,
+    "return3Year": 1.84,
     "totalAssets": 16399834112
   },
   "VGRO": {
@@ -3047,7 +3047,7 @@ const TICKER_DB = {
     "expenseRatio": 0.03,
     "family": "Vanguard",
     "name": "Vanguard Short-Term Treasury Index Fund ETF Shares",
-    "return3Year": 4.21,
+    "return3Year": 4.04,
     "totalAssets": 41377878016
   },
   "VGSNX": {
@@ -3068,7 +3068,7 @@ const TICKER_DB = {
     "family": "Vanguard Group (Ireland) Limited",
     "name": "Vanguard FTSE Developed World UCITS ETF USD Accumulation",
     "return3Year": null,
-    "totalAssets": 11608993792
+    "totalAssets": 11530862592
   },
   "VGWL": {
     "beta3Year": null,
@@ -3078,7 +3078,7 @@ const TICKER_DB = {
     "family": "Vanguard Group (Ireland) Limited",
     "name": "Vanguard FTSE All-World UCITS ETF",
     "return3Year": null,
-    "totalAssets": 87294672896
+    "totalAssets": 88843730944
   },
   "VIIIX": {
     "beta3Year": 0.97,
@@ -3118,17 +3118,17 @@ const TICKER_DB = {
     "family": "Vanguard Group (Ireland) Limited",
     "name": "Vanguard FTSE 250 UCITS ETF GBP Accumulation",
     "return3Year": null,
-    "totalAssets": 2195412992
+    "totalAssets": 2148292608
   },
   "VMO": {
-    "beta3Year": 1.48,
+    "beta3Year": 1.5,
     "category": "Factors",
     "description": "",
     "expenseRatio": 0.38,
     "family": "Vanguard Investments Canada Inc",
     "name": "Vanguard Global Momentum Factor ETF CAD",
-    "return3Year": 24.19,
-    "totalAssets": 498740064
+    "return3Year": 25.31,
+    "totalAssets": 476698048
   },
   "VMOT": {
     "beta3Year": 0.49,
@@ -3147,7 +3147,7 @@ const TICKER_DB = {
     "expenseRatio": 0.13,
     "family": "Vanguard",
     "name": "Vanguard Real Estate Index Fund ETF Shares",
-    "return3Year": 12.1,
+    "return3Year": 13.14,
     "totalAssets": 69458698240
   },
   "VNQI": {
@@ -3157,7 +3157,7 @@ const TICKER_DB = {
     "expenseRatio": 0.12,
     "family": "Vanguard",
     "name": "Vanguard Global ex-U.S. Real Estate Index Fund ETF Shares",
-    "return3Year": 8.08,
+    "return3Year": 8.62,
     "totalAssets": 3525859840
   },
   "VOE": {
@@ -3167,7 +3167,7 @@ const TICKER_DB = {
     "expenseRatio": 0.05,
     "family": "Vanguard",
     "name": "Vanguard Morningstar Mid-Cap Value ETF",
-    "return3Year": 19.02,
+    "return3Year": 20.39,
     "totalAssets": 39718293504
   },
   "VONE": {
@@ -3177,7 +3177,7 @@ const TICKER_DB = {
     "expenseRatio": 0.06,
     "family": "Vanguard",
     "name": "Vanguard Russell 1000 Index Fund ETF Shares",
-    "return3Year": 20.42,
+    "return3Year": 21.05,
     "totalAssets": 12618123264
   },
   "VOO": {
@@ -3187,7 +3187,7 @@ const TICKER_DB = {
     "expenseRatio": 0.03,
     "family": "Vanguard",
     "name": "Vanguard S&P 500 ETF",
-    "return3Year": 20.62,
+    "return3Year": 21.22,
     "totalAssets": 1735726989312
   },
   "VSMPX": {
@@ -3198,7 +3198,7 @@ const TICKER_DB = {
     "family": "Vanguard Asset Management",
     "name": "Vanguard MStar Total Stk Mkt Idx Inst Pl",
     "return3Year": null,
-    "totalAssets": 2314518921216
+    "totalAssets": 1818139557888
   },
   "VT": {
     "beta3Year": 0.98,
@@ -3207,7 +3207,7 @@ const TICKER_DB = {
     "expenseRatio": 0.06,
     "family": "Vanguard",
     "name": "Vanguard Total World Stock Index Fund ETF Shares",
-    "return3Year": 19.36,
+    "return3Year": 20.13,
     "totalAssets": 101676023808
   },
   "VTI": {
@@ -3217,8 +3217,8 @@ const TICKER_DB = {
     "expenseRatio": 0.03,
     "family": "Vanguard",
     "name": "Vanguard Morningstar Total Stock Market ETF",
-    "return3Year": 20.39,
-    "totalAssets": 2314518921216
+    "return3Year": 21.06,
+    "totalAssets": 1818139557888
   },
   "VTIP": {
     "beta3Year": 0.24,
@@ -3227,7 +3227,7 @@ const TICKER_DB = {
     "expenseRatio": 0.03,
     "family": "Vanguard",
     "name": "Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Shares",
-    "return3Year": 4.81,
+    "return3Year": 4.69,
     "totalAssets": 74652303360
   },
   "VTV": {
@@ -3237,7 +3237,7 @@ const TICKER_DB = {
     "expenseRatio": 0.03,
     "family": "Vanguard",
     "name": "Vanguard Morningstar Value ETF",
-    "return3Year": 19.96,
+    "return3Year": 21.29,
     "totalAssets": 266947133440
   },
   "VUG": {
@@ -3247,28 +3247,28 @@ const TICKER_DB = {
     "expenseRatio": 0.03,
     "family": "Vanguard",
     "name": "Vanguard Morningstar Growth ETF",
-    "return3Year": 21.13,
+    "return3Year": 21.16,
     "totalAssets": 370541953024
   },
   "VUN": {
-    "beta3Year": 1.03,
+    "beta3Year": 1.02,
     "category": "Developed Markets",
     "description": "",
     "expenseRatio": 0.17,
     "family": "Vanguard Investments Canada Inc",
     "name": "Vanguard Morningstar U.S. Total Market Index ETF",
-    "return3Year": 21.28,
-    "totalAssets": 20315154432
+    "return3Year": 22.0,
+    "totalAssets": 20070359040
   },
   "VVL": {
-    "beta3Year": 0.85,
+    "beta3Year": 0.75,
     "category": "Factors",
     "description": "",
     "expenseRatio": 0.38,
     "family": "Vanguard Investments Canada Inc",
     "name": "Vanguard Global Value Factor ETF CAD",
-    "return3Year": 23.38,
-    "totalAssets": 873565120
+    "return3Year": 24.85,
+    "totalAssets": 911650432
   },
   "VWCE": {
     "beta3Year": null,
@@ -3278,7 +3278,7 @@ const TICKER_DB = {
     "family": "Vanguard Group (Ireland) Limited",
     "name": "Vanguard FTSE All-World UCITS ETF USD Accumulation",
     "return3Year": null,
-    "totalAssets": 87294672896
+    "totalAssets": 88843730944
   },
   "VWCG": {
     "beta3Year": null,
@@ -3288,7 +3288,7 @@ const TICKER_DB = {
     "family": "Vanguard Group (Ireland) Limited",
     "name": "Vanguard FTSE Developed Europe UCITS ETF EUR Accumulation",
     "return3Year": null,
-    "totalAssets": 7761076224
+    "totalAssets": 8076131840
   },
   "VWO": {
     "beta3Year": 0.78,
@@ -3297,7 +3297,7 @@ const TICKER_DB = {
     "expenseRatio": 0.06,
     "family": "Vanguard",
     "name": "Vanguard FTSE Emerging Markets Index Fund ETF Shares",
-    "return3Year": 14.92,
+    "return3Year": 15.85,
     "totalAssets": 153782910976
   },
   "VWRA": {
@@ -3308,7 +3308,7 @@ const TICKER_DB = {
     "family": "Vanguard Group (Ireland) Limited",
     "name": "Vanguard FTSE All-World UCITS ETF USD Accumulation",
     "return3Year": null,
-    "totalAssets": 87294672896
+    "totalAssets": 88843730944
   },
   "VWRL": {
     "beta3Year": 1.02,
@@ -3321,14 +3321,14 @@ const TICKER_DB = {
     "totalAssets": 2210020352
   },
   "VXC": {
-    "beta3Year": 0.99,
+    "beta3Year": 1.0,
     "category": "Developed Markets",
     "description": "",
     "expenseRatio": 0.22,
     "family": "Vanguard Investments Canada Inc",
     "name": "Vanguard FTSE Global All Cap ex Canada Index ETF",
-    "return3Year": 20.11,
-    "totalAssets": 3631237376
+    "return3Year": 20.93,
+    "totalAssets": 3530028032
   },
   "VXF": {
     "beta3Year": 1.24,
@@ -3337,7 +3337,7 @@ const TICKER_DB = {
     "expenseRatio": 0.05,
     "family": "Vanguard",
     "name": "Vanguard Extended Market Index Fund ETF Shares",
-    "return3Year": 18.44,
+    "return3Year": 19.51,
     "totalAssets": 90707009536
   },
   "VXUS": {
@@ -3347,7 +3347,7 @@ const TICKER_DB = {
     "expenseRatio": 0.05,
     "family": "Vanguard",
     "name": "Vanguard Total International Stock Index Fund ETF Shares",
-    "return3Year": 17.89,
+    "return3Year": 18.88,
     "totalAssets": 630010281984
   },
   "WEBN": {
@@ -3378,7 +3378,7 @@ const TICKER_DB = {
     "family": "Franklin Templeton International Services S.\u00e0 r.l.",
     "name": "Franklin FTSE Developed World UCITS ETF USD Accumulation",
     "return3Year": null,
-    "totalAssets": 22133326
+    "totalAssets": 21865464
   },
   "WPEA": {
     "beta3Year": 0.0,
@@ -3388,7 +3388,7 @@ const TICKER_DB = {
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares MSCI World Swap PEA UCITS ETF",
     "return3Year": null,
-    "totalAssets": 2233263872
+    "totalAssets": 2379401472
   },
   "WSML": {
     "beta3Year": 1.13,
@@ -3397,8 +3397,8 @@ const TICKER_DB = {
     "expenseRatio": 0.35,
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares MSCI World Small Cap UCITS ETF USD (Acc)",
-    "return3Year": 18.19,
-    "totalAssets": 8816044032
+    "return3Year": 19.05,
+    "totalAssets": 8956617728
   },
   "WTED": {
     "beta3Year": null,
@@ -3408,7 +3408,7 @@ const TICKER_DB = {
     "family": "WisdomTree Management Limited",
     "name": "WisdomTree Emerging Markets SmallCap Dividend UCITS ETF",
     "return3Year": null,
-    "totalAssets": 43747268
+    "totalAssets": 40437312
   },
   "XAW": {
     "beta3Year": 0.97,
@@ -3417,7 +3417,7 @@ const TICKER_DB = {
     "expenseRatio": 0.22,
     "family": "BlackRock Asset Management Canada Ltd",
     "name": "iShares Core MSCI All Country World ex Canada Index ETF",
-    "return3Year": 20.02,
+    "return3Year": 20.93,
     "totalAssets": null
   },
   "XD9U": {
@@ -3437,28 +3437,28 @@ const TICKER_DB = {
     "expenseRatio": 0.39,
     "family": "DWS Investment S.A. (ETF)",
     "name": "Xtrackers Bloomberg Commodity ex-Agriculture & Livestock Swap UCITS ETF 1C EUR Hedged",
-    "return3Year": 12.56,
+    "return3Year": 13.14,
     "totalAssets": null
   },
   "XDEB": {
-    "beta3Year": 0.44,
+    "beta3Year": 0.38,
     "category": "Factors",
     "description": "",
     "expenseRatio": 0.25,
     "family": "DWS Investment S.A. (ETF)",
     "name": "Xtrackers MSCI World Minimum Volatility UCITS ETF 1C",
     "return3Year": null,
-    "totalAssets": 1349055872
+    "totalAssets": 1445291392
   },
   "XDEM": {
-    "beta3Year": 1.0,
+    "beta3Year": 1.03,
     "category": "Factors",
     "description": "",
     "expenseRatio": 0.25,
     "family": "DWS Investment S.A. (ETF)",
     "name": "Xtrackers MSCI World Momentum UCITS ETF 1C",
     "return3Year": null,
-    "totalAssets": 2360926208
+    "totalAssets": 2174772480
   },
   "XDEQ": {
     "beta3Year": 0.91,
@@ -3467,18 +3467,18 @@ const TICKER_DB = {
     "expenseRatio": 0.25,
     "family": "DWS Investment S.A. (ETF)",
     "name": "Xtrackers MSCI World Quality UCITS ETF 1C",
-    "return3Year": 17.6,
-    "totalAssets": 2835868928
+    "return3Year": 17.94,
+    "totalAssets": 3007703040
   },
   "XDEV": {
-    "beta3Year": 1.17,
+    "beta3Year": 1.14,
     "category": "Value",
     "description": "",
     "expenseRatio": 0.25,
     "family": "DWS Investment S.A. (ETF)",
     "name": "Xtrackers MSCI World Value UCITS ETF 1C",
-    "return3Year": 26.29,
-    "totalAssets": 4517690368
+    "return3Year": 28.5,
+    "totalAssets": 4307009536
   },
   "XEC": {
     "beta3Year": 0.99,
@@ -3487,7 +3487,7 @@ const TICKER_DB = {
     "expenseRatio": 0.28,
     "family": "BlackRock Asset Management Canada Ltd",
     "name": "iShares Core MSCI Emerging Markets IMI Index ETF",
-    "return3Year": 18.6,
+    "return3Year": 19.99,
     "totalAssets": null
   },
   "XEF": {
@@ -3497,8 +3497,8 @@ const TICKER_DB = {
     "expenseRatio": 0.23,
     "family": "BlackRock Asset Management Canada Ltd",
     "name": "iShares Core MSCI EAFE IMI Index ETF",
-    "return3Year": 18.51,
-    "totalAssets": 24329615360
+    "return3Year": 19.47,
+    "totalAssets": 24192679936
   },
   "XEON": {
     "beta3Year": null,
@@ -3508,17 +3508,17 @@ const TICKER_DB = {
     "family": "DWS Investment S.A. (ETF)",
     "name": "Xtrackers II EUR Overnight Rate Swap UCITS ETF 1C",
     "return3Year": null,
-    "totalAssets": 24196042752
+    "totalAssets": 24805167104
   },
   "XEQT": {
-    "beta3Year": 0.88,
+    "beta3Year": 0.86,
     "category": "Allocation",
     "description": "",
     "expenseRatio": 0.2,
     "family": "BlackRock Asset Management Canada Ltd",
     "name": "iShares Core Equity ETF Portfolio",
-    "return3Year": 21.58,
-    "totalAssets": 22910253056
+    "return3Year": 22.32,
+    "totalAssets": 23418476544
   },
   "XGDU": {
     "beta3Year": null,
@@ -3528,7 +3528,7 @@ const TICKER_DB = {
     "family": "Xtrackers ETC plc",
     "name": "Xtrackers IE Physical Gold ETC",
     "return3Year": null,
-    "totalAssets": 6497543168
+    "totalAssets": 6113673216
   },
   "XIC": {
     "beta3Year": 1.0,
@@ -3537,18 +3537,18 @@ const TICKER_DB = {
     "expenseRatio": 0.06,
     "family": "BlackRock Asset Management Canada Ltd",
     "name": "iShares Core S&P/TSX Capped Composite Index ETF",
-    "return3Year": 25.14,
-    "totalAssets": 35022647296
+    "return3Year": 25.63,
+    "totalAssets": 36402282496
   },
   "XIU": {
-    "beta3Year": 0.96,
+    "beta3Year": 0.95,
     "category": "Large Cap",
     "description": "",
     "expenseRatio": 0.18,
     "family": "BlackRock Asset Management Canada Ltd",
     "name": "iShares S&P/TSX 60 Index ETF",
-    "return3Year": 24.75,
-    "totalAssets": 22559236096
+    "return3Year": 25.21,
+    "totalAssets": 23204638720
   },
   "XNAS": {
     "beta3Year": null,
@@ -3558,7 +3558,7 @@ const TICKER_DB = {
     "family": "DWS Investment S.A. (ETF)",
     "name": "Xtrackers NASDAQ 100 UCITS ETF 1C",
     "return3Year": null,
-    "totalAssets": 2840899840
+    "totalAssets": 2971096320
   },
   "XUU": {
     "beta3Year": 1.0,
@@ -3567,7 +3567,7 @@ const TICKER_DB = {
     "expenseRatio": 0.07,
     "family": "BlackRock Asset Management Canada Ltd",
     "name": "iShares Core S&P U.S. Total Market Index ETF",
-    "return3Year": 21.29,
+    "return3Year": 21.95,
     "totalAssets": null
   },
   "ZAG": {
@@ -3577,8 +3577,8 @@ const TICKER_DB = {
     "expenseRatio": 0.09,
     "family": "BMO Asset Management Inc",
     "name": "BMO Aggregate Bond Index ETF",
-    "return3Year": 4.76,
-    "totalAssets": 12920692736
+    "return3Year": 4.35,
+    "totalAssets": 13241412608
   },
   "ZCN": {
     "beta3Year": 1.0,
@@ -3587,28 +3587,28 @@ const TICKER_DB = {
     "expenseRatio": 0.06,
     "family": "BMO Asset Management Inc",
     "name": "BMO S&P/TSX Capped Composite Index ETF",
-    "return3Year": 25.21,
-    "totalAssets": 18067861504
+    "return3Year": 25.63,
+    "totalAssets": 18643988480
   },
   "ZCS": {
-    "beta3Year": 1.06,
+    "beta3Year": 1.05,
     "category": "Trading",
     "description": "",
     "expenseRatio": 0.11,
     "family": "BMO Asset Management Inc",
     "name": "BMO Short Corporate Bond Index ETF",
-    "return3Year": 5.72,
-    "totalAssets": 4664556544
+    "return3Year": 5.57,
+    "totalAssets": 5420886528
   },
   "ZFS": {
-    "beta3Year": 1.0,
+    "beta3Year": 1.01,
     "category": "Trading",
     "description": "",
     "expenseRatio": 0.23,
     "family": "BMO Asset Management Inc",
     "name": "BMO Short Federal Bond Index ETF",
-    "return3Year": 3.72,
-    "totalAssets": 1054964032
+    "return3Year": 3.63,
+    "totalAssets": 1099096448
   },
   "ZLB": {
     "beta3Year": 0.55,
@@ -3617,8 +3617,8 @@ const TICKER_DB = {
     "expenseRatio": 0.35,
     "family": "BMO Investments Inc.",
     "name": "BMO Low Volatility Canadian Equity ETF",
-    "return3Year": 18.84,
-    "totalAssets": 5917432832
+    "return3Year": 19.57,
+    "totalAssets": 6080671232
   },
   "ZPRV": {
     "beta3Year": null,
@@ -3628,7 +3628,7 @@ const TICKER_DB = {
     "family": "State Street Global Advisors Europe Limited",
     "name": "State Street SPDR MSCI USA Small Cap Value Weighted UCITS ETF USD Acc",
     "return3Year": null,
-    "totalAssets": 1016658240
+    "totalAssets": 1030844224
   },
   "ZPRX": {
     "beta3Year": 1.05,
@@ -3637,8 +3637,8 @@ const TICKER_DB = {
     "expenseRatio": 0.3,
     "family": "State Street Global Advisors Europe Limited",
     "name": "State Street SPDR MSCI Europe Small Cap Value Weighted UCITS ETF EUR Acc",
-    "return3Year": 18.9,
-    "totalAssets": 840805376
+    "return3Year": 19.08,
+    "totalAssets": 775073856
   },
   "ZROZ": {
     "beta3Year": 3.58,
@@ -3647,7 +3647,7 @@ const TICKER_DB = {
     "expenseRatio": 0.15,
     "family": "PIMCO",
     "name": "PIMCO 25+ Year Zero Coupon U.S. Treasury Index Exchange-Traded Fund",
-    "return3Year": -1.11,
+    "return3Year": -3.45,
     "totalAssets": 1826862848
   }
 };
