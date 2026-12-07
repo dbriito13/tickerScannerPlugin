@@ -17,7 +17,7 @@ const TICKER_DB = {
     "expenseRatio": 0.25,
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares Global Corp Bond UCITS ETF EUR Hedged (Dist)",
-    "return3Year": 2.63,
+    "return3Year": 2.5,
     "totalAssets": null
   },
   "4GLD": {
@@ -41,34 +41,34 @@ const TICKER_DB = {
     "totalAssets": 1699704576
   },
   "AAVM": {
-    "beta3Year": 0.95,
+    "beta3Year": 1.01,
     "category": "Global Small/Mid Stock",
     "description": "Under normal circumstances, the fund will invest at least 80% of its net assets (plus any borrowings for investment purposes) in equity securities. The fund is a \u201cfund of funds,\u201d meaning that it primarily invests its assets in the shares of other exchange-traded funds (\u201cETFs\u201d), rather than in securities of individual companies.",
     "expenseRatio": 0.38,
     "family": "Alpha Architect",
     "name": "Alpha Architect Global Factor Equity ETF",
-    "return3Year": 15.63,
-    "totalAssets": 26755604
+    "return3Year": 15.8,
+    "totalAssets": 25876134
   },
   "ABRVX": {
-    "beta3Year": 0.84,
+    "beta3Year": 0.9,
     "category": "Derivatives",
     "description": "The fund will invest at least 80% of the value of its net assets (plus borrowing for investment purposes) in securities and instruments, including derivatives, that provide exposure to the constituents of the index powered by Wilshire. The index is designed to capture favorable volatility movements in the equity markets while maintaining equity exposure to preserve positive performance during extended periods of rising markets.",
     "expenseRatio": 2.0,
     "family": "ABR",
     "name": "ABR Dynamic Blend Equity & Volatil Instl",
     "return3Year": null,
-    "totalAssets": 101592016
+    "totalAssets": 96078016
   },
   "ACWI": {
     "beta3Year": 0.97,
     "category": "Global Large-Stock Blend",
-    "description": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The index is a free float-adjusted market capitalization weighted index designed to measure the combined equity market performance of developed and emerging markets countries.",
-    "expenseRatio": 0.32,
+    "description": "The fund seeks to track the investment results of the MSCI ACWI (the \u201cunderlying index\u201d), which is a free float-adjusted market capitalization-weighted index designed to measure the combined equity market performance of developed and emerging markets countries. The underlying index may include large- and mid-capitalization companies.",
+    "expenseRatio": 0.3,
     "family": "iShares",
     "name": "iShares MSCI ACWI ETF",
-    "return3Year": 17.56,
-    "totalAssets": 32279953408
+    "return3Year": 17.47,
+    "totalAssets": 32596559872
   },
   "ACWIS": {
     "beta3Year": 0.0,
@@ -77,18 +77,18 @@ const TICKER_DB = {
     "expenseRatio": 0.21,
     "family": "UBS Asset Management (Europe) S.A.",
     "name": "UBS MSCI ACWI SF UCITS ETF hCHF acc",
-    "return3Year": 13.43,
+    "return3Year": 13.61,
     "totalAssets": null
   },
   "ACWV": {
-    "beta3Year": 0.38,
+    "beta3Year": 0.35,
     "category": "Global Large-Stock Blend",
     "description": "The fund generally will invest at least 80% of its assets in the component securities of the underlying index and in investments that have economic characteristics that are substantially identical to the component securities of the underlying index. The index measures the combined performance of equity securities in both developed and emerging markets that, in the aggregate, have lower volatility relative to the large- and mid-cap developed and emerging markets.",
     "expenseRatio": 0.2,
     "family": "iShares",
     "name": "iShares MSCI Global Min Vol Factor ETF",
-    "return3Year": 11.91,
-    "totalAssets": 3441567232
+    "return3Year": 12.17,
+    "totalAssets": 3419543040
   },
   "ADA": {
     "beta3Year": null,
@@ -107,8 +107,8 @@ const TICKER_DB = {
     "expenseRatio": 0.03,
     "family": "iShares",
     "name": "iShares Core U.S. Aggregate Bond ETF",
-    "return3Year": 3.91,
-    "totalAssets": 139937972224
+    "return3Year": 3.64,
+    "totalAssets": 138948132864
   },
   "AGGG": {
     "beta3Year": null,
@@ -121,24 +121,24 @@ const TICKER_DB = {
     "totalAssets": null
   },
   "AHLIX": {
-    "beta3Year": -0.2,
+    "beta3Year": 0.0,
     "category": "Systematic Trend",
     "description": "The fund seeks to achieve its investment objective by implementing a quantitative trading strategy and systematic investment process designed to capitalize on price trends in a broad range of global markets by utilizing derivative instruments to seek exposure to stock indices, bonds, currencies, and interest rates. It invests primarily in derivatives, including futures contracts, and forward contracts, such as foreign currency forward contracts and non-deliverable forwards (\u201cNDFs\u201d). It is non-diversified.",
     "expenseRatio": 1.56,
     "family": "American Investments",
     "name": "American Beacon AHL Mgd Futs Strat R5",
     "return3Year": null,
-    "totalAssets": 2162322688
+    "totalAssets": 1990783104
   },
   "AHLT": {
-    "beta3Year": -0.54,
+    "beta3Year": -0.14,
     "category": "Systematic Trend",
     "description": "The fund advisor seeks to achieve the fund's investment objective by implementing a quantitative trading strategy and systematic investment process designed to capitalize on price trends (up and/or down) in a broad range of over 20 global markets including stock indices, bonds, and currencies by utilizing derivative instruments. The fund is non-diversified.",
     "expenseRatio": 0.96,
     "family": "American Beacon",
     "name": "American Beacon AHL Trend ETF",
-    "return3Year": 10.42,
-    "totalAssets": 184048464
+    "return3Year": 11.18,
+    "totalAssets": 170091936
   },
   "AIMOX": {
     "beta3Year": 0.89,
@@ -161,24 +161,24 @@ const TICKER_DB = {
     "totalAssets": 10065912
   },
   "AMFAX": {
-    "beta3Year": -0.3,
+    "beta3Year": 0.01,
     "category": "Systematic Trend",
     "description": "The Adviser typically will make extensive use of a variety of derivative instruments, including futures and forward contracts, to capture the exposures suggested by its absolute return strategy while also seeking to add value through volatility management. The Adviser uses proprietary quantitative models to identify price trends in equity, fixed-income, currency and commodity instruments across time periods of various lengths.",
     "expenseRatio": 1.7,
     "family": "Natixis Funds",
     "name": "Virtus AlphaSimplex Mgd Futs Strat A",
     "return3Year": null,
-    "totalAssets": 961330176
+    "totalAssets": 944266048
   },
   "AOA": {
-    "beta3Year": 1.07,
+    "beta3Year": 1.09,
     "category": "Global Moderately Aggressive Allocation",
-    "description": "The fund is a fund of funds and seeks its investment objective by investing primarily in underlying funds that themselves seek investment results corresponding to their own respective underlying indexes. It generally will invest at least 80% of its assets in the component securities of the underlying index. The index measures the performance of the S&P Dow Jones Indices LLC proprietary allocation model.",
+    "description": "The fund is a fund of funds and seeks to achieve its investment objective by investing primarily in underlying funds that themselves seek investment results corresponding to their own respective underlying indexes. The underlying funds invest primarily in distinct asset classes, such as large- or mid-capitalization U.S. or non-U.S. equity, the aggregate bond market or the U.S. Treasury bond market.",
     "expenseRatio": 0.15,
     "family": "iShares",
     "name": "iShares Core 80/20 Aggressive Allocation ETF",
-    "return3Year": 14.8,
-    "totalAssets": 3323890176
+    "return3Year": 14.67,
+    "totalAssets": 3401829376
   },
   "APEX": {
     "beta3Year": null,
@@ -191,24 +191,24 @@ const TICKER_DB = {
     "totalAssets": 377474304
   },
   "ARCIX": {
-    "beta3Year": 0.91,
+    "beta3Year": 0.92,
     "category": "Commodities Broad Basket",
     "description": "The fund pursues its investment objective by allocating assets among various commodity sectors (including agricultural, energy, livestock, softs (e.g., non-grain agricultural products such as coffee, sugar, cocoa, etc.), precious and base metals and carbon pricing). The fund\u2019s investments include alternative commodities (i.e. those commodities that are not typically included in large, widely recognized commodity indices). The fund will obtain exposure to commodity sectors by investing in commodity-linked derivatives, directly or through its investment in the Subsidiary. It is non-diversified.",
     "expenseRatio": 1.04,
     "family": "AQR Funds",
     "name": "AQR Risk-Balanced Commodities Strategy I",
     "return3Year": null,
-    "totalAssets": 1939464832
+    "totalAssets": 1758364672
   },
   "ASFYX": {
-    "beta3Year": -0.3,
+    "beta3Year": 0.01,
     "category": "Systematic Trend",
     "description": "The Adviser typically will make extensive use of a variety of derivative instruments, including futures and forward contracts, to capture the exposures suggested by its absolute return strategy while also seeking to add value through volatility management. The Adviser uses proprietary quantitative models to identify price trends in equity, fixed-income, currency and commodity instruments across time periods of various lengths.",
     "expenseRatio": 1.45,
     "family": "Natixis Funds",
     "name": "Virtus AlphaSimplex Mgd Futs Strat I",
     "return3Year": null,
-    "totalAssets": 961330176
+    "totalAssets": 944266048
   },
   "AVCG": {
     "beta3Year": null,
@@ -221,34 +221,34 @@ const TICKER_DB = {
     "totalAssets": 869981376
   },
   "AVDE": {
-    "beta3Year": 0.88,
+    "beta3Year": 0.89,
     "category": "Foreign Large Blend",
     "description": "The fund invests primarily in a diverse group of non-U.S. companies across countries, market sectors and industry groups. It may invest in companies of all market capitalizations. Under normal market conditions, the fund will invest at least 80% of its assets in equity securities. It also may invest in derivative instruments such as futures contracts, currency forwards, and swap agreements.",
     "expenseRatio": 0.23,
     "family": "Avantis Investors",
     "name": "Avantis International Equity ETF",
-    "return3Year": 17.58,
-    "totalAssets": 19435122688
+    "return3Year": 17.93,
+    "totalAssets": 19358091264
   },
   "AVDV": {
-    "beta3Year": 1.0,
+    "beta3Year": 1.06,
     "category": "Foreign Small/Mid Value",
     "description": "The fund invests primarily in a diverse group of non-U.S. small cap value companies across market sectors, industry groups, and countries. Under normal market conditions, it will invest at least 80% of its assets in securities of small capitalization companies. The fund also may invest in derivative instruments such as futures contracts, currency forwards, and swap agreements.",
     "expenseRatio": 0.36,
     "family": "Avantis Investors",
     "name": "Avantis International Small Cap Value ETF",
-    "return3Year": 23.29,
-    "totalAssets": 19669907456
+    "return3Year": 23.64,
+    "totalAssets": 19016693760
   },
   "AVEE": {
-    "beta3Year": 0.0,
+    "beta3Year": 1.0,
     "category": "Diversified Emerging Mkts",
     "description": "The fund invests primarily in a diverse group of small cap companies related to emerging markets across market sectors, industry groups and countries. It seeks to invest in securities of companies that the Advisor expects to have higher returns by placing an enhanced emphasis on securities of companies with smaller market capitalizations and securities of companies with higher profitability and value characteristics.",
     "expenseRatio": 0.42,
     "family": "Avantis Investors",
     "name": "Avantis Emerging Markets Small Cap Equity ETF",
-    "return3Year": 7.26,
-    "totalAssets": 136860640
+    "return3Year": 7.34,
+    "totalAssets": 131428568
   },
   "AVEG": {
     "beta3Year": null,
@@ -261,14 +261,14 @@ const TICKER_DB = {
     "totalAssets": 306651264
   },
   "AVEM": {
-    "beta3Year": 1.09,
+    "beta3Year": 1.11,
     "category": "Diversified Emerging Mkts",
     "description": "The fund invests primarily in a diverse group of companies related to emerging markets across market sectors, industry groups and countries. The fund may invest in companies of all market capitalizations. Under normal market conditions, the fund will invest at least 80% of its assets in equity securities of companies related to emerging market countries.",
     "expenseRatio": 0.33,
     "family": "Avantis Investors",
     "name": "Avantis Emerging Markets Equity ETF",
-    "return3Year": 18.2,
-    "totalAssets": 26691557376
+    "return3Year": 18.17,
+    "totalAssets": 27123243008
   },
   "AVES": {
     "beta3Year": 1.03,
@@ -277,8 +277,8 @@ const TICKER_DB = {
     "expenseRatio": 0.36,
     "family": "Avantis Investors",
     "name": "Avantis Emerging Markets Value ETF",
-    "return3Year": 13.44,
-    "totalAssets": 1454317184
+    "return3Year": 13.28,
+    "totalAssets": 1462433152
   },
   "AVEU": {
     "beta3Year": null,
@@ -298,17 +298,17 @@ const TICKER_DB = {
     "family": "Corgi Funds",
     "name": "Corgi AVGO 2x Daily ETF",
     "return3Year": null,
-    "totalAssets": 695394
+    "totalAssets": 640523
   },
   "AVGE": {
-    "beta3Year": 0.93,
+    "beta3Year": 0.94,
     "category": "Global Large-Stock Blend",
     "description": "Under normal market conditions, the fund will invest at least 80% of its assets in equity ETFs. The managers will strategically allocate to the underlying funds across geographies and investment styles to achieve the desired allocation. The underlying funds represent a broadly diversified basket of equity securities that seek to overweight securities that are expected to have higher returns or better risk characteristics than a passive, market-cap weighted index.",
     "expenseRatio": 0.23,
     "family": "Avantis Investors",
     "name": "Avantis All Equity Markets ETF",
-    "return3Year": 18.11,
-    "totalAssets": 1263286528
+    "return3Year": 17.71,
+    "totalAssets": 1283274496
   },
   "AVGS": {
     "beta3Year": 0.0,
@@ -321,24 +321,24 @@ const TICKER_DB = {
     "totalAssets": 1884847232
   },
   "AVGV": {
-    "beta3Year": 0.86,
+    "beta3Year": 0.87,
     "category": "Global Small/Mid Stock",
     "description": "Under normal market conditions, the fund will invest at least 80% of its assets in equity ETFs. The fund is a \u201cfund of funds,\u201d meaning that it seeks to achieve its objective by investing in other Avantis ETFs (collectively, the underlying funds). The underlying funds represent a broadly diversified basket of equity securities that seek to select or overweight securities that are expected to have higher returns or better risk characteristics than a passive, market-cap weighted index.",
     "expenseRatio": 0.26,
     "family": "Avantis Investors",
     "name": "Avantis ALL Equity Markets Value ETF",
-    "return3Year": 18.92,
-    "totalAssets": 480092576
+    "return3Year": 18.44,
+    "totalAssets": 503579072
   },
   "AVIG": {
-    "beta3Year": 1.01,
+    "beta3Year": 1.0,
     "category": "Intermediate Core Bond",
     "description": "The fund invests primarily in investment grade quality debt obligations from a diverse group of U.S. and non-U.S. issuers. Under normal market conditions, it will invest at least 80% of its net assets, plus any borrowings for investment purposes, in fixed income securities. The fund seeks to maintain a weighted average duration within 2 years of the weighted average duration of its benchmark, the Bloomberg U.S. Aggregate Bond index, as calculated by the manager.",
     "expenseRatio": 0.15,
     "family": "Avantis Investors",
     "name": "Avantis Core Fixed Income ETF",
-    "return3Year": 4.1,
-    "totalAssets": 2088899200
+    "return3Year": 3.78,
+    "totalAssets": 2107014400
   },
   "AVIV": {
     "beta3Year": 0.81,
@@ -347,58 +347,58 @@ const TICKER_DB = {
     "expenseRatio": 0.25,
     "family": "Avantis Investors",
     "name": "Avantis International Large Cap Value ETF",
-    "return3Year": 19.5,
-    "totalAssets": 2050509952
+    "return3Year": 19.7,
+    "totalAssets": 2108790912
   },
   "AVMA": {
-    "beta3Year": 1.0,
+    "beta3Year": 1.03,
     "category": "Moderate Allocation",
     "description": "The fund is a \u201cfund of funds,\u201d meaning that it seeks to achieve its objective by investing in other Avantis ETFs (collectively, the underlying funds). The underlying funds represent a broadly diversified basket of equity and fixed income securities that seek to select or overweight securities that are expected to have higher returns or better risk characteristics than a passive, market-cap weighted index. The managers will allocate to the underlying funds across geographies and investment styles to achieve the desired allocation.",
     "expenseRatio": 0.21,
     "family": "Avantis Investors",
     "name": "Avantis Moderate Allocation ETF",
-    "return3Year": 13.68,
-    "totalAssets": 94139880
+    "return3Year": 13.29,
+    "totalAssets": 102805736
   },
   "AVNM": {
-    "beta3Year": 0.9,
+    "beta3Year": 0.91,
     "category": "Foreign Large Blend",
     "description": "The fund is a \u201cfund of funds,\u201d meaning that it seeks to achieve its objective by investing in other Avantis exchange-traded funds (ETFs) (collectively, the underlying funds). The underlying funds represent a broadly diversified basket of equity securities that seek to select or overweight securities that are expected to have higher returns or better risk characteristics than a passive, market-cap weighted index.",
     "expenseRatio": 0.31,
     "family": "Avantis Investors",
     "name": "Avantis All International Markets Equity ETF",
-    "return3Year": 18.07,
-    "totalAssets": 786414336
+    "return3Year": 18.25,
+    "totalAssets": 937439488
   },
   "AVNV": {
-    "beta3Year": 0.88,
+    "beta3Year": 0.9,
     "category": "Foreign Large Value",
     "description": "The fund is a \u201cfund of funds,\u201d meaning that it seeks to achieve its objective by investing in other Avantis exchange-traded funds (ETFs) (collectively, the underlying funds). The underlying funds represent a broadly diversified basket of equity securities that seek to select or overweight securities that are expected to have higher returns or better risk characteristics than a passive, market-cap weighted index.",
     "expenseRatio": 0.34,
     "family": "Avantis Investors",
     "name": "Avantis All International Markets Value ETF",
-    "return3Year": 18.6,
-    "totalAssets": 76378816
+    "return3Year": 18.73,
+    "totalAssets": 73379576
   },
   "AVRE": {
-    "beta3Year": 0.91,
+    "beta3Year": 0.8,
     "category": "Global Real Estate",
     "description": "The fund invests primarily in a diverse group of real estate securities globally, in particular real estate investment trusts (REITs) and REIT-like entities, across a variety of property sectors. Under normal market conditions, it will invest at least 80% of its assets in securities issued by REITs and other companies engaged in the real estate industry (collectively, real estate securities). The manager may also engage in securities lending and invest the fund's collateral in eligible securities, such as a government money market fund.",
     "expenseRatio": 0.17,
     "family": "Avantis Investors",
     "name": "Avantis Real Estate ETF",
-    "return3Year": 8.4,
-    "totalAssets": 882850048
+    "return3Year": 8.26,
+    "totalAssets": 877659584
   },
   "AVSC": {
-    "beta3Year": 1.08,
+    "beta3Year": 1.1,
     "category": "Small Value",
     "description": "Under normal market conditions, the fund will invest at least 80% of its assets in equity securities of small capitalization companies located in the United States. The fund may also engage in securities lending and invest its collateral in eligible securities, such as a government money market fund. The fund is an actively managed exchange-traded fund (ETF) that does not seek to replicate the performance of a specified index. The portfolio managers continually analyze market and financial data to make buy, sell, and hold decisions.",
     "expenseRatio": 0.25,
     "family": "Avantis Investors",
     "name": "Avantis US Small Cap Equity ETF",
-    "return3Year": 16.74,
-    "totalAssets": 3195003392
+    "return3Year": 15.23,
+    "totalAssets": 3215884288
   },
   "AVSG": {
     "beta3Year": null,
@@ -418,27 +418,27 @@ const TICKER_DB = {
     "family": "Avantis Investors",
     "name": "Avantis U.S. Quality ETF",
     "return3Year": null,
-    "totalAssets": 410056288
+    "totalAssets": 402647456
   },
   "AVUS": {
-    "beta3Year": 0.98,
+    "beta3Year": 0.99,
     "category": "Large Blend",
     "description": "The fund invests primarily in a diverse group of U.S. companies across market sectors and industry groups. It may invest in companies of all market capitalizations. Under normal market conditions, the fund will invest at least 80% of its assets in equity securities of U.S. companies. It also may invest in derivative instruments such as futures contracts, currency forwards, and swap agreements.",
     "expenseRatio": 0.15,
     "family": "Avantis Investors",
     "name": "Avantis US Equity ETF",
-    "return3Year": 18.65,
-    "totalAssets": 14671484928
+    "return3Year": 18.1,
+    "totalAssets": 14385609728
   },
   "AVUV": {
-    "beta3Year": 0.98,
+    "beta3Year": 1.0,
     "category": "Small Value",
     "description": "The fund invests primarily in a diverse group of U.S. small cap companies across market sectors and industry groups. Under normal market conditions, it will invest at least 80% of its assets in securities of small capitalization companies located in the United States. The fund also may invest in derivative instruments such as futures contracts, currency forwards, and swap agreements.",
     "expenseRatio": 0.25,
     "family": "Avantis Investors",
     "name": "Avantis US Small Cap Value ETF",
-    "return3Year": 15.86,
-    "totalAssets": 32471238656
+    "return3Year": 14.14,
+    "totalAssets": 32064876544
   },
   "AVWC": {
     "beta3Year": null,
@@ -461,14 +461,14 @@ const TICKER_DB = {
     "totalAssets": 1884847232
   },
   "BAB": {
-    "beta3Year": 0.92,
+    "beta3Year": 1.01,
     "category": "Muni National Long",
     "description": "The fund generally will invest at least 80% of its total assets in securities that comprise the index. The underlying index is designed to measure the performance of U.S. dollar-denominated taxable municipal debt publicly issued by U.S. states and territories, and their political subdivisions, in the U.S. domestic market.",
     "expenseRatio": 0.28,
     "family": "Invesco",
     "name": "Invesco Taxable Municipal Bond ETF",
-    "return3Year": 3.98,
-    "totalAssets": 874564096
+    "return3Year": 3.82,
+    "totalAssets": 873617280
   },
   "BCOM": {
     "beta3Year": 0.0,
@@ -478,37 +478,37 @@ const TICKER_DB = {
     "family": "Rareview Capital LLC",
     "name": "Rareview Bloomberg Commodity Index ETF",
     "return3Year": null,
-    "totalAssets": 7460450
+    "totalAssets": 3375119
   },
   "BDMIX": {
-    "beta3Year": -0.05,
+    "beta3Year": -0.1,
     "category": "Equities",
     "description": "Under normal circumstances, the fund invests at least 80% of its total assets in equity instruments and related derivative instruments issued by, or tied economically to, companies located in developed markets. It pursues this market-neutral strategy by taking both long and short positions in a variety of developed market equity instruments. The fund may invest in securities of issuers of any market capitalization and in securities denominated in either U.S. dollars or foreign currencies.",
     "expenseRatio": 1.34,
     "family": "BlackRock Asset Management",
     "name": "BlackRock Global Equity Mkt Netrl Instl",
     "return3Year": null,
-    "totalAssets": 17185878016
+    "totalAssets": 16497854464
   },
   "BLDG": {
-    "beta3Year": 0.8,
+    "beta3Year": 0.75,
     "category": "Global Real Estate",
     "description": "The fund is actively managed and seeks to achieve its investment objective by investing, under normal market conditions, primarily in the securities of domestic and foreign, including developed and emerging market, companies principally engaged in the real estate sector and real-estate related industries (collectively, \u201creal estate companies\u201d) that exhibit favorable multi-factor metrics, such as value, quality and momentum, according to a quantitative methodology developed by Cambria Investment Management, L.P., the fund\u2019s investment adviser (\u201cCambria\u201d).",
     "expenseRatio": 0.59,
     "family": "Cambria",
     "name": "Cambria Global Real Estate ETF",
-    "return3Year": 8.93,
-    "totalAssets": 51455440
+    "return3Year": 7.92,
+    "totalAssets": 52440172
   },
   "BLNDX": {
-    "beta3Year": 0.37,
+    "beta3Year": 0.56,
     "category": "Alternative",
     "description": "The Adviser pursues these returns by allocating the fund\u2019s assets using an \u201cAll-Weather\u201d strategy. All Weather Strategy: The All-Weather strategy is an asset allocation methodology that diversifies across geographic regions, asset classes, and investment styles. The strategy holds long positions in equity ETFs such that exposures resemble those of a global market-cap weighted index of developed markets.",
     "expenseRatio": 1.26,
     "family": "Standpoint Asset Management",
     "name": "Standpoint Multi-Asset Institutional",
     "return3Year": null,
-    "totalAssets": 928154624
+    "totalAssets": 880009088
   },
   "BND": {
     "beta3Year": 0.98,
@@ -517,38 +517,38 @@ const TICKER_DB = {
     "expenseRatio": 0.03,
     "family": "Vanguard",
     "name": "Vanguard Total Bond Market Index Fund ETF Shares",
-    "return3Year": 3.86,
-    "totalAssets": 400606691328
+    "return3Year": 3.63,
+    "totalAssets": 400235593728
   },
   "BOND": {
-    "beta3Year": 1.05,
+    "beta3Year": 1.06,
     "category": "Intermediate Core-Plus Bond",
     "description": "The fund normally invests at least 80% of its assets in a diversified portfolio of Fixed Income Instruments of varying maturities, which may be represented by forwards or derivatives such as options, futures contracts, or swap agreement. It invests primarily in investment grade debt securities, but may invest up to 30% of its total assets in high yield securities, as rated by Moody's, S&P or Fitch, or, if unrated, as determined by PIMCO.",
     "expenseRatio": 0.51,
     "family": "PIMCO",
     "name": "PIMCO Active Bond Exchange-Traded Fund",
-    "return3Year": 4.85,
-    "totalAssets": 9085548544
+    "return3Year": 4.54,
+    "totalAssets": 9292572672
   },
   "BOXX": {
-    "beta3Year": 0.0,
+    "beta3Year": -0.01,
     "category": "Ultrashort Bond",
     "description": "Under normal market conditions, the fund generally invests substantially all, but at least 80%, of its total assets in the Box Spreads such that the weighted average maturity of the Box Spreads based upon expiration dates is less than 90 days. The principal investment strategy of the fund will be to utilize an exchange-listed options strategy called a box spread (\u201cBox Spread\u201d).",
     "expenseRatio": 0.19,
     "family": "Alpha Architect",
     "name": "Alpha Architect 1-3 Month Box ETF",
-    "return3Year": 4.57,
-    "totalAssets": 14448039936
+    "return3Year": 4.55,
+    "totalAssets": 14801491968
   },
   "BTAL": {
-    "beta3Year": -1.01,
+    "beta3Year": -1.04,
     "category": "Equity Market Neutral",
     "description": "In seeking to achieve its investment objective, the fund will invest primarily in long positions in low beta U.S. equities and short positions in high beta U.S. equities on a dollar neutral basis, within sectors. Based on mathematical assumptions derived from the long-term historical performance of the market, the fund will construct a dollar neutral portfolio of long and short positions of U.S. equities by investing primarily in the constituent securities of the Dow Jones U.S.",
     "expenseRatio": 1.25,
     "family": "AGF Investments LLC",
     "name": "AGF U.S. Market Neutral Anti-Beta Fund",
-    "return3Year": -8.9,
-    "totalAssets": 345499136
+    "return3Year": -8.08,
+    "totalAssets": 435909408
   },
   "BTC": {
     "beta3Year": 0.0,
@@ -558,7 +558,7 @@ const TICKER_DB = {
     "family": "Grayscale",
     "name": "Grayscale Bitcoin Mini Trust ETF",
     "return3Year": null,
-    "totalAssets": 4832187392
+    "totalAssets": 3486202624
   },
   "BTGD": {
     "beta3Year": 0.0,
@@ -568,7 +568,7 @@ const TICKER_DB = {
     "family": "Quantify Funds",
     "name": "STKd 100% Bitcoin & 100% Gold ETF",
     "return3Year": null,
-    "totalAssets": 41740080
+    "totalAssets": 27626824
   },
   "CA": {
     "beta3Year": 0.0,
@@ -591,24 +591,24 @@ const TICKER_DB = {
     "totalAssets": null
   },
   "CAOS": {
-    "beta3Year": 0.02,
+    "beta3Year": 0.01,
     "category": "Equity Hedged",
     "description": "The fund is an actively managed exchange-traded fund (\u201cETF\u201d). The fund will invest, under normal circumstances, in a portfolio of options contracts on securities that are linked to the performance of an index whose value is based on companies with market capitalizations that qualify them as \u201clarge cap\u201d companies.",
     "expenseRatio": 0.63,
     "family": "Alpha Architect",
     "name": "Alpha Architect Tail Risk ETF",
-    "return3Year": 3.34,
-    "totalAssets": 727972288
+    "return3Year": 3.3,
+    "totalAssets": 782237056
   },
   "CAPE": {
-    "beta3Year": 0.76,
+    "beta3Year": 0.69,
     "category": "Large Value",
     "description": "Under normal circumstances, the fund invests at least 80% of its net assets in U.S. equity securities, including exchange-traded investment companies that provide exposure to U.S. equity securities, subject to the limitations. It may invest in equity securities of companies of any market capitalization other than penny stocks. The fund is non-diversified.",
     "expenseRatio": 0.65,
     "family": "DoubleLine ETF Trust",
     "name": "DoubleLine Shiller CAPE U.S. Equities ETF",
-    "return3Year": 10.04,
-    "totalAssets": 206260432
+    "return3Year": 10.09,
+    "totalAssets": 190812464
   },
   "CASH": {
     "beta3Year": 0.0,
@@ -617,7 +617,7 @@ const TICKER_DB = {
     "expenseRatio": 0.11,
     "family": "Global X Investments Canada Inc.",
     "name": "Global X High Interest Savings ETF",
-    "return3Year": 3.1,
+    "return3Year": 3.09,
     "totalAssets": 6656797184
   },
   "CBIL": {
@@ -628,17 +628,17 @@ const TICKER_DB = {
     "family": "Corgi Funds",
     "name": "Corgi 3-12 Month T-Bill ETF",
     "return3Year": null,
-    "totalAssets": 25072624
+    "totalAssets": 26803108
   },
   "CBYYX": {
-    "beta3Year": -0.01,
+    "beta3Year": 0.01,
     "category": "MUTUALFUND",
     "description": "Under normal circumstances, the fund invests at least 80% of its net assets in catastrophe (CAT) bonds. Catastrophe bonds, also known as event-linked or insurance-linked bonds, are structured securities whereby insurers or reinsurers transfer specific risks, typically those associated with severe events such as catastrophes or natural disasters, to capital market investors. The fund may, but is not required to, use derivatives, such as currency forward contracts and bond and interest rate futures. The fund is non-diversified.",
     "expenseRatio": 1.44,
     "family": "",
     "name": "Victory Pioneer CAT Bond Y",
     "return3Year": null,
-    "totalAssets": 2937150720
+    "totalAssets": 2892424192
   },
   "CEMR": {
     "beta3Year": 1.01,
@@ -647,7 +647,7 @@ const TICKER_DB = {
     "expenseRatio": 0.25,
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares Edge MSCI Europe Momentum Factor UCITS ETF EUR (Acc)",
-    "return3Year": 17.66,
+    "return3Year": 17.83,
     "totalAssets": 753738560
   },
   "CEMU": {
@@ -661,14 +661,14 @@ const TICKER_DB = {
     "totalAssets": null
   },
   "CMCI": {
-    "beta3Year": 0.72,
+    "beta3Year": 0.74,
     "category": "Commodities Broad Basket",
     "description": "The fund seeks to achieve its investment objective by investing under normal circumstances in instruments that derive their value from the performance of the index. In seeking to replicate the index, the fund invests in (i) commodity-linked derivative instruments, and in (ii) bonds, debt securities and other fixed income instruments issued by various U.S. public- or private-sector entities. The fund is non-diversified.",
     "expenseRatio": 0.67,
     "family": "VanEck",
     "name": "VanEck CMCI Commodity Strategy ETF",
-    "return3Year": 9.81,
-    "totalAssets": 3136212
+    "return3Year": 11.05,
+    "totalAssets": 2885226
   },
   "CORE": {
     "beta3Year": 0.0,
@@ -687,7 +687,7 @@ const TICKER_DB = {
     "expenseRatio": 0.34,
     "family": "UBS Asset Management (Europe) S.A.",
     "name": "UBS CMCI Commodity Carry SF UCITS ETF hCHF acc",
-    "return3Year": -5.48,
+    "return3Year": -5.9,
     "totalAssets": null
   },
   "CPI": {
@@ -711,34 +711,34 @@ const TICKER_DB = {
     "totalAssets": null
   },
   "CTA": {
-    "beta3Year": -0.71,
+    "beta3Year": -0.49,
     "category": "Systematic Trend",
     "description": "Under normal market conditions, the fund invests in a portfolio of equity, U.S. Treasury, commodity, and foreign exchange futures contracts (collectively, \u201cFutures Contracts\u201d). Typically, it will not invest directly in commodity futures contracts. The Advisor expects to gain exposure to these investments by investing up to 25% of its assets in a wholly-owned subsidiary of the fund organized under the laws of the Cayman Islands (the \u201cSubsidiary\u201d).",
     "expenseRatio": 0.86,
     "family": "Simplify Asset Management",
     "name": "Simplify Managed Futures Strategy ETF",
-    "return3Year": 6.46,
-    "totalAssets": 1363676544
+    "return3Year": 6.23,
+    "totalAssets": 1076744704
   },
   "DAX": {
-    "beta3Year": 1.05,
+    "beta3Year": 1.0,
     "category": "Focused Region",
     "description": "The fund invests at least 80% of its total assets in the securities of the underlying index and in American Depositary Receipts ('ADRs') and Global Depositary Receipts ('GDRs') based on the securities in the underlying index. The index tracks the segment of the largest and most actively traded companies - known as blue chips - on the German equities market. The fund is non-diversified.",
     "expenseRatio": 0.2,
     "family": "Global X Funds",
     "name": "Global X DAX Germany ETF",
-    "return3Year": 15.35,
-    "totalAssets": 202313520
+    "return3Year": 15.5,
+    "totalAssets": 186450144
   },
   "DBMF": {
-    "beta3Year": -0.18,
+    "beta3Year": 0.12,
     "category": "Systematic Trend",
     "description": "The fund seeks to achieve its objective by: (i) investing its assets pursuant to a managed futures strategy; (ii) allocating up to 20% of its total assets in its wholly-owned subsidiary and (iii) investing directly in select debt instruments for cash management and other purposes. It is non-diversified.",
     "expenseRatio": 0.85,
     "family": "iM Global Partner Fund Management",
     "name": "iMGP DBi Managed Futures Strategy ETF",
-    "return3Year": 10.87,
-    "totalAssets": 5182067712
+    "return3Year": 11.12,
+    "totalAssets": 5138949632
   },
   "DBMFE": {
     "beta3Year": 0.0,
@@ -757,7 +757,7 @@ const TICKER_DB = {
     "expenseRatio": 0.35,
     "family": "DWS Investment S.A. (ETF)",
     "name": "Xtrackers LevDAX Daily Swap UCITS ETF 1C",
-    "return3Year": 25.93,
+    "return3Year": 26.72,
     "totalAssets": 61508636
   },
   "DBPG": {
@@ -781,14 +781,14 @@ const TICKER_DB = {
     "totalAssets": 1759941248
   },
   "DCOR": {
-    "beta3Year": 0.94,
+    "beta3Year": 0.95,
     "category": "Large Blend",
     "description": "The fund purchases a broad and diverse group of securities of U.S. companies. It invests in companies of all sizes, with increased exposure to smaller capitalization, lower relative price, and higher profitability companies as compared to their representation in the U.S. Universe. The Advisor generally defines the U.S. Universe as a market capitalization weighted set of U.S. operating companies listed on a securities exchange in the United States that is deemed appropriate by the Advisor.",
     "expenseRatio": 0.14,
     "family": "Dimensional Fund Advisors",
     "name": "DFA U.S. Core Equity 1 Portfolio \u2013 ETF Class Shares",
-    "return3Year": 17.12,
-    "totalAssets": 45051215872
+    "return3Year": 16.66,
+    "totalAssets": 43842228224
   },
   "DEGC": {
     "beta3Year": null,
@@ -818,7 +818,7 @@ const TICKER_DB = {
     "family": "Dimensional Fund Advisors",
     "name": "DFA Emerging Markets Trgt Val Instl",
     "return3Year": null,
-    "totalAssets": 292973728
+    "totalAssets": 283703456
   },
   "DEMR": {
     "beta3Year": null,
@@ -831,44 +831,44 @@ const TICKER_DB = {
     "totalAssets": 287434336
   },
   "DFAC": {
-    "beta3Year": 0.94,
+    "beta3Year": 0.95,
     "category": "Large Blend",
     "description": "The fund purchases a broad and diverse group of equity securities of U.S. companies. It invests in companies of all sizes, with increased exposure to smaller capitalization, lower relative price and higher profitability companies as compared to their representation in the U.S. Universe. The Advisor generally defines the U.S. Universe as a market capitalization weighted set of U.S. operating companies listed on a securities exchange in the United States that is deemed appropriate by the Advisor.",
     "expenseRatio": 0.17,
     "family": "Dimensional Fund Advisors",
     "name": "DFA U.S. Core Equity 2 Portfolio-ETF Class Shares",
-    "return3Year": 16.6,
-    "totalAssets": 87722975232
+    "return3Year": 16.05,
+    "totalAssets": 85535186944
   },
   "DFAE": {
-    "beta3Year": 1.14,
+    "beta3Year": 1.18,
     "category": "Diversified Emerging Mkts",
     "description": "The fund is designed to purchase a broad and diverse group of readily marketable emerging markets equity securities that is composed of companies within the Emerging Markets Universe that meet the Advisor's investment criteria. The Advisor defines the 'Emerging Markets Universe' as a market capitalization weighted set of non-U.S. companies associated with emerging markets, which may include frontier markets that have been designated as Approved Markets for investment by the Advisor.",
     "expenseRatio": 0.29,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional Emerging Core Equity Market ETF",
-    "return3Year": 17.14,
-    "totalAssets": 9260778496
+    "return3Year": 17.03,
+    "totalAssets": 9513212928
   },
   "DFAI": {
-    "beta3Year": 0.9,
+    "beta3Year": 0.89,
     "category": "Foreign Large Blend",
     "description": "The fund will invest in companies of all sizes, with increased exposure to smaller capitalization, lower relative price, and higher profitability companies as compared to their representation in the International Universe. As a non-fundamental policy, under normal circumstances, it will invest at least 80% of its net assets in equity securities. The Advisor may also increase or reduce the fund's exposure to an eligible company, or exclude a company, based on shorter-term considerations, such as a company's price momentum, short-run reversals, and investment characteristics.",
     "expenseRatio": 0.18,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional International Core Equity Market ETF",
-    "return3Year": 16.58,
-    "totalAssets": 18161735680
+    "return3Year": 16.98,
+    "totalAssets": 17830346752
   },
   "DFAT": {
-    "beta3Year": 0.95,
+    "beta3Year": 0.97,
     "category": "Small Value",
     "description": "The fund purchases a broad and diverse group of the readily marketable securities of U.S. small and mid cap companies that the advisor determines to be value stocks with higher profitability. It may purchase or sell futures contracts and options on futures contracts for U.S. equity securities and indices, to increase or decrease equity market exposure based on actual or expected cash inflows to or outflows from the fund.",
     "expenseRatio": 0.26,
     "family": "Dimensional Fund Advisors",
     "name": "DFA U.S. Targeted Value Portfolio-ETF Class Shares",
-    "return3Year": 13.34,
-    "totalAssets": 31396542464
+    "return3Year": 11.79,
+    "totalAssets": 30877276160
   },
   "DFAW": {
     "beta3Year": 0.94,
@@ -877,58 +877,58 @@ const TICKER_DB = {
     "expenseRatio": 0.24,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional World Equity ETF",
-    "return3Year": 17.48,
-    "totalAssets": 1709329792
+    "return3Year": 17.18,
+    "totalAssets": 1737905792
   },
   "DFAX": {
-    "beta3Year": 0.99,
+    "beta3Year": 1.0,
     "category": "Foreign Large Blend",
     "description": "Generally, the Advisor buys and sells securities for the Portfolio with the goals of: (i) delaying and minimizing the realization of net capital gains (e.g., selling stocks with capital losses to offset gains, realized or anticipated); and (ii) maximizing the extent to which any realized net capital gains are long-term in nature (i.e., taxable at lower capital gains tax rates). The Portfolio is designed to purchase a broad and diverse group of equity securities of non-U.S. companies in countries with developed and emerging markets.",
     "expenseRatio": 0.28,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional World ex U.S. Core Equity 2 ETF",
-    "return3Year": 17.06,
-    "totalAssets": 12057341952
+    "return3Year": 17.35,
+    "totalAssets": 12072957952
   },
   "DFEM": {
-    "beta3Year": 1.13,
+    "beta3Year": 1.16,
     "category": "Diversified Emerging Mkts",
     "description": "The Portfolio is designed to purchase a broad and diverse group of equity securities associated with emerging markets, which may include frontier markets (emerging market countries in an earlier stage of development). As a non-fundamental policy, under normal circumstances, the Portfolio will invest at least 80% of its net assets in emerging markets equity investments that are defined in the prospectus as Approved Market securities.",
     "expenseRatio": 0.39,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional Emerging Markets Core Equity 2 ETF",
-    "return3Year": 16.1,
-    "totalAssets": 8925057024
+    "return3Year": 16.17,
+    "totalAssets": 8799575040
   },
   "DFEV": {
-    "beta3Year": 1.1,
+    "beta3Year": 1.15,
     "category": "Diversified Emerging Mkts",
     "description": "The Portfolio is designed to purchase emerging market equity securities that are deemed by the Advisor to be value stocks at the time of purchase, which may include frontier markets (emerging market countries in an earlier stage of development). As a non-fundamental policy, under normal circumstances, the Portfolio will invest at least 80% of its net assets in emerging markets investments that are defined in the Prospectus as Approved Markets securities. The Portfolio may purchase emerging market equity securities across all market capitalizations.",
     "expenseRatio": 0.43,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional Emerging Markets Value ETF",
-    "return3Year": 19.26,
-    "totalAssets": 2141671040
+    "return3Year": 19.33,
+    "totalAssets": 2163657728
   },
   "DFFVX": {
-    "beta3Year": 0.95,
+    "beta3Year": 0.97,
     "category": "Small Value",
     "description": "The fund purchases a broad and diverse group of the readily marketable securities of U.S. small and mid cap companies that the advisor determines to be value stocks with higher profitability. It may purchase or sell futures contracts and options on futures contracts for U.S. equity securities and indices, to increase or decrease equity market exposure based on actual or expected cash inflows to or outflows from the fund.",
     "expenseRatio": 0.26,
     "family": "Dimensional Fund Advisors",
     "name": "DFA U.S. Targeted Value I",
     "return3Year": null,
-    "totalAssets": 31396542464
+    "totalAssets": 30877276160
   },
   "DFGP": {
-    "beta3Year": 0.0,
+    "beta3Year": 0.84,
     "category": "Global Bond-USD Hedged",
     "description": "The fund seeks to achieve its investment objective by investing in a universe of U.S. and foreign debt securities. The Portfolio may invest in fixed income securities considered investment grade at the time of purchase or Fitch or Aaa to Baa3 by Moody\u2019s and in lower-rated fixed income securities.",
     "expenseRatio": 0.22,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional Global Core Plus Fixed Income ETF",
-    "return3Year": 4.73,
-    "totalAssets": 3792751360
+    "return3Year": 4.48,
+    "totalAssets": 3834199040
   },
   "DFIC": {
     "beta3Year": 0.91,
@@ -937,58 +937,58 @@ const TICKER_DB = {
     "expenseRatio": 0.22,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional International Core Equity 2 ETF",
-    "return3Year": 17.33,
-    "totalAssets": 15270262784
+    "return3Year": 17.77,
+    "totalAssets": 14934359040
   },
   "DFIV": {
-    "beta3Year": 0.76,
+    "beta3Year": 0.78,
     "category": "Foreign Large Value",
     "description": "The Advisor buys and sells securities for the Portfolio with the goals of: (i) delaying and minimizing the realization of net capital gains (e.g., selling stocks with capital losses to offset gains, realized or anticipated); and (ii) maximizing the extent to which any realized net capital gains are long-term in nature (i.e., taxable at lower capital gains tax rates). The fund is designed to generally purchase securities of large non-U.S. companies in countries with developed markets that the Advisor determines to be lower relative price stocks.",
     "expenseRatio": 0.27,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional International Value ETF",
-    "return3Year": 22.13,
-    "totalAssets": 22082947072
+    "return3Year": 22.43,
+    "totalAssets": 21766656000
   },
   "DFIVX": {
-    "beta3Year": 0.72,
+    "beta3Year": 0.74,
     "category": "Foreign Large Value",
     "description": "The Portfolio is a feeder portfolio and pursues its objective by investing substantially all of its assets in its corresponding master fund, the DFA International Value Series (the \u201cDFA International Value Series\u201d or the \u201cSeries\u201d) of the DFA Investment Trust Company (the 'Trust'), which has the same investment objective and policies as the portfolio. The advisor intends to purchase securities of large companies associated with developed market countries that the advisor has designated as approved markets.",
     "expenseRatio": 0.28,
     "family": "Dimensional Fund Advisors",
     "name": "DFA International Value I",
     "return3Year": null,
-    "totalAssets": 14548829184
+    "totalAssets": 14100118528
   },
   "DFJ": {
-    "beta3Year": 0.89,
+    "beta3Year": 0.93,
     "category": "Japan Stock",
     "description": "The fund invests, under normal circumstances, at least 80% of its net assets, plus any borrowings for investment purposes, in constituents of the index and/or investments that have economic characteristics that are substantially similar to the economic characteristics of such constituents. The index is a modified capitalization-weighted index that is comprised of dividend-paying small capitalization companies in Japan. The fund is non-diversified.",
     "expenseRatio": 0.58,
     "family": "WisdomTree",
     "name": "WisdomTree Japan SmallCap Dividend Fund",
-    "return3Year": 17.18,
-    "totalAssets": 434618656
+    "return3Year": 17.46,
+    "totalAssets": 407044672
   },
   "DFSV": {
-    "beta3Year": 0.96,
+    "beta3Year": 0.98,
     "category": "Small Value",
     "description": "The fund normally will invest at least 80% of its net assets in securities of small cap U.S. companies. It may purchase or sell futures contracts and options on futures contracts for U.S. equity securities and indices, to increase or decrease equity market exposure based on actual or expected cash inflows to or outflows from the Portfolio.",
     "expenseRatio": 0.27,
     "family": "Dimensional Fund Advisors",
     "name": "DFA U.S. Small Cap Value Portfolio \u2013 ETF Class Shares",
-    "return3Year": 13.43,
-    "totalAssets": 27769837568
+    "return3Year": 11.62,
+    "totalAssets": 26805157888
   },
   "DFSVX": {
-    "beta3Year": 0.96,
+    "beta3Year": 0.98,
     "category": "Small Value",
     "description": "The fund normally will invest at least 80% of its net assets in securities of small cap U.S. companies. It may purchase or sell futures contracts and options on futures contracts for U.S. equity securities and indices, to increase or decrease equity market exposure based on actual or expected cash inflows to or outflows from the Portfolio.",
     "expenseRatio": 0.27,
     "family": "Dimensional Fund Advisors",
     "name": "DFA U.S. Small Cap Value I",
     "return3Year": null,
-    "totalAssets": 27769837568
+    "totalAssets": 26805157888
   },
   "DFUS": {
     "beta3Year": 1.0,
@@ -997,18 +997,18 @@ const TICKER_DB = {
     "expenseRatio": 0.09,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional U.S. Equity Market ETF",
-    "return3Year": 18.56,
-    "totalAssets": 21484394496
+    "return3Year": 18.32,
+    "totalAssets": 21002725376
   },
   "DGS": {
-    "beta3Year": 0.97,
+    "beta3Year": 0.96,
     "category": "Diversified Emerging Mkts",
     "description": "The fund invests at least 80% of its net assets, plus any borrowings for investment purposes, in constituents of the index that have economic characteristics that are substantially similar to the economic characteristics of such constituents. The index is a modified capitalization-weighted index that is comprised of small cap common stocks selected from the index, which defines the dividend-paying universe of companies in emerging markets throughout the world. It is non-diversified.",
     "expenseRatio": 0.58,
     "family": "WisdomTree",
     "name": "WisdomTree Emerging Markets SmallCap Dividend Fund",
-    "return3Year": 9.96,
-    "totalAssets": 1591393280
+    "return3Year": 9.6,
+    "totalAssets": 1528677632
   },
   "DGSD": {
     "beta3Year": 0.79,
@@ -1017,28 +1017,28 @@ const TICKER_DB = {
     "expenseRatio": 0.54,
     "family": "WisdomTree Management Limited",
     "name": "WisdomTree Emerging Markets SmallCap Dividend UCITS ETF",
-    "return3Year": 8.58,
+    "return3Year": 8.39,
     "totalAssets": 40437312
   },
   "DIHP": {
-    "beta3Year": 0.88,
+    "beta3Year": 0.86,
     "category": "Foreign Large Blend",
     "description": "The Portfolio is designed to purchase securities of large non-U.S. companies that the Advisor determines to have high profitability relative to other large capitalization companies in the same country or region, at the time of purchase. The Portfolio may emphasize certain stocks, including smaller capitalization companies, lower relative price stocks, and/or higher profitability stocks as compared to their representation in the large-cap high profitability segments of developed non-U.S. markets.",
     "expenseRatio": 0.27,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional International High Profitability ETF",
-    "return3Year": 12.91,
-    "totalAssets": 6578715136
+    "return3Year": 13.3,
+    "totalAssets": 6458086400
   },
   "DISV": {
-    "beta3Year": 0.96,
+    "beta3Year": 1.0,
     "category": "Foreign Small/Mid Value",
     "description": "The Portfolio, using a market capitalization weighted approach, is designed to purchase securities of small, non-U.S. companies in countries with developed markets that the Advisor determines to be value stocks at the time of purchase. Under a market capitalization weighted approach, companies with higher market capitalizations generally represent a larger proportion of the Portfolio than companies with relatively lower market capitalizations.",
     "expenseRatio": 0.42,
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional International Small Cap Value ETF",
-    "return3Year": 21.39,
-    "totalAssets": 5109394432
+    "return3Year": 21.44,
+    "totalAssets": 5037643264
   },
   "DTLA": {
     "beta3Year": 2.61,
@@ -1047,18 +1047,18 @@ const TICKER_DB = {
     "expenseRatio": 0.07,
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares $ Treasury Bond 20+yr UCITS ETF USD (Acc)",
-    "return3Year": 0.29,
+    "return3Year": 0.07,
     "totalAssets": null
   },
   "DUHP": {
-    "beta3Year": 0.86,
+    "beta3Year": 0.85,
     "category": "Large Blend",
     "description": "Under normal circumstances, the portfolio will invest at least 80% of its net assets in securities of U.S. companies. The portfolio may invest in ETFs for the purpose of gaining exposure to the U.S. stock market while maintaining liquidity. It may lend its portfolio securities to generate additional income.",
     "expenseRatio": 0.17,
     "family": "Dimensional Fund Advisors",
     "name": "DFA U.S. High Relative Profitability Portfolio \u2013 ETF Class Shares",
-    "return3Year": 14.95,
-    "totalAssets": 19371448320
+    "return3Year": 14.74,
+    "totalAssets": 19592079360
   },
   "DXIV": {
     "beta3Year": 0.0,
@@ -1068,17 +1068,17 @@ const TICKER_DB = {
     "family": "Dimensional Fund Advisors",
     "name": "Dimensional International Vector Equity ETF",
     "return3Year": null,
-    "totalAssets": 231538336
+    "totalAssets": 239336560
   },
   "DXUV": {
-    "beta3Year": 0.94,
+    "beta3Year": 0.95,
     "category": "Mid-Cap Value",
     "description": "The fund purchases a broad and diverse group of equity securities of U.S. operating companies. It invests in companies of all sizes, with increased exposure to smaller capitalization, lower relative price and higher profitability companies as compared to their representation in the U.S. Universe. The Advisor generally defines the U.S. Universe as a market capitalization weighted set of U.S. operating companies listed on a securities exchange in the United States that is deemed appropriate by the Advisor.",
     "expenseRatio": 0.22,
     "family": "Dimensional Fund Advisors",
     "name": "DFA U.S. Vector Equity Portfolio \u2013 ETF Class Shares",
     "return3Year": null,
-    "totalAssets": 6237574144
+    "totalAssets": 6105544192
   },
   "ECB": {
     "beta3Year": null,
@@ -1091,24 +1091,24 @@ const TICKER_DB = {
     "totalAssets": null
   },
   "EDC": {
-    "beta3Year": 2.52,
+    "beta3Year": 2.55,
     "category": "Trading--Leveraged Equity",
     "description": "The fund invests at least 80% of its net assets (plus borrowing for investment purposes) in financial instruments, such as swap agreements, securities of the index, and exchange-traded funds ('ETFs') that track the index, that, in combination, provide 3X daily leveraged exposure to the index, consistent with the fund's investment objective. The index is designed to represent the performance of large- and mid-capitalization securities across 24 emerging market countries. The fund is non-diversified.",
     "expenseRatio": 1.09,
     "family": "Direxion Funds",
     "name": "Direxion Daily MSCI Emerging Markets Bull 3X Shares",
-    "return3Year": 25.11,
-    "totalAssets": 118968616
+    "return3Year": 24.67,
+    "totalAssets": 107342112
   },
   "EDV": {
-    "beta3Year": 3.32,
+    "beta3Year": 3.26,
     "category": "Long Government",
     "description": "The advisor employs an indexing investment approach designed to track the performance of the Bloomberg U.S. Treasury STRIPS 20-30 Year Equal Par Bond Index. This index includes zero-coupon U.S. Treasury securities (Treasury STRIPS), which are backed by the full faith and credit of the U.S. government, with maturities ranging from 20 to 30 years. The fund invests by sampling the index. At least 80% of it's assets will be invested in U.S. Treasury securities held in the index.",
     "expenseRatio": 0.05,
     "family": "Vanguard",
     "name": "Vanguard Extended Duration Treasury Index Fund ETF Shares",
-    "return3Year": -2.18,
-    "totalAssets": 4339247616
+    "return3Year": -3.25,
+    "totalAssets": 4296179712
   },
   "EIMI": {
     "beta3Year": null,
@@ -1121,24 +1121,24 @@ const TICKER_DB = {
     "totalAssets": 43355635712
   },
   "EIPCX": {
-    "beta3Year": 0.75,
+    "beta3Year": 0.78,
     "category": "Commodities Broad Basket",
     "description": "The fund invests primarily in commodity-linked derivative instruments backed by a portfolio of fixed-income securities. The fund's portfolio of fixed-income securities is generally comprised of U.S. Treasury securities and money market instruments. The average portfolio duration of the fund's fixed-income portfolio will vary and under normal market conditions is not expected to exceed one year. Commodity-linked derivative instruments include commodity index-linked swap agreements, futures, and commodity linked notes.",
     "expenseRatio": 0.69,
     "family": "Eaton Vance",
     "name": "Parametric Commodity Strategy I",
     "return3Year": null,
-    "totalAssets": 3309925120
+    "totalAssets": 3051865600
   },
   "EMGF": {
-    "beta3Year": 1.09,
+    "beta3Year": 1.1,
     "category": "Diversified Emerging Mkts",
     "description": "The index is composed of large- and mid-capitalization equity securities from the STOXX Emerging Markets Index that are selected and weighted using an optimization process designed to maximize exposure to five target factors: momentum, quality, value, low volatility and size.",
     "expenseRatio": 0.26,
     "family": "iShares",
     "name": "iShares Emerging Markets Equity Factor ETF",
-    "return3Year": 18.82,
-    "totalAssets": 1785627264
+    "return3Year": 18.72,
+    "totalAssets": 1870233728
   },
   "EMXC": {
     "beta3Year": 1.28,
@@ -1147,8 +1147,8 @@ const TICKER_DB = {
     "expenseRatio": 0.25,
     "family": "iShares",
     "name": "iShares MSCI Emerging Markets ex China ETF",
-    "return3Year": 21.51,
-    "totalAssets": 25444210688
+    "return3Year": 21.14,
+    "totalAssets": 25131286528
   },
   "ESE": {
     "beta3Year": null,
@@ -1167,8 +1167,8 @@ const TICKER_DB = {
     "expenseRatio": 0.32,
     "family": "Northern Trust",
     "name": "Northern Trust STOXX US ESG Select ETF",
-    "return3Year": 17.8,
-    "totalAssets": 136832224
+    "return3Year": 17.74,
+    "totalAssets": 132468392
   },
   "EUNK": {
     "beta3Year": null,
@@ -1211,34 +1211,34 @@ const TICKER_DB = {
     "totalAssets": 5660419
   },
   "EURL": {
-    "beta3Year": 1.81,
+    "beta3Year": 1.61,
     "category": "Trading--Leveraged Equity",
     "description": "The fund invests at least 80% of its net assets in financial instruments, such as swap agreements, securities of the index, and ETFs that track the index, that, in combination, provide 3X daily leveraged exposure to the index, consistent with the fund's investment objective. The index is a market capitalization weighted index that is designed to measure the equity market performance of large-, mid- and small-cap companies in developed European markets. The fund is non-diversified.",
     "expenseRatio": 1.04,
     "family": "Direxion Funds",
     "name": "Direxion Daily FTSE Europe Bull 3X Shares",
-    "return3Year": 26.12,
-    "totalAssets": 40525264
+    "return3Year": 26.6,
+    "totalAssets": 36875152
   },
   "EWG": {
-    "beta3Year": 0.95,
+    "beta3Year": 0.9,
     "category": "Focused Region",
     "description": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in depositary receipts representing securities of the underlying index. The underlying index is designed to measure the performance of the large- and mid-capitalization segments of the German equity market. The fund is non-diversified.",
     "expenseRatio": 0.49,
     "family": "iShares",
     "name": "iShares MSCI Germany ETF",
     "return3Year": 14.57,
-    "totalAssets": 1570313472
+    "totalAssets": 2098679808
   },
   "EWJV": {
-    "beta3Year": 0.69,
+    "beta3Year": 0.72,
     "category": "Japan Stock",
     "description": "The index is a free float-weighted index consisting of large- and mid-capitalization Japanese equities exhibiting overall value style characteristics. The fund generally will invest at least 80% of its assets in the component securities of the underlying index and in investments that have economic characteristics that are substantially identical to the component securities of the underlying index and may invest up to 20% of its assets in certain futures, options and swap contracts, cash and cash equivalents. It is non-diversified.",
     "expenseRatio": 0.15,
     "family": "iShares",
     "name": "iShares MSCI Japan Value ETF",
-    "return3Year": 21.48,
-    "totalAssets": 766420736
+    "return3Year": 21.93,
+    "totalAssets": 762707840
   },
   "EXUS": {
     "beta3Year": 0.0,
@@ -1248,17 +1248,17 @@ const TICKER_DB = {
     "family": "Nomura",
     "name": "Nomura Focused International Core ETF",
     "return3Year": null,
-    "totalAssets": 88858960
+    "totalAssets": 134031048
   },
   "EYLD": {
-    "beta3Year": 1.0,
+    "beta3Year": 1.04,
     "category": "Diversified Emerging Mkts",
     "description": "The fund is actively managed and seeks to achieve its investment objective by investing, under normal market conditions, at least 80% of its total assets in equity securities, including common stock and depositary receipts, issued by publicly listed companies in emerging foreign markets that provide high 'shareholder yield.' Its investment adviser, Cambria Investment Management, L.P. ('Cambria' or the 'Adviser'), defines 'shareholder yield' as the totality of returns realized by an investor from a company\u2019s cash payments for dividends, buybacks and debt paydowns.",
     "expenseRatio": 0.63,
     "family": "Cambria",
     "name": "Cambria Emerging Shareholder Yield ETF",
-    "return3Year": 17.93,
-    "totalAssets": 898857152
+    "return3Year": 17.99,
+    "totalAssets": 888818432
   },
   "FBTC": {
     "beta3Year": 0.0,
@@ -1268,37 +1268,37 @@ const TICKER_DB = {
     "family": "Fidelity Investments",
     "name": "Fidelity Wise Origin Bitcoin Fund",
     "return3Year": null,
-    "totalAssets": 13473227776
+    "totalAssets": 9806345216
   },
   "FEM": {
-    "beta3Year": 0.78,
+    "beta3Year": 0.82,
     "category": "Diversified Emerging Mkts",
     "description": "The fund will normally invest at least 90% of its net assets (including investment borrowings) in the securities that comprise the index. The index is designed to select stocks from the NASDAQ Emerging Markets Index (the 'base index') that may generate positive alpha, or risk-adjusted returns, relative to traditional indices through the use of the AlphaDEX\u00ae selection methodology.",
     "expenseRatio": 0.8,
     "family": "First Trust",
     "name": "First Trust Emerging Markets AlphaDEX Fund",
-    "return3Year": 15.18,
-    "totalAssets": 756486656
+    "return3Year": 15.08,
+    "totalAssets": 697669120
   },
   "FEMS": {
-    "beta3Year": 0.71,
+    "beta3Year": 0.78,
     "category": "Diversified Emerging Mkts",
     "description": "The fund will normally invest at least 90% of its net assets (including investment borrowings) in the securities that comprise the index. The index is designed to select stocks from the NASDAQ Emerging Markets Index (the 'base index') that may generate positive alpha, or risk-adjusted returns, relative to traditional indices through the use of the AlphaDEX\u00ae selection methodology.",
     "expenseRatio": 0.8,
     "family": "First Trust",
     "name": "First Trust Emerging Markets Small Cap AlphaDEX Fund",
-    "return3Year": 3.83,
-    "totalAssets": 195212528
+    "return3Year": 3.12,
+    "totalAssets": 184693232
   },
   "FLKR": {
-    "beta3Year": 2.78,
+    "beta3Year": 2.88,
     "category": "Focused Region",
     "description": "Under normal market conditions, the fund invests at least 80% of its assets in the component securities of the FTSE South Korea Capped Index and in depositary receipts representing such securities. The FTSE South Korea Capped Index is based on the FTSE South Korea Index and is designed to measure the performance of South Korean large- and mid-capitalization stocks. The fund is non-diversified.",
     "expenseRatio": 0.09,
     "family": "Franklin Templeton, Inc",
     "name": "Franklin FTSE South Korea ETF",
-    "return3Year": 35.56,
-    "totalAssets": 1791192448
+    "return3Year": 37.48,
+    "totalAssets": 1718561792
   },
   "FLTR": {
     "beta3Year": 0.0,
@@ -1308,7 +1308,7 @@ const TICKER_DB = {
     "family": "VanEck",
     "name": "VanEck IG Floating Rate ETF",
     "return3Year": 5.74,
-    "totalAssets": 3656731904
+    "totalAssets": 3851568128
   },
   "FLXE": {
     "beta3Year": null,
@@ -1328,7 +1328,7 @@ const TICKER_DB = {
     "family": "Invesco",
     "name": "Invesco Flexible Income ETF",
     "return3Year": null,
-    "totalAssets": 14175825
+    "totalAssets": 14298887
   },
   "FNBGX": {
     "beta3Year": 2.15,
@@ -1338,17 +1338,17 @@ const TICKER_DB = {
     "family": "Fidelity Investments",
     "name": "Fidelity Long-Term Trs Bd Index",
     "return3Year": null,
-    "totalAssets": 5091495936
+    "totalAssets": 5032776704
   },
   "FNDE": {
-    "beta3Year": 0.75,
+    "beta3Year": 0.77,
     "category": "Diversified Emerging Mkts",
     "description": "The fund will invest at least 80% of its net assets in stocks included in the index, including depositary receipts representing securities of the index; which may be in the form of ADRs, GDRs and EDRs. The index measures the performance of the large company size segment by fundamental overall company scores, which are created using as the universe the emerging markets companies in the RAFI Global Equity Investable Universe.",
     "expenseRatio": 0.39,
     "family": "Schwab ETFs",
     "name": "Schwab Fundamental Emerging Markets Equity ETF",
-    "return3Year": 18.16,
-    "totalAssets": 9967170560
+    "return3Year": 17.78,
+    "totalAssets": 9728211968
   },
   "FOMO": {
     "beta3Year": 0.0,
@@ -1361,14 +1361,14 @@ const TICKER_DB = {
     "totalAssets": 3702324
   },
   "FRDM": {
-    "beta3Year": 1.49,
+    "beta3Year": 1.51,
     "category": "Diversified Emerging Mkts",
     "description": "Under normal circumstances, at least 80% of the fund's total assets (exclusive of collateral held from securities lending) will be invested in the component securities of the index or in depositary receipts representing such component securities. The index is designed to track the performance of a portfolio of approximately 100 equity securities in emerging market countries.",
     "expenseRatio": 0.49,
     "family": "Life + Liberty Investments, LLC",
     "name": "Freedom 100 Emerging Markets ETF",
-    "return3Year": 26.89,
-    "totalAssets": 3232855040
+    "return3Year": 26.65,
+    "totalAssets": 3076334336
   },
   "FREM": {
     "beta3Year": 0.64,
@@ -1377,7 +1377,7 @@ const TICKER_DB = {
     "expenseRatio": 0.45,
     "family": "Franklin Templeton International Services S.\u00e0 r.l.",
     "name": "Franklin EM Multi-Factor Equity UCITS ETF",
-    "return3Year": 16.27,
+    "return3Year": 16.46,
     "totalAssets": null
   },
   "FSKAX": {
@@ -1388,27 +1388,27 @@ const TICKER_DB = {
     "family": "Fidelity Investments",
     "name": "Fidelity Total Market Index",
     "return3Year": null,
-    "totalAssets": 140863733760
+    "totalAssets": 137795895296
   },
   "FSMAX": {
-    "beta3Year": 1.24,
+    "beta3Year": 1.22,
     "category": "Mid-Cap Blend",
     "description": "The fund normally invests at least 80% of assets in common stocks included in the Dow Jones U.S. Completion Total Stock Market Index, which represents the performance of stocks of mid- to small-capitalization U.S. companies. The manager uses statistical sampling techniques based on such factors as capitalization, industry exposures, dividend yield, price/earnings (P/E) ratio, price/book (P/B) ratio, and earnings growth to attempt to replicate the returns of the index. The fund is non-diversified.",
     "expenseRatio": 0.035,
     "family": "Fidelity Investments",
     "name": "Fidelity Extended Market Index",
     "return3Year": null,
-    "totalAssets": 35758161920
+    "totalAssets": 34851901440
   },
   "FSPSX": {
-    "beta3Year": 0.86,
+    "beta3Year": 0.85,
     "category": "Foreign Large Blend",
     "description": "The fund normally invests at least 80% of assets in common stocks included in the MSCI EAFE Index, which represents the performance of foreign stock markets. The manager uses statistical sampling techniques based on such factors as capitalization, industry exposures, dividend yield, price/earnings (P/E) ratio, price/book (P/B) ratio, earnings growth, and country weightings to attempt to replicate the returns of the MSCI EAFE Index. The fund is non-diversified.",
     "expenseRatio": 0.035,
     "family": "Fidelity Investments",
     "name": "Fidelity International Index",
     "return3Year": null,
-    "totalAssets": 85586173952
+    "totalAssets": 83633389568
   },
   "FTIHX": {
     "beta3Year": 0.92,
@@ -1418,7 +1418,7 @@ const TICKER_DB = {
     "family": "Fidelity Investments",
     "name": "Fidelity Total International Index",
     "return3Year": null,
-    "totalAssets": 25981286400
+    "totalAssets": 25683865600
   },
   "FUD": {
     "beta3Year": 0.21,
@@ -1427,7 +1427,7 @@ const TICKER_DB = {
     "expenseRatio": 0.76,
     "family": "FT Portfolios Canada Co",
     "name": "First Trust Value Line Dividend ETF Common",
-    "return3Year": 10.94,
+    "return3Year": 10.36,
     "totalAssets": 7854353
   },
   "FXAIX": {
@@ -1438,17 +1438,17 @@ const TICKER_DB = {
     "family": "Fidelity Investments",
     "name": "Fidelity 500 Index",
     "return3Year": null,
-    "totalAssets": 850849366016
+    "totalAssets": 832095322112
   },
   "FYLD": {
-    "beta3Year": 0.56,
+    "beta3Year": 0.6,
     "category": "Foreign Small/Mid Value",
     "description": "The fund is actively managed and seeks to achieve its investment objective by investing, under normal market conditions, at least 80% of its total assets in equity securities, including common stock and depositary receipts, issued by publicly listed companies in developed foreign markets excluding the U.S. ('developed ex-U.S.'), that provide high 'shareholder yield.' Its investment adviser, Cambria Investment Management, L.P. ('Cambria' or the 'Adviser'), defines 'shareholder yield' as the totality of returns realized by an investor from a company\u2019s cash payments for dividends, buybacks and debt paydowns.",
     "expenseRatio": 0.59,
     "family": "Cambria",
     "name": "Cambria Foreign Shareholder Yield ETF",
-    "return3Year": 20.41,
-    "totalAssets": 755425344
+    "return3Year": 20.22,
+    "totalAssets": 721869312
   },
   "FZILX": {
     "beta3Year": 0.92,
@@ -1458,7 +1458,7 @@ const TICKER_DB = {
     "family": "Fidelity Investments",
     "name": "Fidelity ZERO International Index",
     "return3Year": null,
-    "totalAssets": 12935815168
+    "totalAssets": 12791471104
   },
   "FZROX": {
     "beta3Year": 1.0,
@@ -1468,37 +1468,37 @@ const TICKER_DB = {
     "family": "Fidelity Investments",
     "name": "Fidelity ZERO Total Market Index",
     "return3Year": null,
-    "totalAssets": 41458974720
+    "totalAssets": 40779649024
   },
   "GDE": {
-    "beta3Year": 1.9,
+    "beta3Year": 2.08,
     "category": "Multi-Asset Overlay",
     "description": "The fund seeks to invest, either directly or through a wholly-owned subsidiary, in a portfolio comprised of (i) U.S.-listed gold futures contracts and (ii) U.S. equity securities. The fund will invest in a representative basket of U.S. equity securities of large-capitalization companies generally weighted by market capitalization. Under normal circumstances, the fund will have approximately equal exposure to U.S.-listed gold futures contracts and U.S. equity securities. It is non-diversified.",
     "expenseRatio": 0.2,
     "family": "WisdomTree",
     "name": "WisdomTree Efficient Gold Plus Equity Strategy Fund",
-    "return3Year": 32.13,
-    "totalAssets": 374952032
+    "return3Year": 34.05,
+    "totalAssets": 349957664
   },
   "GLD": {
-    "beta3Year": 0.47,
+    "beta3Year": 0.53,
     "category": "Commodities Focused",
     "description": "The Trust holds gold bars and from time to time, issues Baskets in exchange for deposits of gold and distributes gold in connection with redemptions of Baskets. The investment objective of the Trust is for the Shares to reflect the performance of the price of gold bullion, less the Trust\u2019s expenses. The Sponsor believes that, for many investors, the Shares represent a cost-effective investment in gold.",
     "expenseRatio": 0.4,
     "family": "State Street Investment Management",
     "name": "SPDR Gold Shares",
-    "return3Year": 20.73,
-    "totalAssets": 131009642496
+    "return3Year": 22.69,
+    "totalAssets": 121222176768
   },
   "GLDM": {
-    "beta3Year": 0.47,
+    "beta3Year": 0.53,
     "category": "Commodities Focused",
     "description": "The Shares are designed for investors who want a cost-effective and convenient way to invest in gold. Advantages of investing in the Shares include ease and flexibility of investment and expenses.",
     "expenseRatio": 0.1,
     "family": "State Street Investment Management",
     "name": "SPDR Gold MiniShares",
-    "return3Year": 21.11,
-    "totalAssets": 29630820352
+    "return3Year": 23.04,
+    "totalAssets": 27969918976
   },
   "GLTL": {
     "beta3Year": 1.74,
@@ -1507,7 +1507,7 @@ const TICKER_DB = {
     "expenseRatio": 0.15,
     "family": "State Street Global Advisors Europe Limited",
     "name": "State Street SPDR Bloomberg 15+ Year Gilt UCITS ETF",
-    "return3Year": -0.31,
+    "return3Year": 0.1,
     "totalAssets": 276863104
   },
   "GOOG": {
@@ -1521,24 +1521,24 @@ const TICKER_DB = {
     "totalAssets": null
   },
   "GOVZ": {
-    "beta3Year": 3.57,
+    "beta3Year": 3.49,
     "category": "Long Government",
     "description": "The fund will invest at least 80% of its assets in the component securities of the index, and the fund will invest at least 90% of its assets in U.S. Treasury securities that BFA believes will help the fund track the index.",
     "expenseRatio": 0.1,
     "family": "iShares",
     "name": "iShares 25+ Year Treasury STRIPS Bond ETF",
-    "return3Year": -4.42,
-    "totalAssets": 369979584
+    "return3Year": -5.37,
+    "totalAssets": 361548992
   },
   "GVAL": {
-    "beta3Year": 0.77,
+    "beta3Year": 0.8,
     "category": "Foreign Large Value",
     "description": "The fund is actively managed and seeks to achieve its investment objective by investing, under normal market conditions, at least 80% of its total assets in equity securities, including common stock and depositary receipts, issued by publicly listed companies in developed and emerging markets that exhibit strong value characteristics. The fund\u2019s investment adviser, Cambria Investment Management, L.P. (\u201cCambria\u201d or the \u201cAdviser\u201d), uses its own proprietary rules-based quantitative algorithm to select its holdings.",
     "expenseRatio": 0.68,
     "family": "Cambria",
     "name": "Cambria Global Value ETF",
-    "return3Year": 23.06,
-    "totalAssets": 575476800
+    "return3Year": 22.71,
+    "totalAssets": 503976256
   },
   "HFGM": {
     "beta3Year": 0.0,
@@ -1548,47 +1548,47 @@ const TICKER_DB = {
     "family": "Unlimited",
     "name": "Unlimited HFGM Global Macro ETF",
     "return3Year": null,
-    "totalAssets": 147936048
+    "totalAssets": 114840584
   },
   "HIDE": {
-    "beta3Year": 0.36,
+    "beta3Year": 0.5,
     "category": "Systematic Trend",
     "description": "The fund primarily invests its assets in the shares of registered investment companies, including affiliated and non-affiliated ETFs, that emphasize investments in (i) intermediate-term U.S. Treasury bonds; (ii) real estate; and (iii) commodities. The Advisor expects to obtain its exposure to the Target Asset Classes primarily through its investments in underlying funds, but the fund also may invest directly in equity interests in real estate investment trusts (REITs) and in intermediate-term U.S. Treasury bonds. It is non-diversified.",
     "expenseRatio": 0.29,
     "family": "Alpha Architect",
     "name": "Alpha Architect High Inflation And Deflation ETF",
-    "return3Year": 3.43,
-    "totalAssets": 140286432
+    "return3Year": 3.64,
+    "totalAssets": 141655216
   },
   "HIGH": {
-    "beta3Year": 0.03,
+    "beta3Year": 0.04,
     "category": "Short-Term Bond",
     "description": "The fund invests primarily in interest income producing U.S. Treasury securities such as bills, notes, and bonds and fixed income ETFs that invest primarily in U.S. Treasuries. The fund targets an average securities portfolio duration of two years or less but does not restrict individual security maturity. The fund adviser expects to gain exposure to certain options markets by investing up to 25% of its assets in a wholly owned subsidiary of the fund organized under the laws of the Cayman Islands.",
     "expenseRatio": 0.56,
     "family": "Simplify Asset Management",
     "name": "Simplify Enhanced Income ETF",
-    "return3Year": 1.01,
-    "totalAssets": 55644652
+    "return3Year": 0.91,
+    "totalAssets": 50526516
   },
   "HYSA": {
-    "beta3Year": 0.66,
+    "beta3Year": 0.6,
     "category": "High Yield Bond",
     "description": "The fund is \u201cactively managed\u201d and does not seek to replicate the performance of a specified index. It operates as a \u201cfund of funds,\u201d meaning that it primarily invests its assets in securities of other ETFs. The fund is non-diversified.",
     "expenseRatio": 0.55,
     "family": "BondBloxx Investment Management",
-    "name": "BondBloxx High Yield Income ETF",
-    "return3Year": 5.88,
-    "totalAssets": 111463280
+    "name": "Bondbloxx USD High Yield Bond Sector Rotation ETF",
+    "return3Year": 5.75,
+    "totalAssets": 111737776
   },
   "IAUM": {
-    "beta3Year": 0.47,
+    "beta3Year": 0.53,
     "category": "Commodities Focused",
     "description": "The Advisor intends to constitute a simple and cost-effective means of making an investment similar to an investment in gold. An investment in physical gold requires expensive and sometimes complicated arrangements in connection with the assay, transportation, warehousing and insurance of the metal. Although the Shares are not the exact equivalent of an investment in gold, they provide investors with an alternative that allows a level of participation in the gold market through the securities market.",
     "expenseRatio": 0.09,
     "family": "iShares",
     "name": "iShares Gold Trust Micro",
-    "return3Year": 21.12,
-    "totalAssets": 7869192704
+    "return3Year": 23.06,
+    "totalAssets": 6969141760
   },
   "IBC0": {
     "beta3Year": 0.95,
@@ -1597,7 +1597,7 @@ const TICKER_DB = {
     "expenseRatio": 0.25,
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares STOXX Europe Equity Multifactor UCITS ETF EUR (Acc)",
-    "return3Year": 17.82,
+    "return3Year": 17.93,
     "totalAssets": 869737536
   },
   "IBCI": {
@@ -1628,47 +1628,47 @@ const TICKER_DB = {
     "family": "iShares",
     "name": "iShares Bitcoin Trust ETF",
     "return3Year": null,
-    "totalAssets": 62297755648
+    "totalAssets": 42875412480
   },
   "IDEV": {
     "beta3Year": 0.86,
     "category": "Foreign Large Blend",
-    "description": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The underlying index is free float adjusted, market cap weighted, and is designed to measure large-, mid- and small-capitalization equity market performance and includes stocks from North America, Europe, Australasia and the Far East.",
+    "description": "The fund seeks to track the investment results of the MSCI World ex USA Investable Market Index (the \u201cunderlying index\u201d), which has been developed by MSCI Inc. (the \u201cindex provider\u201d or \u201cMSCI\u201d) as an equity benchmark for international stock performance in non-U.S. developed markets. The underlying index is free float-adjusted, market cap-weighted and is designed to measure large-, mid- and small-capitalization equity market performance. It includes stocks from North America, Europe, Australasia and the Far East.",
     "expenseRatio": 0.04,
     "family": "iShares",
     "name": "iShares Core MSCI International Developed Markets ETF",
-    "return3Year": 15.91,
-    "totalAssets": 33795774464
+    "return3Year": 16.28,
+    "totalAssets": 33314082816
   },
   "IDMO": {
-    "beta3Year": 0.88,
+    "beta3Year": 0.89,
     "category": "Foreign Large Blend",
     "description": "The fund will invest at least 90% of its total assets in the securities that comprise the underlying index. Strictly in accordance with its guidelines and mandated procedures, the index provider compiles, maintains and calculates the underlying index, which is composed of constituents of the S&P World Ex-U.S. Index.",
     "expenseRatio": 0.25,
     "family": "Invesco",
     "name": "Invesco S&P International Developed Momentum ETF",
-    "return3Year": 18.02,
-    "totalAssets": 4153447168
+    "return3Year": 18.43,
+    "totalAssets": 3774438144
   },
   "IEF": {
-    "beta3Year": 1.17,
+    "beta3Year": 1.2,
     "category": "Long Government",
     "description": "The underlying index consists of publicly-issued U.S. Treasury securities that have a remaining maturity of greater than or equal to seven years and less than ten years and have $300 million or more of outstanding face value, excluding amounts held by the Federal Reserve System (the \u201cFed\u201d). The fund will invest at least 80% of its assets in the component securities of the underlying index, and the fund will invest at least 90% of its assets in U.S. Treasury securities that BFA believes will help the fund track the underlying index.",
     "expenseRatio": 0.15,
     "family": "iShares",
     "name": "iShares 7-10 Year Treasury Bond ETF",
-    "return3Year": 3.15,
-    "totalAssets": 43529359360
+    "return3Year": 2.8,
+    "totalAssets": 45579825152
   },
   "IEFA": {
-    "beta3Year": 0.88,
+    "beta3Year": 0.87,
     "category": "Foreign Large Blend",
-    "description": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The index is designed to measure large-, mid- and small-capitalization equity market performance and includes stocks from Europe, Australasia and the Far East.",
-    "expenseRatio": 0.07,
+    "description": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The index is designed to measure large-, mid- and small-capitalization equity market performance aavnd includes stocks from Europe, Australasia and the Far East.",
+    "expenseRatio": 0.08,
     "family": "iShares",
     "name": "iShares Core MSCI EAFE ETF",
-    "return3Year": 15.22,
-    "totalAssets": 189301850112
+    "return3Year": 15.57,
+    "totalAssets": 185105891328
   },
   "IEMA": {
     "beta3Year": 1.0,
@@ -1681,14 +1681,14 @@ const TICKER_DB = {
     "totalAssets": 654930304
   },
   "IEMG": {
-    "beta3Year": 1.06,
+    "beta3Year": 1.07,
     "category": "Diversified Emerging Mkts",
     "description": "The fund generally will invest at least 80% of its assets in the component securities of the underlying index and in investments that have economic characteristics that are substantially identical to the component securities of the underlying index. The index is designed to measure large-, mid- and small-cap equity market performance in the global emerging markets.",
     "expenseRatio": 0.09,
     "family": "iShares",
     "name": "iShares Core MSCI Emerging Markets ETF",
-    "return3Year": 16.97,
-    "totalAssets": 145913298944
+    "return3Year": 16.78,
+    "totalAssets": 144046129152
   },
   "IEMO": {
     "beta3Year": null,
@@ -1707,7 +1707,7 @@ const TICKER_DB = {
     "expenseRatio": 0.2,
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares Global Govt Bond UCITS ETF USD (Acc)",
-    "return3Year": 1.12,
+    "return3Year": 0.99,
     "totalAssets": null
   },
   "II": {
@@ -1737,7 +1737,7 @@ const TICKER_DB = {
     "expenseRatio": 0.3,
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares US Mortgage Backed Securities UCITS ETF GBP Hedged (Dist)",
-    "return3Year": 3.82,
+    "return3Year": 3.62,
     "totalAssets": null
   },
   "IMIE": {
@@ -1751,44 +1751,44 @@ const TICKER_DB = {
     "totalAssets": 9649141760
   },
   "IMOM": {
-    "beta3Year": 1.32,
+    "beta3Year": 1.35,
     "category": "Foreign Large Blend",
     "description": "Under normal circumstances, the fund will invest at least 80% of its net assets (plus any borrowings for investment purposes) in exchange-listed companies that meet the Sub-Adviser\u2019s definition of momentum (\u201cMomentum Companies \u201d). The Sub-Adviser employs a multi-step, quantitative, rules-based methodology to identify a portfolio of approximately 50 to 200 non-U.S. equity securities with the highest relative momentum.",
     "expenseRatio": 0.38,
     "family": "Alpha Architect",
     "name": "Alpha Architect International Quantitative Momentum ETF",
-    "return3Year": 12.77,
-    "totalAssets": 144273440
+    "return3Year": 13.74,
+    "totalAssets": 130612032
   },
   "IMTM": {
-    "beta3Year": 0.87,
+    "beta3Year": 0.91,
     "category": "Foreign Large Blend",
-    "description": "The fund will invest at least 80% of its assets in the component securities of the index and in investments that have economic characteristics that are substantially identical to the component securities of the index. The index consists of stocks exhibiting relatively higher momentum characteristics than the traditional market capitalization-weighted parent index, the MSCI World ex USA Index.",
+    "description": "The index is designed to reflect the performance of an equity momentum strategy that emphasizes stocks with high price momentum, while maintaining reasonably high trading liquidity, investment capacity and moderate index turnover. It is reconstituted and rebalanced quarterly.",
     "expenseRatio": 0.3,
     "family": "iShares",
     "name": "iShares MSCI Intl Momentum Factor ETF",
-    "return3Year": 16.2,
-    "totalAssets": 4174400512
+    "return3Year": 16.58,
+    "totalAssets": 3879169536
   },
   "INDEX": {
-    "beta3Year": 0.96,
+    "beta3Year": 0.97,
     "category": "Large Blend",
     "description": "The fund will invest, under normal circumstances, at least 80% of its net assets and borrowings for investment purposes in securities of issuers included in the index. The index is designed to measure the performance of 500 U.S. companies chosen for market size, liquidity and industry grouping, among other factors. In some instances, one or more of the 500 companies may have more than one share class included in the index. The fund is non-diversified.",
     "expenseRatio": 0.25,
     "family": "Index Funds",
     "name": "CYBER HORNET S&P 500",
     "return3Year": null,
-    "totalAssets": 172134992
+    "totalAssets": 165439792
   },
   "INTL": {
-    "beta3Year": 0.88,
+    "beta3Year": 0.84,
     "category": "Foreign Large Blend",
     "description": "The fund utilizes a \u201cfund of funds\u201d structure to invest in ETFs that primarily provide exposure to non-U.S. equity securities of companies of any capitalization representing sectors and geographic regions that appear undervalued in comparison to their historical average price. Under normal circumstances, the fund invests at least 50% of its total assets in funds that invest at least 50% of their respective total assets in securities of non-U.S. issuers organized or having their principal place of business outside the U.S.",
     "expenseRatio": 0.79,
     "family": "Main Management ETFs",
     "name": "Main International ETF",
-    "return3Year": 12.9,
-    "totalAssets": 238281840
+    "return3Year": 13.04,
+    "totalAssets": 235588544
   },
   "IQEA": {
     "beta3Year": null,
@@ -1843,12 +1843,12 @@ const TICKER_DB = {
   "ISCF": {
     "beta3Year": 0.94,
     "category": "Foreign Small/Mid Blend",
-    "description": "The fund generally will invest at least 80% of its assets in the component securities of its index and in investments that have economic characteristics that are substantially identical to the component securities of its index and may invest up to 20% of its assets in certain futures, options and swap contracts, cash and cash equivalents, as well as in securities not included in the index.",
+    "description": "The fund seeks to track the investment results of the STOXX International Small-Cap Equity Factor Index, which is a rules-based equity index provided by STOXX Ltd. The index is composed of small-capitalization equity securities from the STOXX International Developed Markets Small Cap Index that are selected and weighted using an optimization process designed to maximize exposure to four target factors: momentum, quality, value, and low volatility.",
     "expenseRatio": 0.24,
     "family": "iShares",
     "name": "iShares International Small-Cap Equity Factor ETF",
-    "return3Year": 15.73,
-    "totalAssets": 710607488
+    "return3Year": 16.16,
+    "totalAssets": 625307200
   },
   "ITOT": {
     "beta3Year": 1.0,
@@ -1857,8 +1857,8 @@ const TICKER_DB = {
     "expenseRatio": 0.03,
     "family": "iShares",
     "name": "iShares Core S&P Total U.S. Stock Market ETF",
-    "return3Year": 18.3,
-    "totalAssets": 95473131520
+    "return3Year": 17.99,
+    "totalAssets": 94253465600
   },
   "IUSQ": {
     "beta3Year": null,
@@ -1871,14 +1871,14 @@ const TICKER_DB = {
     "totalAssets": null
   },
   "IVAL": {
-    "beta3Year": 0.83,
+    "beta3Year": 0.82,
     "category": "Foreign Large Value",
     "description": "Under normal circumstances, the fund will invest at least 80% of its net assets (plus any borrowings for investment purposes) in exchange-listed companies that meet the Sub-Adviser\u2019s definition of value (\u201cValue Companies\u201d). The Sub-Adviser employs a multi-step, quantitative, rules-based methodology to identify a portfolio of approximately 50 to 200 undervalued international equity securities with the potential for capital appreciation.",
     "expenseRatio": 0.38,
     "family": "Alpha Architect",
     "name": "Alpha Architect International Quantitative Value ETF",
-    "return3Year": 17.74,
-    "totalAssets": 227869472
+    "return3Year": 17.69,
+    "totalAssets": 217039616
   },
   "IWDA": {
     "beta3Year": 0.97,
@@ -1887,7 +1887,7 @@ const TICKER_DB = {
     "expenseRatio": 0.2,
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares Core MSCI World UCITS ETF USD (Acc)",
-    "return3Year": 17.53,
+    "return3Year": 17.65,
     "totalAssets": null
   },
   "IWDS": {
@@ -1931,14 +1931,14 @@ const TICKER_DB = {
     "totalAssets": 5986308608
   },
   "JEPI": {
-    "beta3Year": 0.4,
+    "beta3Year": 0.38,
     "category": "Derivative Income",
     "description": "The fund seeks to achieve this objective by (1) creating an actively managed portfolio of equity securities and (2) through equity-linked notes (ELNs), by selling call options with exposure to the S&P 500 Index. The resulting fund is designed to provide investors with total return through capital appreciation and income, while exposing investors to lower volatility than the broad U.S. large cap market and also providing incremental income.",
     "expenseRatio": 0.35,
     "family": "JPMorgan",
     "name": "JPMorgan Equity Premium Income ETF",
-    "return3Year": 9.59,
-    "totalAssets": 46156169216
+    "return3Year": 9.62,
+    "totalAssets": 46160273408
   },
   "JOGS": {
     "beta3Year": null,
@@ -1978,17 +1978,17 @@ const TICKER_DB = {
     "family": "Lazard",
     "name": "Lazard Japanese Equity ETF",
     "return3Year": null,
-    "totalAssets": 83321992
+    "totalAssets": 81006512
   },
   "KMLM": {
-    "beta3Year": -0.87,
+    "beta3Year": -0.68,
     "category": "Systematic Trend",
     "description": "The fund seeks to achieve its goal by investing in commodity, currency, and global fixed income futures contracts traded on U.S. and foreign exchanges that are the same as or similar to those included in the index. It may also invest directly and indirectly in certain debt instruments. The index measures the performance of a portfolio of commodity, currency, and global fixed income futures contracts traded on U.S. and foreign exchanges using a trend following methodology. It is non-diversified.",
     "expenseRatio": 0.9,
     "family": "KraneShares",
     "name": "KraneShares Mount Lucas Managed Futures Index Strategy ETF",
-    "return3Year": 0.43,
-    "totalAssets": 595566848
+    "return3Year": 0.98,
+    "totalAssets": 482527488
   },
   "LCG": {
     "beta3Year": 1.57,
@@ -2001,14 +2001,14 @@ const TICKER_DB = {
     "totalAssets": 30537030
   },
   "LCSIX": {
-    "beta3Year": 0.16,
+    "beta3Year": 0.22,
     "category": "Systematic Trend",
     "description": "The fund seeks to achieve its investment objectives by allocating its assets using two principal strategies: 'Commodities' Strategy and 'Fixed Income' Strategy. The Commodities strategy is designed to produce capital appreciation by capturing returns related to the commodities markets. The Fixed Income strategy is designed to generate interest income and preserve principal by investing primarily in investment grade securities.",
     "expenseRatio": 2.16,
     "family": "LoCorr Funds",
     "name": "LoCorr Long/Short Commodity Strats I",
     "return3Year": null,
-    "totalAssets": 308062336
+    "totalAssets": 281509888
   },
   "LVWC": {
     "beta3Year": null,
@@ -2038,7 +2038,7 @@ const TICKER_DB = {
     "family": "Man Group PLC",
     "name": "Man Active Trend Enhanced ETF",
     "return3Year": null,
-    "totalAssets": 39776072
+    "totalAssets": 36940416
   },
   "MFUT": {
     "beta3Year": 0.0,
@@ -2048,7 +2048,7 @@ const TICKER_DB = {
     "family": "Cambria",
     "name": "Cambria Chesapeake Pure Trend E",
     "return3Year": null,
-    "totalAssets": 71368464
+    "totalAssets": 73118944
   },
   "MID": {
     "beta3Year": 1.19,
@@ -2111,24 +2111,24 @@ const TICKER_DB = {
     "totalAssets": 100991320
   },
   "NTSI": {
-    "beta3Year": 1.96,
+    "beta3Year": 1.98,
     "category": "Multi-Asset Overlay",
     "description": "The fund invests in a representative basket of developed market equity securities, excluding the United States and Canada, generally weighted by market capitalization. It invests approximately 90% of its assets in the above-referenced equity securities. The remainder of the net assets, which WisdomTree Asset Management, Inc., the fund\u2019s investment adviser expects to be in cash and cash equivalents, will serve as collateral for U.S. Treasury futures contracts positions of varying maturities ranging from 2 to 30 years, which are selected to achieve a target duration of 3 to 8 years. It is non-diversified.",
     "expenseRatio": 0.28,
     "family": "WisdomTree",
     "name": "WisdomTree International Efficient Core Fund",
-    "return3Year": 13.59,
-    "totalAssets": 487991040
+    "return3Year": 13.6,
+    "totalAssets": 478867840
   },
   "NTSX": {
-    "beta3Year": 1.67,
+    "beta3Year": 1.63,
     "category": "Multi-Asset Overlay",
     "description": "The fund is actively managed using a models-based approach. It seeks to achieve its investment objective by investing in large-capitalization U.S. equity securities and U.S. Treasury futures contracts. Under normal circumstances, the fund will invest approximately 90% of its net assets in U.S. equity securities. It is non-diversified.",
     "expenseRatio": 0.22,
     "family": "WisdomTree",
     "name": "WisdomTree U.S. Efficient Core Fund",
-    "return3Year": 16.59,
-    "totalAssets": 1342864256
+    "return3Year": 16.14,
+    "totalAssets": 1314071808
   },
   "NTSZ": {
     "beta3Year": null,
@@ -2141,17 +2141,17 @@ const TICKER_DB = {
     "totalAssets": 7621021
   },
   "PDBC": {
-    "beta3Year": 1.05,
+    "beta3Year": 1.1,
     "category": "Commodities Broad Basket",
     "description": "The fund is an actively managed exchange-traded fund ('ETF') that seeks to achieve its investment objective by investing in a combination of financial instruments that are economically linked to the world's most heavily traded commodities. Commodities are assets that have tangible properties, such as oil, agricultural produce or raw metals.",
     "expenseRatio": 0.59,
     "family": "Invesco",
     "name": "Invesco Optimum Yield Diversified Commodity Strategy No K-1 ETF",
-    "return3Year": 11.3,
-    "totalAssets": 8063454720
+    "return3Year": 12.34,
+    "totalAssets": 6980165120
   },
   "PQTIX": {
-    "beta3Year": -0.01,
+    "beta3Year": 0.32,
     "category": "Systematic Trend",
     "description": "The fund seeks to achieve its investment objective by pursuing a quantitative trading strategy intended to capture the persistence of price trends (up and/or down) observed in global financial markets and commodities. It will invest under normal circumstances in derivative instruments linked to interest rates, currencies, mortgages, credit, commodities (including individual commodities and commodity indices), equity indices and volatility-related instruments and may also invest directly in mortgage-related and other asset-backed securities.",
     "expenseRatio": 1.51,
@@ -2167,7 +2167,7 @@ const TICKER_DB = {
     "expenseRatio": 0.05,
     "family": "Amundi Luxembourg S.A.",
     "name": "Amundi Index Solutions - Amundi Prime Euro Government Bond UCITS ETF Acc",
-    "return3Year": 1.56,
+    "return3Year": 1.48,
     "totalAssets": 1857884160
   },
   "PRAZ": {
@@ -2177,7 +2177,7 @@ const TICKER_DB = {
     "expenseRatio": 0.05,
     "family": "Amundi Luxembourg S.A.",
     "name": "Amundi Index Solutions - Amundi Prime Eurozone UCITS ETF DR (C)",
-    "return3Year": 15.39,
+    "return3Year": 15.78,
     "totalAssets": null
   },
   "PSRU": {
@@ -2191,14 +2191,14 @@ const TICKER_DB = {
     "totalAssets": 14138968
   },
   "QDSIX": {
-    "beta3Year": 0.05,
+    "beta3Year": 0.12,
     "category": "Multistrategy",
     "description": "The fund pursues its investment objective by investing in a portfolio of mutual funds that are each managed by the Adviser (the 'affiliated funds'). Through its investments in the affiliated funds, it will have exposure across global markets, including developed and emerging markets, and across several asset classes, including equities, fixed-income, commodities and currencies. The affiliated funds take long and short positions in a wide range of securities, derivatives and other instruments.",
     "expenseRatio": 3.21,
     "family": "AQR Funds",
     "name": "AQR Diversifying Strategies I",
     "return3Year": null,
-    "totalAssets": 11014643712
+    "totalAssets": 11076761600
   },
   "QGMIX": {
     "beta3Year": -0.17,
@@ -2208,7 +2208,7 @@ const TICKER_DB = {
     "family": "AQR Funds",
     "name": "AQR Macro Opportunities I",
     "return3Year": null,
-    "totalAssets": 1411675776
+    "totalAssets": 1481794560
   },
   "QHFIX": {
     "beta3Year": null,
@@ -2218,27 +2218,27 @@ const TICKER_DB = {
     "family": "",
     "name": "AQR MS Fusion HV I",
     "return3Year": null,
-    "totalAssets": 80553816
+    "totalAssets": 82087120
   },
   "QLEIX": {
-    "beta3Year": 0.17,
+    "beta3Year": 0.22,
     "category": "Alternative",
     "description": "Under normal market conditions, the fund pursues its investment objective by investing at least 80% of its net assets (including borrowings for investment purposes) in equity instruments and equity related and/or derivative instruments. Equity related and/or derivative instruments are investments that provide exposure to the performance of equity instruments, including equity swaps (both single-name and index swaps), equity index futures and exchange-traded funds and similar pooled investment vehicles (collectively, 'Equity Derivative Instruments' and together with Equity Instruments, 'Instruments').",
     "expenseRatio": 5.78,
     "family": "AQR Funds",
     "name": "AQR Long-Short Equity I",
     "return3Year": null,
-    "totalAssets": 9132931072
+    "totalAssets": 8502009856
   },
   "QLENX": {
-    "beta3Year": 0.17,
+    "beta3Year": 0.22,
     "category": "Alternative",
     "description": "Under normal market conditions, the fund pursues its investment objective by investing at least 80% of its net assets (including borrowings for investment purposes) in equity instruments and equity related and/or derivative instruments. Equity related and/or derivative instruments are investments that provide exposure to the performance of equity instruments, including equity swaps (both single-name and index swaps), equity index futures and exchange-traded funds and similar pooled investment vehicles (collectively, 'Equity Derivative Instruments' and together with Equity Instruments, 'Instruments').",
     "expenseRatio": 6.06,
     "family": "AQR Funds",
     "name": "AQR Long-Short Equity N",
     "return3Year": null,
-    "totalAssets": 9132931072
+    "totalAssets": 8502009856
   },
   "QLFIX": {
     "beta3Year": null,
@@ -2248,27 +2248,27 @@ const TICKER_DB = {
     "family": "",
     "name": "AQR LSE Fusion I",
     "return3Year": null,
-    "totalAssets": 30748124
+    "totalAssets": 26229540
   },
   "QMHIX": {
-    "beta3Year": -0.9,
+    "beta3Year": -0.66,
     "category": "Systematic Trend",
     "description": "The adviser allocates the fund's assets among four major asset classes (commodities, currencies, fixed income and equities). It gains exposure to asset classes by investing in several hundred futures contracts, futures-related instruments, forwards, swaps and securities including, but not limited to, commodity futures, forwards and swaps; currencies, currency futures and forwards; equity index futures, equity swaps and volatility futures; bond futures and swaps; interest rate futures and swaps and credit default index swaps.",
     "expenseRatio": 4.41,
     "family": "AQR Funds",
     "name": "AQR Managed Futures Strategy HV I",
     "return3Year": null,
-    "totalAssets": 2201383168
+    "totalAssets": 2196176384
   },
   "QMHNX": {
-    "beta3Year": -0.9,
+    "beta3Year": -0.66,
     "category": "Systematic Trend",
     "description": "The adviser allocates the fund's assets among four major asset classes (commodities, currencies, fixed income and equities). It gains exposure to asset classes by investing in several hundred futures contracts, futures-related instruments, forwards, swaps and securities including, but not limited to, commodity futures, forwards and swaps; currencies, currency futures and forwards; equity index futures, equity swaps and volatility futures; bond futures and swaps; interest rate futures and swaps and credit default index swaps.",
     "expenseRatio": 4.67,
     "family": "AQR Funds",
     "name": "AQR Managed Futures Strategy HV N",
     "return3Year": null,
-    "totalAssets": 2201383168
+    "totalAssets": 2196176384
   },
   "QMJ": {
     "beta3Year": 0.0,
@@ -2281,24 +2281,24 @@ const TICKER_DB = {
     "totalAssets": 10081848
   },
   "QMNIX": {
-    "beta3Year": -0.36,
+    "beta3Year": -0.35,
     "category": "Alternative",
     "description": "The fund is designed to be market- or beta-neutral, which means that the fund seeks to achieve returns that are not closely correlated with the returns of the equity markets in which the fund invests. Under normal market conditions, it pursues its investment objective by investing at least 80% of its net assets (including borrowings for investment purposes) in equity instruments and equity related and/or derivative instruments.",
     "expenseRatio": 6.03,
     "family": "AQR Funds",
     "name": "AQR Equity Market Neutral I",
     "return3Year": null,
-    "totalAssets": 3535203328
+    "totalAssets": 3284691200
   },
   "QMOM": {
-    "beta3Year": 1.34,
+    "beta3Year": 1.33,
     "category": "Mid-Cap Growth",
     "description": "Under normal circumstances,the fund will invest at least 80% of its net assets (plus any borrowings for investment purposes) in U.S.- listed companies that meet the Sub-Adviser\u2019s definition of momentum (\u201cMomentum Companies \u201d). The Sub-Adviser employs a multi-step, quantitative, rules-based methodology to identify a portfolio of approximately 50 to 200 equity securities with the highest relative momentum.",
     "expenseRatio": 0.28,
     "family": "Alpha Architect",
     "name": "Alpha Architect U.S. Quantitative Momentum ETF",
-    "return3Year": 13.59,
-    "totalAssets": 418049824
+    "return3Year": 14.13,
+    "totalAssets": 387736064
   },
   "QNZIX": {
     "beta3Year": 0.42,
@@ -2308,47 +2308,47 @@ const TICKER_DB = {
     "family": "",
     "name": "AQR Trend Total Return Class I",
     "return3Year": null,
-    "totalAssets": 541775360
+    "totalAssets": 537611904
   },
   "QRPIX": {
-    "beta3Year": -0.15,
+    "beta3Year": 0.03,
     "category": "Multistrategy",
     "description": "The advisor pursues the fund's investment objective by aiming to provide exposure to five separate investment styles: value, momentum, carry, defensive and trend using both long and short positions within the following asset groups: stocks, equity indices, bonds, interest rates, currencies and commodities. The fund will achieve its exposure to any of the Asset Groups by using derivatives or holding those assets directly. It will also use derivatives for hedging purposes.",
     "expenseRatio": 5.05,
     "family": "AQR Funds",
     "name": "AQR Alternative Risk Premia I",
     "return3Year": null,
-    "totalAssets": 1191251072
+    "totalAssets": 1086878848
   },
   "QRPNX": {
-    "beta3Year": -0.15,
+    "beta3Year": 0.02,
     "category": "Multistrategy",
     "description": "The advisor pursues the fund's investment objective by aiming to provide exposure to five separate investment styles: value, momentum, carry, defensive and trend using both long and short positions within the following asset groups: stocks, equity indices, bonds, interest rates, currencies and commodities. The fund will achieve its exposure to any of the Asset Groups by using derivatives or holding those assets directly. It will also use derivatives for hedging purposes.",
     "expenseRatio": 5.31,
     "family": "AQR Funds",
     "name": "AQR Alternative Risk Premia N",
     "return3Year": null,
-    "totalAssets": 1191251072
+    "totalAssets": 1086878848
   },
   "QSPIX": {
-    "beta3Year": -0.58,
+    "beta3Year": -0.61,
     "category": "Multistrategy",
     "description": "The fund pursues its investment objective by aiming to provide exposure to four separate investment styles ('Styles'): value, momentum, carry and defensive, using both 'long' and 'short' positions within the following asset groups ('Asset Groups'): equities, bonds, interest rates, commodities and currencies. It will achieve its exposure to any of the Asset Groups by using derivatives or holding those assets directly.",
     "expenseRatio": 6.13,
     "family": "AQR Funds",
     "name": "AQR Style Premia Alternative I",
     "return3Year": null,
-    "totalAssets": 3626239488
+    "totalAssets": 3631976960
   },
   "QVAL": {
-    "beta3Year": 0.68,
+    "beta3Year": 0.69,
     "category": "Mid-Cap Value",
     "description": "The Sub-Adviser employs a multi-step, quantitative, rules-based methodology to identify a portfolio of approximately 50 to 200 undervalued U.S. equity securities with the potential for capital appreciation. A security is considered to be undervalued when it trades at a price below the price at which the Sub-Adviser believes it would trade if the market reflected all factors relating to the company\u2019s worth.",
     "expenseRatio": 0.28,
     "family": "Alpha Architect",
     "name": "Alpha Architect U.S. Quantitative Value ETF",
-    "return3Year": 20.57,
-    "totalAssets": 714842816
+    "return3Year": 19.87,
+    "totalAssets": 725204544
   },
   "RAUS": {
     "beta3Year": 0.0,
@@ -2358,7 +2358,7 @@ const TICKER_DB = {
     "family": "RAFI Indices LLC",
     "name": "RACWI US ETF",
     "return3Year": null,
-    "totalAssets": 76233168
+    "totalAssets": 76288328
   },
   "REAL": {
     "beta3Year": null,
@@ -2371,14 +2371,14 @@ const TICKER_DB = {
     "totalAssets": 80561728
   },
   "REMIX": {
-    "beta3Year": 0.36,
+    "beta3Year": 0.55,
     "category": "Alternative",
     "description": "The Adviser pursues these returns by allocating the fund\u2019s assets using an \u201cAll-Weather\u201d strategy. All Weather Strategy: The All-Weather strategy is an asset allocation methodology that diversifies across geographic regions, asset classes, and investment styles. The strategy holds long positions in equity ETFs such that exposures resemble those of a global market-cap weighted index of developed markets.",
     "expenseRatio": 1.51,
     "family": "Standpoint Asset Management",
     "name": "Standpoint Multi-Asset Investor",
     "return3Year": null,
-    "totalAssets": 928154624
+    "totalAssets": 880009088
   },
   "RERGX": {
     "beta3Year": 0.99,
@@ -2388,7 +2388,7 @@ const TICKER_DB = {
     "family": "American Investments",
     "name": "American Funds EUPAC R-6",
     "return3Year": null,
-    "totalAssets": 126129668096
+    "totalAssets": 120488083456
   },
   "RESP": {
     "beta3Year": 0.97,
@@ -2401,14 +2401,14 @@ const TICKER_DB = {
     "totalAssets": 66001364
   },
   "RPV": {
-    "beta3Year": 0.67,
+    "beta3Year": 0.61,
     "category": "Mid-Cap Value",
     "description": "The underlying index is composed of a subset of securities from the S&P 500\u00ae Index that exhibit strong value characteristics. Under normal circumstances, the fund will invest at least 80% of the value of its net assets, plus the amount of any borrowings for investment purposes, in the components of the underlying index and in derivatives and other investments that have economic characteristics similar to the components of the underlying index. The fund is non-diversified.",
     "expenseRatio": 0.35,
     "family": "Invesco",
     "name": "Invesco S&P 500 Pure Value ETF",
-    "return3Year": 19.07,
-    "totalAssets": 1775388288
+    "return3Year": 18.3,
+    "totalAssets": 1731418752
   },
   "RQP": {
     "beta3Year": 0.44,
@@ -2417,7 +2417,7 @@ const TICKER_DB = {
     "expenseRatio": 0.22,
     "family": "RBC Global Asset Management Inc.",
     "name": "RBC Target 2027 Canadian Corporate Bond Index ETF",
-    "return3Year": 5.02,
+    "return3Year": 4.85,
     "totalAssets": 854932800
   },
   "RQR": {
@@ -2427,7 +2427,7 @@ const TICKER_DB = {
     "expenseRatio": 0.22,
     "family": "RBC Global Asset Management Inc.",
     "name": "RBC Target 2029 Canadian Corporate Bond ETF",
-    "return3Year": 5.27,
+    "return3Year": 5.08,
     "totalAssets": 627279936
   },
   "RQS": {
@@ -2458,17 +2458,17 @@ const TICKER_DB = {
     "family": "Return stacked ETFs",
     "name": "Return Stacked Bonds & Merger Arbitrage ETF",
     "return3Year": null,
-    "totalAssets": 52713520
+    "totalAssets": 52387936
   },
   "RSBT": {
-    "beta3Year": 0.67,
+    "beta3Year": 0.97,
     "category": "Multi-Asset Overlay",
     "description": "The fund is an actively-managed exchange-traded fund (\u201cETF\u201d) that seeks to achieve its investment objective by investing in two complimentary investment strategies, a bond strategy and a managed futures strategy. The fund uses leverage to \u201cstack\u201d the total return of holdings in the fund\u2019s bond strategy together with the potential returns of the fund\u2019s managed futures strategy. Under normal circumstances, the fund will invest at least 80% of its net assets, plus borrowings for investment purposes, in (a) the bond strategy and (b) the managed futures strategy. The fund is non-diversified.",
     "expenseRatio": 1.01,
     "family": "Return stacked ETFs",
     "name": "Return Stacked Bonds & Managed Futures ETF",
-    "return3Year": 5.25,
-    "totalAssets": 162133888
+    "return3Year": 5.43,
+    "totalAssets": 164257072
   },
   "RSBY": {
     "beta3Year": 0.0,
@@ -2478,7 +2478,7 @@ const TICKER_DB = {
     "family": "Return stacked ETFs",
     "name": "Return Stacked Bonds & Futures Yield ETF",
     "return3Year": null,
-    "totalAssets": 47375528
+    "totalAssets": 41597756
   },
   "RSSB": {
     "beta3Year": 0.0,
@@ -2487,18 +2487,18 @@ const TICKER_DB = {
     "expenseRatio": 0.39,
     "family": "Return stacked ETFs",
     "name": "Return Stacked Global Stocks & Bonds ETF",
-    "return3Year": null,
-    "totalAssets": 497351296
+    "return3Year": 14.82,
+    "totalAssets": 484642176
   },
   "RSST": {
-    "beta3Year": 1.12,
+    "beta3Year": 1.39,
     "category": "Multi-Asset Overlay",
     "description": "The fund is an actively-managed exchange-traded fund (\u201cETF\u201d) that seeks to achieve its investment objective by investing in two complimentary investment strategies, a U.S. Equity strategy and a Managed Futures strategy. Under normal circumstances, the fund will invest at least 80% of its net assets, plus borrowings for investment purposes, in (a) the U.S. Equity strategy and (b) the Managed Futures strategy. The fund is non-diversified.",
     "expenseRatio": 0.99,
     "family": "Return stacked ETFs",
     "name": "Return Stacked U.S. Stocks & Managed Futures ETF",
-    "return3Year": 19.06,
-    "totalAssets": 572880256
+    "return3Year": 19.24,
+    "totalAssets": 538620672
   },
   "RSSX": {
     "beta3Year": 0.0,
@@ -2508,7 +2508,7 @@ const TICKER_DB = {
     "family": "Return stacked ETFs",
     "name": "Return Stacked U.S. Stocks & Gold/Bitcoin ETF",
     "return3Year": null,
-    "totalAssets": 100249088
+    "totalAssets": 85776808
   },
   "RSSY": {
     "beta3Year": 0.0,
@@ -2518,17 +2518,17 @@ const TICKER_DB = {
     "family": "Return stacked ETFs",
     "name": "Return Stacked U.S. Stocks & Fu",
     "return3Year": null,
-    "totalAssets": 103568000
+    "totalAssets": 101259720
   },
   "SCHP": {
-    "beta3Year": 0.74,
+    "beta3Year": 0.78,
     "category": "Inflation-Protected Bond",
     "description": "The fund will invest at least 90% of its net assets in securities included in the index. The index includes all publicly-issued U.S. Treasury Inflation-Protected Securities (TIPS) that have at least one year remaining to maturity, are rated investment grade and have $500 million or more of outstanding face value. The TIPS in the index must be denominated in U.S. dollars and must be fixed-rate and non-convertible.",
     "expenseRatio": 0.03,
     "family": "Schwab ETFs",
     "name": "Schwab U.S. TIPS ETF",
-    "return3Year": 3.61,
-    "totalAssets": 17500973056
+    "return3Year": 3.33,
+    "totalAssets": 18513139712
   },
   "SGOV": {
     "beta3Year": 0.0,
@@ -2537,18 +2537,18 @@ const TICKER_DB = {
     "expenseRatio": 0.09,
     "family": "iShares",
     "name": "iShares 0-3 Month Treasury Bond ETF",
-    "return3Year": 4.45,
-    "totalAssets": 116836941824
+    "return3Year": 4.46,
+    "totalAssets": 121451388928
   },
   "SMB": {
-    "beta3Year": 0.36,
+    "beta3Year": 0.38,
     "category": "Muni National Short",
     "description": "The fund normally invests at least 80% of its total assets in fixed income securities that comprise the index. The index is comprised of publicly traded municipal bonds that cover the U.S. dollar denominated short-term tax-exempt bond market.",
     "expenseRatio": 0.07,
     "family": "VanEck",
     "name": "VanEck Short Muni ETF",
-    "return3Year": 2.92,
-    "totalAssets": 394299168
+    "return3Year": 2.95,
+    "totalAssets": 402096416
   },
   "SPIA": {
     "beta3Year": 0.0,
@@ -2571,14 +2571,14 @@ const TICKER_DB = {
     "totalAssets": null
   },
   "SPUU": {
-    "beta3Year": 1.98,
+    "beta3Year": 1.99,
     "category": "Trading--Leveraged Equity",
     "description": "The fund, under normal circumstances, invests at least 80% of its net assets (plus borrowing for investment purposes) in financial instruments, such as swap agreements, securities of the index, and exchange-traded funds ('ETFs') that track the index, that, in combination, provide 2X daily leveraged exposure to the index, consistent with the fund's investment objective. The fund is non-diversified.",
     "expenseRatio": 0.6,
     "family": "Direxion Funds",
     "name": "Direxion Daily S&P 500 Bull 2X Shares",
-    "return3Year": 29.62,
-    "totalAssets": 288739776
+    "return3Year": 28.97,
+    "totalAssets": 238084384
   },
   "SPY": {
     "beta3Year": 0.97,
@@ -2587,48 +2587,48 @@ const TICKER_DB = {
     "expenseRatio": 0.0945,
     "family": "State Street Investment Management",
     "name": "State Street SPDR S&P 500 ETF Trust",
-    "return3Year": 18.53,
-    "totalAssets": 796865200128
+    "return3Year": 18.24,
+    "totalAssets": 783604776960
   },
   "SPYI": {
-    "beta3Year": 0.67,
+    "beta3Year": 0.71,
     "category": "Derivative Income",
     "description": "The fund is an actively-managed ETF that seeks to achieve its investment objective by investing in a portfolio of stocks that make up the S&P 500\u00ae Index and a call options strategy, which consists of a mix of written (sold) call options and long (bought) call options on the S&P 500\u00ae Index. Under certain circumstances, the call options strategy may include transactions with covered call options.",
     "expenseRatio": 0.68,
     "family": "Neos Funds",
     "name": "Neos S&P 500(R) High Income ETF",
-    "return3Year": 15.24,
-    "totalAssets": 12465787904
+    "return3Year": 15.17,
+    "totalAssets": 12608607232
   },
   "SSGLX": {
-    "beta3Year": 0.96,
+    "beta3Year": 0.95,
     "category": "Foreign Large Blend",
     "description": "Under normal circumstances, the fund generally invests substantially all, but at least 80%, of its net assets (plus borrowings, if any) in securities comprising the index or in American Depositary Receipts ('ADRs') or Global Depositary Receipts ('GDRs') providing exposure to securities comprising the index.",
     "expenseRatio": 0.065,
     "family": "State Street Global Advisors",
     "name": "State Street Glb All Cap Eq ex-US Idx K",
     "return3Year": null,
-    "totalAssets": 4401699328
+    "totalAssets": 4269572608
   },
   "SUB": {
-    "beta3Year": 0.3,
+    "beta3Year": 0.31,
     "category": "Muni National Short",
     "description": "The fund will invest at least 80% of its assets in the component securities of the underlying index, and the fund will invest at least 90% of its assets in fixed income securities of the types included in the underlying index that the advisor believes will help the fund track the underlying index. The underlying index includes municipal bonds, the interest of which is exempt from Federal income taxes and not subject to alternative minimum tax.",
     "expenseRatio": 0.07,
     "family": "iShares",
     "name": "iShares Short-Term National Muni Bond ETF",
-    "return3Year": 2.6,
-    "totalAssets": 13292054528
+    "return3Year": 2.62,
+    "totalAssets": 13178124288
   },
   "SVIX": {
-    "beta3Year": 3.11,
+    "beta3Year": 3.07,
     "category": "Trading--Inverse Equity",
     "description": "The index measures the daily inverse performance of a portfolio of first and second month VIX futures contracts. This theoretical portfolio is rolled each day to maintain a consistent time to maturity of the futures contracts. The index is calculated daily at 4:00 p.m. (Eastern time) and at a value calculated from the average price for the futures contracts between 3:45 p.m. (Eastern time) and 4:00 p.m. (Eastern time).",
     "expenseRatio": 3.93,
     "family": "VS TRUST",
     "name": "-1x Short VIX Futures ETF",
-    "return3Year": -18.34,
-    "totalAssets": 128604784
+    "return3Year": -17.64,
+    "totalAssets": 543808832
   },
   "SWRD": {
     "beta3Year": null,
@@ -2661,24 +2661,24 @@ const TICKER_DB = {
     "totalAssets": null
   },
   "SYLD": {
-    "beta3Year": 0.73,
+    "beta3Year": 0.74,
     "category": "Mid-Cap Value",
     "description": "The fund is actively managed and seeks to achieve its investment objective by investing, under normal market conditions, at least 80% of its total assets in equity securities, including common stock, issued by U.S.-based publicly listed companies that provide high 'shareholder yield.' Its investment adviser, Cambria Investment Management, L.P. ('Cambria' or the 'Adviser'), defines 'shareholder yield' as the totality of returns realized by an investor from a company\u2019s cash payments for dividends, buybacks and debt paydowns.",
     "expenseRatio": 0.59,
     "family": "Cambria",
     "name": "Cambria Shareholder Yield ETF",
-    "return3Year": 12.69,
-    "totalAssets": 1030489728
+    "return3Year": 11.88,
+    "totalAssets": 1030742400
   },
   "TAIL": {
-    "beta3Year": -0.33,
+    "beta3Year": -0.36,
     "category": "Trading--Inverse Equity",
     "description": "The fund is actively managed and seeks to achieve its investment objective by investing in cash and U.S. government bonds, and utilizing a put option strategy to manage the risk of a significant negative movement in the value of domestic equities. The adviser intends to spend approximately one percent of the fund's total assets per month to purchase put options.",
     "expenseRatio": 0.6,
     "family": "Cambria",
     "name": "Cambria Tail Risk ETF",
-    "return3Year": -3.86,
-    "totalAssets": 157208992
+    "return3Year": -4.25,
+    "totalAssets": 169571440
   },
   "TAT": {
     "beta3Year": 0.48,
@@ -2687,7 +2687,7 @@ const TICKER_DB = {
     "expenseRatio": 0.15,
     "family": "VanEck Asset Management B.V.",
     "name": "VanEck iBoxx EUR Sovereign Capped AAA-AA 1-5 UCITS ETF",
-    "return3Year": 1.72,
+    "return3Year": 1.64,
     "totalAssets": 51979308
   },
   "TCIEX": {
@@ -2698,27 +2698,27 @@ const TICKER_DB = {
     "family": "TIAA Investments",
     "name": "Nuveen International Eq Idx R6",
     "return3Year": null,
-    "totalAssets": 38216904704
+    "totalAssets": 37373853696
   },
   "TDTF": {
-    "beta3Year": 0.68,
+    "beta3Year": 0.73,
     "category": "Inflation-Protected Bond",
     "description": "The underlying index reflects the performance of a selection of inflation protected public obligations of the U.S. treasury, commonly known as 'TIPS,' with a targeted average modified adjusted duration, as defined by the S&P Dow Jones Indices LLC as the index provider, of approximately five years. Under normal circumstances, the fund will invest at least 80% of its total assets (exclusive of collateral held from securities lending) in the securities of the underlying index.",
     "expenseRatio": 0.18,
     "family": "Northern Trust",
     "name": "Northern Trust iBoxx 5-Year Target Duration TIPS ETF",
-    "return3Year": 4.09,
-    "totalAssets": 1155740032
+    "return3Year": 3.81,
+    "totalAssets": 1164813568
   },
   "TEQLX": {
-    "beta3Year": 1.07,
+    "beta3Year": 1.09,
     "category": "Diversified Emerging Mkts",
     "description": "Under normal circumstances, the fund invests at least 80% of its assets in equity securities that comprise its benchmark index, the MSCI Emerging Markets\u00ae Index ('MSCI EM Index'), or in instruments with economic characteristics similar to all or a portion of the MSCI EM Index. It buys most, but not necessarily all, of the stocks in its benchmark index, and the advisor will attempt to closely match the overall investment attributes of the fund's benchmark index.",
     "expenseRatio": 0.15,
     "family": "TIAA Investments",
     "name": "Nuveen Emerging Markets Eq Idx R6",
     "return3Year": null,
-    "totalAssets": 10476980224
+    "totalAssets": 10576024576
   },
   "TEST": {
     "beta3Year": 0.0,
@@ -2728,7 +2728,7 @@ const TICKER_DB = {
     "family": "YieldMax ETFs",
     "name": "YieldMax TSLA Performance & Distribution Target 25 ETF",
     "return3Year": null,
-    "totalAssets": 1968475
+    "totalAssets": 4042215
   },
   "TIPS": {
     "beta3Year": null,
@@ -2751,14 +2751,14 @@ const TICKER_DB = {
     "totalAssets": 6753533
   },
   "TMF": {
-    "beta3Year": 6.95,
+    "beta3Year": 6.84,
     "category": "Trading--Leveraged Debt",
     "description": "The fund, under normal circumstances, invests at least 80% of its net assets in financial instruments, such as swap agreements, securities of the index, and ETFs that track the index, that, in combination, provide 3X daily leveraged exposure to the index, consistent with the fund's investment objective. The index is a market value weighted index that includes publicly issued U.S. Treasury securities that have a remaining maturity of greater than 20 years. The fund is non-diversified.",
     "expenseRatio": 0.9,
     "family": "Direxion Funds",
     "name": "Direxion Daily 20+ Year Treasury Bull 3X Shares",
-    "return3Year": -13.91,
-    "totalAssets": 1968739072
+    "return3Year": -15.95,
+    "totalAssets": 1813326976
   },
   "TOPIX": {
     "beta3Year": 1.23,
@@ -2771,14 +2771,14 @@ const TICKER_DB = {
     "totalAssets": 9464496
   },
   "TQQQ": {
-    "beta3Year": 4.0,
+    "beta3Year": 4.08,
     "category": "Trading--Leveraged Equity",
     "description": "The fund invests in financial instruments that ProShare Advisors believes, in combination, should produce daily returns consistent with the Daily Target. The index is designed to measure the performance of 100 of the largest Nasdaq-listed non-financial companies. Under normal circumstances, the fund will obtain leveraged exposure to at least 80% of its total assets in components of the index or in instruments with similar economic characteristics. The fund is non-diversified.",
     "expenseRatio": 0.78,
     "family": "ProShares",
     "name": "ProShares UltraPro QQQ",
-    "return3Year": 33.37,
-    "totalAssets": 32062332928
+    "return3Year": 33.41,
+    "totalAssets": 30842462208
   },
   "UEQC": {
     "beta3Year": null,
@@ -2797,18 +2797,18 @@ const TICKER_DB = {
     "expenseRatio": 0.34,
     "family": "UBS Asset Management (Europe) S.A.",
     "name": "UBS CMCI Commodity Carry SF UCITS ETF hEUR acc",
-    "return3Year": -2.82,
+    "return3Year": -3.31,
     "totalAssets": null
   },
   "UGL": {
-    "beta3Year": 0.64,
+    "beta3Year": 0.82,
     "category": "Trading--Leveraged Commodities",
     "description": "The fund seeks to meet its investment objective by investing, under normal market conditions, in any one of, or combinations of, Financial Instruments (including swap agreements, futures contracts, forward contracts and option contracts) based on the benchmark. The types and mix of Financial Instruments in which the fund invests may vary daily at the discretion of the Sponsor. It will not invest directly in any commodity.",
     "expenseRatio": 1.19,
     "family": "ProShares",
     "name": "ProShares Ultra Gold",
-    "return3Year": 29.26,
-    "totalAssets": 619785216
+    "return3Year": 33.46,
+    "totalAssets": 545206464
   },
   "UIQN": {
     "beta3Year": null,
@@ -2837,28 +2837,28 @@ const TICKER_DB = {
     "expenseRatio": 0.88,
     "family": "ProShares",
     "name": "ProShares UltraPro S&P500",
-    "return3Year": 38.06,
-    "totalAssets": 5194822656
+    "return3Year": 37.11,
+    "totalAssets": 4780114432
   },
   "URTH": {
-    "beta3Year": 0.96,
+    "beta3Year": 0.95,
     "category": "Global Large-Stock Blend",
     "description": "The fund generally will invest at least 80% of its assets in the component securities of the underlying index and in investments that have economic characteristics that are substantially identical to the component securities of the underlying index. The index is designed to measure the performance of equity securities in the large and mid-capitalization segments of developed market countries.",
     "expenseRatio": 0.24,
     "family": "iShares",
     "name": "iShares MSCI World ETF",
-    "return3Year": 17.54,
-    "totalAssets": 9019294720
+    "return3Year": 17.46,
+    "totalAssets": 9957253120
   },
   "USD": {
-    "beta3Year": 4.28,
+    "beta3Year": 4.69,
     "category": "Trading--Leveraged Equity",
     "description": "The fund invests in financial instruments that ProShare Advisors believes, in combination, should produce daily returns consistent with the Daily Target. The index is designed to measure the stock performance of U.S. companies in the semiconductors sub-sector. Under normal circumstances, the fund will obtain leveraged exposure to at least 80% of its total assets in components of the index or in instruments with similar economic characteristics. The fund is non-diversified.",
     "expenseRatio": 0.94,
     "family": "ProShares",
     "name": "ProShares Ultra Semiconductors",
-    "return3Year": 58.41,
-    "totalAssets": 2193423616
+    "return3Year": 55.85,
+    "totalAssets": 1447838720
   },
   "VAB": {
     "beta3Year": 1.0,
@@ -2867,7 +2867,7 @@ const TICKER_DB = {
     "expenseRatio": 0.09,
     "family": "Vanguard Investments Canada Inc",
     "name": "Vanguard Canadian Aggregate Bond Index ETF",
-    "return3Year": 3.7,
+    "return3Year": 3.31,
     "totalAssets": 7772672000
   },
   "VAGE": {
@@ -2877,7 +2877,7 @@ const TICKER_DB = {
     "expenseRatio": null,
     "family": "Vanguard Group (Ireland) Limited",
     "name": "Vanguard Global Aggregate Bond UCITS ETF EUR Hedged Income",
-    "return3Year": 1.81,
+    "return3Year": 1.68,
     "totalAssets": null
   },
   "VBIL": {
@@ -2888,7 +2888,7 @@ const TICKER_DB = {
     "family": "Vanguard",
     "name": "Vanguard 0-3 Month Treasury Bill ETF",
     "return3Year": null,
-    "totalAssets": 14292123648
+    "totalAssets": 15388612608
   },
   "VBMPX": {
     "beta3Year": 0.98,
@@ -2898,7 +2898,7 @@ const TICKER_DB = {
     "family": "Vanguard Asset Management",
     "name": "Vanguard Total Bond Market Idx InstlPls",
     "return3Year": null,
-    "totalAssets": 400606691328
+    "totalAssets": 400477356032
   },
   "VCN": {
     "beta3Year": 0.99,
@@ -2907,7 +2907,7 @@ const TICKER_DB = {
     "expenseRatio": 0.06,
     "family": "Vanguard Investments Canada Inc",
     "name": "Vanguard FTSE Canada All Cap Index ETF",
-    "return3Year": 22.93,
+    "return3Year": 23.26,
     "totalAssets": 18028640256
   },
   "VDET": {
@@ -2928,7 +2928,7 @@ const TICKER_DB = {
     "family": "Vanguard Asset Management",
     "name": "Vanguard Developed Markets Index Ins Pls",
     "return3Year": null,
-    "totalAssets": 309073379328
+    "totalAssets": 303775088640
   },
   "VEA": {
     "beta3Year": 0.98,
@@ -2937,18 +2937,18 @@ const TICKER_DB = {
     "expenseRatio": 0.03,
     "family": "Vanguard",
     "name": "Vanguard FTSE Developed Markets Index Fund ETF Shares",
-    "return3Year": 16.83,
-    "totalAssets": 309073379328
+    "return3Year": 17.3,
+    "totalAssets": 301839187968
   },
   "VEMIX": {
-    "beta3Year": 0.78,
+    "beta3Year": 0.77,
     "category": "Diversified Emerging Mkts",
     "description": "The index measures the investment return of stocks issued by companies located in emerging market countries. The fund employs an indexing investment approach designed to track the performance of the FTSE Emerging Markets All Cap China A Inclusion Index. It invests by sampling the index, meaning that it holds a broadly diversified collection of securities that, in the aggregate, approximates the index in terms of key characteristics.",
     "expenseRatio": 0.06,
     "family": "Vanguard Asset Management",
     "name": "Vanguard Emerging Mkts Stock Idx Instl",
     "return3Year": null,
-    "totalAssets": 153782910976
+    "totalAssets": 153572081664
   },
   "VEQT": {
     "beta3Year": 0.89,
@@ -2957,7 +2957,7 @@ const TICKER_DB = {
     "expenseRatio": 0.22,
     "family": "Vanguard Investments Canada Inc",
     "name": "Vanguard All-Equity ETF Portfolio",
-    "return3Year": 20.16,
+    "return3Year": 20.1,
     "totalAssets": 17636964352
   },
   "VERE": {
@@ -2967,31 +2967,31 @@ const TICKER_DB = {
     "expenseRatio": null,
     "family": "Vanguard Group (Ireland) Limited",
     "name": "Vanguard FTSE Developed Europe ex UK UCITS ETF Accuimulation",
-    "return3Year": 14.19,
+    "return3Year": 14.54,
     "totalAssets": 5353231872
   },
   "VFMF": {
-    "beta3Year": 0.87,
+    "beta3Year": 0.9,
     "category": "Mid-Cap Value",
     "description": "The fund invests primarily in U.S. common stocks with the potential to generate higher returns relative to the broad U.S. equity market by investing in stocks with relatively strong recent performance, strong fundamentals, and low prices relative to fundamentals as determined by the advisor. Under normal circumstances, at least 80% of its assets will be invested in securities issued by U.S. companies.",
     "expenseRatio": 0.18,
     "family": "Vanguard",
     "name": "Vanguard U.S. Multifactor ETF Shares",
-    "return3Year": 21.32,
-    "totalAssets": 1135501056
+    "return3Year": 20.77,
+    "totalAssets": 1196688640
   },
   "VFMO": {
-    "beta3Year": 1.36,
+    "beta3Year": 1.38,
     "category": "Mid-Cap Blend",
     "description": "The fund invests primarily in U.S. common stocks with the potential to generate higher returns relative to the broad U.S. equity market by investing in stocks with strong recent performance as determined by the advisor. The portfolio will include a diverse mix of companies representing many different market sectors and industry groups. Under normal circumstances, at least 80% of the fund's assets will be invested in securities issued by U.S. companies.",
     "expenseRatio": 0.13,
     "family": "Vanguard",
     "name": "Vanguard U.S. Momentum Factor ETF ETF Shares",
-    "return3Year": 20.79,
-    "totalAssets": 1868142720
+    "return3Year": 21.08,
+    "totalAssets": 1766744960
   },
   "VFORX": {
-    "beta3Year": 1.06,
+    "beta3Year": 1.07,
     "category": "Target-Date 2040",
     "description": "The fund invests in a mix of Vanguard mutual funds according to an asset allocation strategy designed for investors planning to retire and leave the workforce in or within a few years of 2040 (the target year). The fund's asset allocation will become more conservative over time, meaning that the percentage of assets allocated to stocks will decrease while the percentage of assets allocated to bonds and other fixed income investments will increase.",
     "expenseRatio": 0.08,
@@ -3011,14 +3011,14 @@ const TICKER_DB = {
     "totalAssets": null
   },
   "VGIT": {
-    "beta3Year": 0.81,
+    "beta3Year": 0.85,
     "category": "Intermediate Government",
     "description": "Under normal circumstances, the fund invests at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in the bonds that make up the Bloomberg U.S. Treasury 3-10 Year Index. The fund invests by sampling the Target Index, meaning that it holds a range of securities that, in the aggregate, approximates the full Target Index in terms of key risk factors and other characteristics.",
     "expenseRatio": 0.03,
     "family": "Vanguard",
     "name": "Vanguard Intermediate-Term Treasury Index Fund ETF Shares",
-    "return3Year": 3.53,
-    "totalAssets": 49345646592
+    "return3Year": 3.3,
+    "totalAssets": 50877566976
   },
   "VGLT": {
     "beta3Year": 2.16,
@@ -3027,8 +3027,8 @@ const TICKER_DB = {
     "expenseRatio": 0.03,
     "family": "Vanguard",
     "name": "Vanguard Long-Term Treasury Index Fund ETF Shares",
-    "return3Year": 1.37,
-    "totalAssets": 16399834112
+    "return3Year": 0.69,
+    "totalAssets": 16499388416
   },
   "VGRO": {
     "beta3Year": 0.0,
@@ -3038,27 +3038,27 @@ const TICKER_DB = {
     "family": "Virtus",
     "name": "Virtus Silvant Growth Opportunities ETF",
     "return3Year": null,
-    "totalAssets": 3588570
+    "totalAssets": 3413300
   },
   "VGSH": {
-    "beta3Year": 0.25,
+    "beta3Year": 0.27,
     "category": "Short Government",
     "description": "The fund employs an indexing investment approach designed to track the performance of the Bloomberg U.S. Treasury 1-3 Year Index. This index includes fixed income securities issued by the U.S. Treasury (not including inflation-protected securities, floating rate securities and certain other security types), all with maturities between 1 and 3 years. At least 80% of the fund's assets will be invested in bonds included in the index.",
     "expenseRatio": 0.03,
     "family": "Vanguard",
     "name": "Vanguard Short-Term Treasury Index Fund ETF Shares",
-    "return3Year": 3.92,
-    "totalAssets": 41377878016
+    "return3Year": 3.85,
+    "totalAssets": 41234997248
   },
   "VGSNX": {
-    "beta3Year": 0.92,
+    "beta3Year": 0.78,
     "category": "Real Estate",
     "description": "The fund invests at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in the stocks that make up the Target Index. The advisor attempts to track the index by investing all, or substantially all, of its assets-either directly or indirectly through a wholly owned subsidiary. The fund is non-diversified.",
     "expenseRatio": 0.11,
     "family": "Vanguard Asset Management",
     "name": "Vanguard Real Estate Index Institutional",
     "return3Year": null,
-    "totalAssets": 69458698240
+    "totalAssets": 70203211776
   },
   "VGVF": {
     "beta3Year": null,
@@ -3101,7 +3101,7 @@ const TICKER_DB = {
     "totalAssets": null
   },
   "VMATX": {
-    "beta3Year": 1.1,
+    "beta3Year": 1.07,
     "category": "Muni Massachusetts",
     "description": "As a matter of fundamental policy, under normal circumstances, the fund invests at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in securities whose income is exempt from federal and Massachusetts state taxes. It is non-diversified.",
     "expenseRatio": 0.09,
@@ -3127,7 +3127,7 @@ const TICKER_DB = {
     "expenseRatio": 0.38,
     "family": "Vanguard Investments Canada Inc",
     "name": "Vanguard Global Momentum Factor ETF CAD",
-    "return3Year": 22.25,
+    "return3Year": 22.61,
     "totalAssets": 476698048
   },
   "VMOT": {
@@ -3141,34 +3141,34 @@ const TICKER_DB = {
     "totalAssets": 18661356
   },
   "VNQ": {
-    "beta3Year": 0.92,
+    "beta3Year": 0.78,
     "category": "Real Estate",
     "description": "The fund invests at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in the stocks that make up the Target Index. The advisor attempts to track the index by investing all, or substantially all, of its assets-either directly or indirectly through a wholly owned subsidiary. The fund is non-diversified.",
     "expenseRatio": 0.13,
     "family": "Vanguard",
     "name": "Vanguard Real Estate Index Fund ETF Shares",
-    "return3Year": 9.42,
-    "totalAssets": 69458698240
+    "return3Year": 8.84,
+    "totalAssets": 70354272256
   },
   "VNQI": {
-    "beta3Year": 0.92,
+    "beta3Year": 0.83,
     "category": "Global Real Estate",
     "description": "The fund employs an indexing investment approach designed to track the performance of the index, a float-adjusted, market-capitalization-weighted index that measures the equity market performance of international real estate stocks in both developed and emerging markets. The index is composed of stocks of publicly traded equity real estate investment trusts (known as REITs) and certain real estate management and development companies (REMDs).",
     "expenseRatio": 0.12,
     "family": "Vanguard",
     "name": "Vanguard Global ex-U.S. Real Estate Index Fund ETF Shares",
-    "return3Year": 6.27,
-    "totalAssets": 3525859840
+    "return3Year": 6.06,
+    "totalAssets": 3544004096
   },
   "VOE": {
-    "beta3Year": 0.68,
+    "beta3Year": 0.64,
     "category": "Mid-Cap Value",
     "description": "The fund employs an indexing investment approach designed to track the performance of the CRSP U.S. Mid Cap Value Index, a broadly diversified index of value stocks of mid-size U.S. companies. The advisor attempts to replicate the target index by investing all, or substantially all, of its assets in the stocks that make up the index, holding each stock in approximately the same proportion as its weighting in the index.",
     "expenseRatio": 0.05,
     "family": "Vanguard",
     "name": "Vanguard Morningstar Mid-Cap Value ETF",
-    "return3Year": 17.53,
-    "totalAssets": 39718293504
+    "return3Year": 17.28,
+    "totalAssets": 39054348288
   },
   "VONE": {
     "beta3Year": 0.98,
@@ -3177,8 +3177,8 @@ const TICKER_DB = {
     "expenseRatio": 0.06,
     "family": "Vanguard",
     "name": "Vanguard Russell 1000 Index Fund ETF Shares",
-    "return3Year": 18.31,
-    "totalAssets": 12618123264
+    "return3Year": 18.08,
+    "totalAssets": 12659737600
   },
   "VOO": {
     "beta3Year": 0.97,
@@ -3187,8 +3187,8 @@ const TICKER_DB = {
     "expenseRatio": 0.03,
     "family": "Vanguard",
     "name": "Vanguard S&P 500 ETF",
-    "return3Year": 18.56,
-    "totalAssets": 1735726989312
+    "return3Year": 18.33,
+    "totalAssets": 1724896116736
   },
   "VSMPX": {
     "beta3Year": 1.0,
@@ -3198,7 +3198,7 @@ const TICKER_DB = {
     "family": "Vanguard Asset Management",
     "name": "Vanguard MStar Total Stk Mkt Idx Inst Pl",
     "return3Year": null,
-    "totalAssets": 1818139557888
+    "totalAssets": 1806244511744
   },
   "VT": {
     "beta3Year": 0.98,
@@ -3207,8 +3207,8 @@ const TICKER_DB = {
     "expenseRatio": 0.06,
     "family": "Vanguard",
     "name": "Vanguard Total World Stock Index Fund ETF Shares",
-    "return3Year": 17.4,
-    "totalAssets": 101676023808
+    "return3Year": 17.29,
+    "totalAssets": 100843872256
   },
   "VTI": {
     "beta3Year": 1.0,
@@ -3217,18 +3217,18 @@ const TICKER_DB = {
     "expenseRatio": 0.03,
     "family": "Vanguard",
     "name": "Vanguard Morningstar Total Stock Market ETF",
-    "return3Year": 18.36,
-    "totalAssets": 1818139557888
+    "return3Year": 18.04,
+    "totalAssets": 1772868993024
   },
   "VTIP": {
-    "beta3Year": 0.24,
+    "beta3Year": 0.27,
     "category": "Short-Term Inflation-Protected Bond",
     "description": "The index is a market-capitalization-weighted index that includes all inflation-protected public obligations issued by the U.S. Treasury with remaining maturities of less than 5 years.",
     "expenseRatio": 0.03,
     "family": "Vanguard",
     "name": "Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Shares",
-    "return3Year": 4.56,
-    "totalAssets": 74652303360
+    "return3Year": 4.44,
+    "totalAssets": 74947321856
   },
   "VTV": {
     "beta3Year": 0.65,
@@ -3237,18 +3237,18 @@ const TICKER_DB = {
     "expenseRatio": 0.03,
     "family": "Vanguard",
     "name": "Vanguard Morningstar Value ETF",
-    "return3Year": 18.57,
-    "totalAssets": 266947133440
+    "return3Year": 18.59,
+    "totalAssets": 261759991808
   },
   "VUG": {
-    "beta3Year": 1.24,
+    "beta3Year": 1.23,
     "category": "Large Growth",
     "description": "The fund manager employs an indexing investment approach designed to track the performance of the target index, a broadly diversified index made up of the growth stocks of large U.S. companies, as determined by the index provider. Under normal circumstances, it invests at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in the stocks that make up the target index.",
     "expenseRatio": 0.03,
     "family": "Vanguard",
     "name": "Vanguard Morningstar Growth ETF",
-    "return3Year": 18.63,
-    "totalAssets": 370541953024
+    "return3Year": 18.18,
+    "totalAssets": 358819233792
   },
   "VUN": {
     "beta3Year": 1.02,
@@ -3257,7 +3257,7 @@ const TICKER_DB = {
     "expenseRatio": 0.17,
     "family": "Vanguard Investments Canada Inc",
     "name": "Vanguard Morningstar U.S. Total Market Index ETF",
-    "return3Year": 20.1,
+    "return3Year": 19.62,
     "totalAssets": 20070359040
   },
   "VVL": {
@@ -3267,7 +3267,7 @@ const TICKER_DB = {
     "expenseRatio": 0.38,
     "family": "Vanguard Investments Canada Inc",
     "name": "Vanguard Global Value Factor ETF CAD",
-    "return3Year": 22.36,
+    "return3Year": 21.46,
     "totalAssets": 911650432
   },
   "VWCE": {
@@ -3291,14 +3291,14 @@ const TICKER_DB = {
     "totalAssets": 8076131840
   },
   "VWO": {
-    "beta3Year": 0.78,
+    "beta3Year": 0.77,
     "category": "Diversified Emerging Mkts",
     "description": "The index measures the investment return of stocks issued by companies located in emerging market countries. The fund employs an indexing investment approach designed to track the performance of the FTSE Emerging Markets All Cap China A Inclusion Index. It invests by sampling the index, meaning that it holds a broadly diversified collection of securities that, in the aggregate, approximates the index in terms of key characteristics.",
     "expenseRatio": 0.06,
     "family": "Vanguard",
     "name": "Vanguard FTSE Emerging Markets Index Fund ETF Shares",
-    "return3Year": 13.8,
-    "totalAssets": 153782910976
+    "return3Year": 13.42,
+    "totalAssets": 153363365888
   },
   "VWRA": {
     "beta3Year": null,
@@ -3327,28 +3327,28 @@ const TICKER_DB = {
     "expenseRatio": 0.22,
     "family": "Vanguard Investments Canada Inc",
     "name": "Vanguard FTSE Global All Cap ex Canada Index ETF",
-    "return3Year": 19.05,
+    "return3Year": 18.74,
     "totalAssets": 3530028032
   },
   "VXF": {
-    "beta3Year": 1.24,
+    "beta3Year": 1.22,
     "category": "Mid-Cap Blend",
     "description": "The fund employs an indexing investment approach designed to track the performance of S&P Completion Index, a broadly diversified index of stocks of small and mid-size U.S. companies. It invests by sampling the index, meaning that it holds a broadly diversified collection of securities that, in the aggregate, approximates the full index in terms of key characteristics. These characteristics include industry weightings and market capitalization, as well as certain financial measures, such as price/earnings ratio and dividend yield.",
     "expenseRatio": 0.05,
     "family": "Vanguard",
     "name": "Vanguard Extended Market Index Fund ETF Shares",
-    "return3Year": 16.31,
-    "totalAssets": 90707009536
+    "return3Year": 15.67,
+    "totalAssets": 89627320320
   },
   "VXUS": {
-    "beta3Year": 0.93,
+    "beta3Year": 0.92,
     "category": "Foreign Large Blend",
     "description": "The manager employs an indexing investment approach designed to track the performance of the FTSE Global All Cap ex US Index, a float-adjusted market-capitalization-weighted index designed to measure equity market performance of companies located in developed and emerging markets, excluding the United States. The fund invests all, or substantially all, of its assets in the common stocks included in its target index.",
     "expenseRatio": 0.05,
     "family": "Vanguard",
     "name": "Vanguard Total International Stock Index Fund ETF Shares",
-    "return3Year": 16.05,
-    "totalAssets": 630010281984
+    "return3Year": 16.26,
+    "totalAssets": 616169996288
   },
   "WEBN": {
     "beta3Year": null,
@@ -3397,7 +3397,7 @@ const TICKER_DB = {
     "expenseRatio": 0.35,
     "family": "BlackRock Asset Management Ireland - ETF",
     "name": "iShares MSCI World Small Cap UCITS ETF USD (Acc)",
-    "return3Year": 16.08,
+    "return3Year": 15.97,
     "totalAssets": 8956617728
   },
   "WTED": {
@@ -3437,7 +3437,7 @@ const TICKER_DB = {
     "expenseRatio": 0.39,
     "family": "DWS Investment S.A. (ETF)",
     "name": "Xtrackers Bloomberg Commodity ex-Agriculture & Livestock Swap UCITS ETF 1C EUR Hedged",
-    "return3Year": 11.0,
+    "return3Year": 10.95,
     "totalAssets": null
   },
   "XDEB": {
@@ -3467,7 +3467,7 @@ const TICKER_DB = {
     "expenseRatio": 0.25,
     "family": "DWS Investment S.A. (ETF)",
     "name": "Xtrackers MSCI World Quality UCITS ETF 1C",
-    "return3Year": 15.64,
+    "return3Year": 15.76,
     "totalAssets": 3007703040
   },
   "XDEV": {
@@ -3477,7 +3477,7 @@ const TICKER_DB = {
     "expenseRatio": 0.25,
     "family": "DWS Investment S.A. (ETF)",
     "name": "Xtrackers MSCI World Value UCITS ETF 1C",
-    "return3Year": 24.99,
+    "return3Year": 25.46,
     "totalAssets": 4307009536
   },
   "XEC": {
@@ -3487,7 +3487,7 @@ const TICKER_DB = {
     "expenseRatio": 0.28,
     "family": "BlackRock Asset Management Canada Ltd",
     "name": "iShares Core MSCI Emerging Markets IMI Index ETF",
-    "return3Year": 17.72,
+    "return3Year": 18.53,
     "totalAssets": null
   },
   "XEF": {
@@ -3497,7 +3497,7 @@ const TICKER_DB = {
     "expenseRatio": 0.23,
     "family": "BlackRock Asset Management Canada Ltd",
     "name": "iShares Core MSCI EAFE IMI Index ETF",
-    "return3Year": 16.85,
+    "return3Year": 17.23,
     "totalAssets": 24192679936
   },
   "XEON": {
@@ -3517,7 +3517,7 @@ const TICKER_DB = {
     "expenseRatio": 0.2,
     "family": "BlackRock Asset Management Canada Ltd",
     "name": "iShares Core Equity ETF Portfolio",
-    "return3Year": 20.02,
+    "return3Year": 20.03,
     "totalAssets": 23418476544
   },
   "XGDU": {
@@ -3537,7 +3537,7 @@ const TICKER_DB = {
     "expenseRatio": 0.06,
     "family": "BlackRock Asset Management Canada Ltd",
     "name": "iShares Core S&P/TSX Capped Composite Index ETF",
-    "return3Year": 23.42,
+    "return3Year": 23.37,
     "totalAssets": 36402282496
   },
   "XIU": {
@@ -3547,7 +3547,7 @@ const TICKER_DB = {
     "expenseRatio": 0.18,
     "family": "BlackRock Asset Management Canada Ltd",
     "name": "iShares S&P/TSX 60 Index ETF",
-    "return3Year": 22.97,
+    "return3Year": 22.73,
     "totalAssets": 23204638720
   },
   "XNAS": {
@@ -3567,7 +3567,7 @@ const TICKER_DB = {
     "expenseRatio": 0.07,
     "family": "BlackRock Asset Management Canada Ltd",
     "name": "iShares Core S&P U.S. Total Market Index ETF",
-    "return3Year": 20.08,
+    "return3Year": 19.58,
     "totalAssets": null
   },
   "ZAG": {
@@ -3577,7 +3577,7 @@ const TICKER_DB = {
     "expenseRatio": 0.09,
     "family": "BMO Asset Management Inc",
     "name": "BMO Aggregate Bond Index ETF",
-    "return3Year": 4.0,
+    "return3Year": 3.43,
     "totalAssets": 13241412608
   },
   "ZCN": {
@@ -3587,7 +3587,7 @@ const TICKER_DB = {
     "expenseRatio": 0.06,
     "family": "BMO Asset Management Inc",
     "name": "BMO S&P/TSX Capped Composite Index ETF",
-    "return3Year": 23.42,
+    "return3Year": 23.35,
     "totalAssets": 18643988480
   },
   "ZCS": {
@@ -3597,7 +3597,7 @@ const TICKER_DB = {
     "expenseRatio": 0.11,
     "family": "BMO Asset Management Inc",
     "name": "BMO Short Corporate Bond Index ETF",
-    "return3Year": 5.29,
+    "return3Year": 5.01,
     "totalAssets": 5420886528
   },
   "ZFS": {
@@ -3607,7 +3607,7 @@ const TICKER_DB = {
     "expenseRatio": 0.23,
     "family": "BMO Asset Management Inc",
     "name": "BMO Short Federal Bond Index ETF",
-    "return3Year": 3.54,
+    "return3Year": 3.25,
     "totalAssets": 1099096448
   },
   "ZLB": {
@@ -3617,7 +3617,7 @@ const TICKER_DB = {
     "expenseRatio": 0.35,
     "family": "BMO Investments Inc.",
     "name": "BMO Low Volatility Canadian Equity ETF",
-    "return3Year": 18.51,
+    "return3Year": 18.55,
     "totalAssets": 6080671232
   },
   "ZPRV": {
@@ -3637,17 +3637,17 @@ const TICKER_DB = {
     "expenseRatio": 0.3,
     "family": "State Street Global Advisors Europe Limited",
     "name": "State Street SPDR MSCI Europe Small Cap Value Weighted UCITS ETF EUR Acc",
-    "return3Year": 16.97,
+    "return3Year": 16.92,
     "totalAssets": 775073856
   },
   "ZROZ": {
-    "beta3Year": 3.58,
+    "beta3Year": 3.5,
     "category": "Long Government",
     "description": "The fund invests at least 80% of its total assets (exclusive of collateral held from securities lending) in the component securities of the ICE BofA Long U.S. Treasury Principal STRIPS Index (the 'underlying index'). The underlying index is an unmanaged index comprised of long maturity Separate Trading of Registered Interest and Principal of Securities ('STRIPS') representing the final principal payment of U.S. Treasury bonds.",
     "expenseRatio": 0.15,
     "family": "PIMCO",
     "name": "PIMCO 25+ Year Zero Coupon U.S. Treasury Index Exchange-Traded Fund",
-    "return3Year": -4.12,
-    "totalAssets": 1826862848
+    "return3Year": -5.18,
+    "totalAssets": 1914984064
   }
 };
